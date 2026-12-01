@@ -1,0 +1,634 @@
+[
+ {
+  "id": "s-20261201-01",
+  "issue": 29,
+  "issue_date": "2026-12-01",
+  "date": "2026-11-30",
+  "region": "mideast",
+  "countries": [
+   "팔레스타인"
+  ],
+  "places": [
+   "가자"
+  ],
+  "orgs": [
+   "UNSC",
+   "OCHA"
+  ],
+  "topics": [
+   "분쟁",
+   "재난",
+   "정치"
+  ],
+  "headline": "이스라엘, 국제안정화군 첫 시범 배치 승인… 모로코와 우간다 병력, 휴전 뒤 사망 1,679명",
+  "summary": "이스라엘 외무부는 29일 국제안정화군의 첫 시범 배치를 승인했고, 모로코와 우간다 병력이 처음으로 가자에 들어간다고 밝혔다. 배치 시점과 규모는 정해지지 않았다. 30일 안보리 회의에서 평화위원회의 믈라데노프 대표는 지연의 책임이 양측 모두에 있다고 했고, 유엔 긴급구호조정관은 구호와 민간인 보호가 협상 카드가 될 수 없다고 말했다.\n\n유엔 인도주의업무조정국이 인용한 현지 보건 당국 집계로 2025년 10월 휴전 이후 1,679명이 숨졌고, 약 136만 명(인구의 65%)이 천막과 임시 거처에서 지낸다. 30일에는 칸유니스에서 세 살 여아와 고모가 공습으로 숨졌다. 가자 공보실은 29일 겨울 폭풍에 대비해 경보를 최고 단계로 올렸다.",
+  "numbers": [
+   "1,679명",
+   "136만 명"
+  ],
+  "note": "휴전 뒤 사망자는 출처마다 1,679명(유엔 인용)과 1,720명(가자 보건부, 28일 기준)으로 다르다. 천막 반입량도 이스라엘 측과 가자 공보실 주장이 엇갈린다.",
+  "sources": [
+   {
+    "title": "UN News (11.30)",
+    "url": "https://news.un.org/en/story/2026/11/1168899",
+    "date": "11.30"
+   },
+   {
+    "title": "Al Jazeera (11.30)",
+    "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next",
+    "date": "11.30"
+   },
+   {
+    "title": "AP 통신 (11.30)",
+    "url": "https://www.ksat.com/news/world/2026/11/30/hamas-urges-real-ceasefire-in-gaza-and-repeats-commitment-to-disarm-and-other-mideast-news/",
+    "date": "11.30"
+   },
+   {
+    "title": "Anadolu (11.30)",
+    "url": "https://www.anews.com.tr/middle-east/2026/11/30/gaza-raises-alert-to-highest-level-ahead-of-severe-winter-storm-media-office",
+    "date": "11.30"
+   }
+  ],
+  "country_label": "가자"
+ },
+ {
+  "id": "s-20261201-02",
+  "issue": 29,
+  "issue_date": "2026-12-01",
+  "date": "2026-11-29",
+  "region": "mideast",
+  "countries": [
+   "팔레스타인"
+  ],
+  "places": [
+   "서안"
+  ],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "보호"
+  ],
+  "headline": "나블루스 남쪽 마다마에서 57세 남성 이스라엘군 총격에 사망… 10월 정착민 공격 467건, 집계 이후 최다",
+  "summary": "28일 나블루스 남쪽 마다마 마을에서 57세 남성이 가슴에 총을 맞고 숨졌다고 팔레스타인 보건부와 적신월사가 밝혔다. 이스라엘군은 병사들에게 돌이 날아왔고 한 남성이 장교의 총을 빼앗으려 해 발포했다고 밝혔다.\n\n유엔 인도주의업무조정국에 따르면 10월 서안의 정착민 공격은 467건으로 2006년 집계를 시작한 이래 한 달 기준 가장 많았다.",
+  "numbers": [
+   "57세",
+   "467건"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Arab News, AFP (11.29)",
+    "url": "https://www.arabnews.com/middle-east/israeli-troops-kill-palestinian-in-west-bank-raid-3014441",
+    "date": "11.29"
+   },
+   {
+    "title": "UN News (11.30)",
+    "url": "https://news.un.org/en/story/2026/11/1168899",
+    "date": "11.30"
+   }
+  ],
+  "country_label": "서안"
+ },
+ {
+  "id": "s-20261201-03",
+  "issue": 29,
+  "issue_date": "2026-12-01",
+  "date": "2026-11-29",
+  "region": "mideast",
+  "countries": [
+   "레바논"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "정치"
+  ],
+  "headline": "남부 크파르 테브니트 등 공습 계속, 자우타르에서 시신 2구 수습… 총리 \"유엔평화유지군 일부 임무 연장안 논의 중\"",
+  "summary": "28~29일 이스라엘군이 나바티예 일대 크파르 테브니트를 두 차례 공습하고 와디 집킨 등에 포격을 이어갔다고 레바논 국영 통신이 전했다. 민방위대는 자우타르 알가르비예에서 시신 2구를 수습했다.\n\n살람 총리는 유엔 레바논 평화유지군의 임무가 연말에 끝난 뒤에도 일부 임무를 잇게 하는 프랑스의 안보리 결의 초안을 공개했고, 이스라엘 총선으로 협상은 멈췄을 뿐 깨지지 않았다고 말했다. 양국은 연내 8차 협상을 준비하고 있다. 유엔 인권사무소는 12월 1일 레바논 분쟁에 관한 평가단 보고서를 발표했다.",
+  "numbers": [],
+  "note": "",
+  "sources": [
+   {
+    "title": "Arab News (11.29)",
+    "url": "https://www.arabnews.com/middle-east/israeli-strikes-hit-south-lebanon-ahead-of-talks-2-bodies-recovered-in-nabatieh-3014507",
+    "date": "11.29"
+   },
+   {
+    "title": "유엔 제네바 사무소 (12.1)",
+    "url": "https://www.unognewsroom.org/story/en/3342/un-geneva-press-briefing-01-december-2026",
+    "date": "12.1"
+   }
+  ],
+  "country_label": "레바논"
+ },
+ {
+  "id": "s-20261201-04",
+  "issue": 29,
+  "issue_date": "2026-12-01",
+  "date": "2026-11-30",
+  "region": "mideast",
+  "countries": [
+   "시리아"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "보호",
+   "정치"
+  ],
+  "headline": "레바논, 2013년 화학무기 공격 혐의로 프랑스가 수배한 아사드 전 군사 고문 체포",
+  "summary": "로이터에 따르면 레바논 당국은 바샤르 알아사드의 전 군사 고문 바삼 알하산을 지난주 베이루트에서 체포해 조사하고 있다. 2013년 두마와 동구타의 사린 공격과 관련해 프랑스가 발부하고 인터폴이 회람한 영장에 따른 것으로, 이 공격으로 1,000명 이상이 숨졌다. 시리아 당국은 1월 레바논으로 달아난 고위 장교 200여 명의 인도를 요청한 바 있다.\n\n하사카에서는 25일 밤 자살 공격으로 시리아 보안 요원 2명이 숨지고 5명이 다쳤다. 세계보건기구는 12월 1일 제네바 브리핑에서 14년 전쟁이 시리아 보건 체계에 남긴 영향을 설명했다.",
+  "numbers": [
+   "1,000명"
+  ],
+  "note": "체포 날짜는 지난주로만 보도돼 정확한 일자는 확인되지 않았다. 하사카 공격은 미국 언론 인용 재보도로 미확인.",
+  "sources": [
+   {
+    "title": "The National (11.30)",
+    "url": "https://www.thenationalnews.com/news/mena/2026/11/30/lebanon-arrests-former-assad-adviser-wanted-over-2013-chemical-attacks/",
+    "date": "11.30"
+   },
+   {
+    "title": "FDD 아침 브리핑 (11.30)",
+    "url": "https://www.fdd.org/overnight-brief/november-30-2026/",
+    "date": "11.30"
+   },
+   {
+    "title": "유엔 제네바 사무소 (12.1)",
+    "url": "https://www.unognewsroom.org/story/en/3342/un-geneva-press-briefing-01-december-2026",
+    "date": "12.1"
+   }
+  ],
+  "country_label": "시리아"
+ },
+ {
+  "id": "s-20261201-05",
+  "issue": 29,
+  "issue_date": "2026-12-01",
+  "date": "2026-11-30",
+  "region": "mideast",
+  "countries": [
+   "예멘"
+  ],
+  "places": [],
+  "orgs": [
+   "UNICEF"
+  ],
+  "topics": [
+   "분쟁",
+   "실향",
+   "보건"
+  ],
+  "headline": "대통령위원회 의장 \"후티 패배할 때까지 작전 계속\"… 연합군, 사나와 사다, 암란의 표적 16곳 공습",
+  "summary": "알알리미 의장은 29일 독립 59주년 연설에서 타이즈 포위를 풀고 라히즈와 아덴으로 가는 길을 열겠다고 밝혔다. 사우디 주도 연합군은 30일 새벽 후티의 사우디 서부 공격 시도에 대응해 사나, 사다, 암란에서 군사 표적 16곳을 파괴했다고 밝혔다. 후티 측은 연합군이 24시간 동안 민간 시설에 100차례 공습했다고 주장했다.\n\n유니세프 예멘 대표는 12월 1일 제네바 브리핑에서 타이즈의 물 부족으로 어린이의 질병과 영양실조 위험이 커지고 있다고 설명했다. 유엔은 8월 이후 실향민을 36만 4천 명 이상으로 집계하고 있다.",
+  "numbers": [
+   "16곳",
+   "100차례"
+  ],
+  "note": "양측의 전과와 피해 주장은 독립적으로 확인되지 않았다. 요르단: 특이사항 없음.",
+  "sources": [
+   {
+    "title": "Al Jazeera (11.30)",
+    "url": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated",
+    "date": "11.30"
+   },
+   {
+    "title": "유엔 제네바 사무소 (12.1)",
+    "url": "https://www.unognewsroom.org/story/en/3342/un-geneva-press-briefing-01-december-2026",
+    "date": "12.1"
+   }
+  ],
+  "country_label": "예멘"
+ },
+ {
+  "id": "s-20261201-06",
+  "issue": 29,
+  "issue_date": "2026-12-01",
+  "date": "2026-11-30",
+  "region": "ssa",
+  "countries": [
+   "DR콩고"
+  ],
+  "places": [],
+  "orgs": [
+   "WHO"
+  ],
+  "topics": [
+   "보건",
+   "분쟁"
+  ],
+  "headline": "에볼라 사망 6,025명, 확진 1만 2,254명… 30일부터 후보 백신 임상 두 건 시작",
+  "summary": "콩고 국립공중보건연구소의 11월 27일자 상황 보고에 따르면 5월 발병 이후 확진 1만 2,254명, 사망 6,025명, 회복 3,387명으로 치명률은 약 50%다. 주로 이투리와 북키부에서 퍼지고 있으며, 세계보건기구는 동부에서 접촉자와 고위험군 대상 후보 백신 임상 두 건이 30일 시작된다고 밝혔다.\n\n이투리에서는 이슬람국가 연계 무장세력의 공격으로 민간인 최소 44명이, 북키부에서는 민주군사동맹의 습격으로 보건 인력 3명을 포함해 66명이 숨졌다고 인도적 기구와 보안 소식통이 전했다. 케냐 보건부는 29일 나이로비 공항에서 나온 의심 환자가 음성으로 확인됐다고 밝혔다.",
+  "numbers": [
+   "1만 2,254명",
+   "6,025명",
+   "44명",
+   "66명"
+  ],
+  "note": "이투리와 북키부 습격 사망자 수는 날짜가 밝혀지지 않았고 공식 집계와 교차 확인하지 못했다.",
+  "sources": [
+   {
+    "title": "Africanews, AFP (11.30)",
+    "url": "https://www.africanews.com/2026/11/30/ebola-deaths-in-dr-congo-top-6000-health-authorities/",
+    "date": "11.30"
+   },
+   {
+    "title": "Euronews (11.30)",
+    "url": "https://www.euronews.com/2026/11/30/ebola-outbreak-kills-more-than-6000-in-dr-congo-as-violence-slows-response",
+    "date": "11.30"
+   },
+   {
+    "title": "allAfrica (12.1)",
+    "url": "https://allafrica.com/stories/202612010254.html",
+    "date": "12.1"
+   }
+  ],
+  "country_label": "DR콩고"
+ },
+ {
+  "id": "s-20261201-07",
+  "issue": 29,
+  "issue_date": "2026-12-01",
+  "date": "2026-11-29",
+  "region": "ssa",
+  "countries": [
+   "수단"
+  ],
+  "places": [],
+  "orgs": [
+   "WHO"
+  ],
+  "topics": [
+   "분쟁",
+   "보호"
+  ],
+  "headline": "서코르도판 드론 공격 두 건으로 민간인 14명 사망… 장터 가던 차량과 식당 피격",
+  "summary": "29일 신속지원군이 장악한 서코르도판에서 드론 공격 두 건으로 민간인 14명이 숨졌다. 와드 반다 지역 파쿠키에서 구베이시 장터로 가던 차량이 맞아 8명이, 알아디야 지역 쿠와이라트 장터의 식당이 맞아 6명이 숨졌다고 목격자와 현지 감시 단체 코르도판 관측소가 밝혔다. 관측소는 정부군 드론을 지목했고 군은 민간인을 겨냥하지 않는다며 부인했다.\n\n유엔은 올해 상반기 수단 전역에서 드론 공격으로 민간인 1,100명 이상이 숨졌다고 집계했다. 세계보건기구는 12월 1일 블루나일과 코르도판의 보건 상황을 설명하며 긴급 대응 강화를 촉구했다.",
+  "numbers": [
+   "14명",
+   "1,100명"
+  ],
+  "note": "AFP는 공격 주체를 독립적으로 확인하지 못했다.",
+  "sources": [
+   {
+    "title": "The New Arab, AFP (11.29)",
+    "url": "https://www.newarab.com/news/drone-attacks-kill-14-civilians-sudans-west-kordofan",
+    "date": "11.29"
+   },
+   {
+    "title": "유엔 제네바 사무소 (12.1)",
+    "url": "https://www.unognewsroom.org/story/en/3342/un-geneva-press-briefing-01-december-2026",
+    "date": "12.1"
+   }
+  ],
+  "country_label": "수단"
+ },
+ {
+  "id": "s-20261201-08",
+  "issue": 29,
+  "issue_date": "2026-12-01",
+  "date": "2026-11-30",
+  "region": "ssa",
+  "countries": [
+   "에티오피아"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "보호"
+  ],
+  "headline": "티그라이 북부 에리트레아 접경 교전 확대… 10월 말~11월 초 드론 공격 세 건으로 민간인 최소 62명 사망 보도",
+  "summary": "군사 전문 매체 분석에 따르면 연방군과 티그라이 세력은 7일부터 아드와 북쪽 약 30km의 라마 일대에서 교전하고 있고, 바드메 인근에서도 전선이 이어지고 있다. 연방군 참모총장은 에리트레아가 이집트의 지원을 받아 공세를 이끌었다고 주장했으나 근거는 내놓지 않았고, 에리트레아와 이집트는 부인했다.\n\n10월 29일~11월 6일 암하라, 티그라이, 오로미아에서 드론 공격 세 건으로 하이크 인근 실향민 캠프 등에서 민간인 최소 62명이 숨졌다는 증언과 언론 보도가 있다. 수단은 2~10월 에티오피아에서 발진한 자폭 드론 187대가 70차례 공격에 쓰였다고 안보리에 주장했다.",
+  "numbers": [
+   "62명"
+  ],
+  "note": "교전 현황과 사망자 수는 단일 분석 매체 보도로 공식 확인이 없다. 미확인.",
+  "sources": [
+   {
+    "title": "Military Africa (11.30)",
+    "url": "https://www.military.africa/2026/11/war-returns-to-the-horn-tigray-eritrea/",
+    "date": "11.30"
+   }
+  ],
+  "country_label": "에티오피아"
+ },
+ {
+  "id": "s-20261201-09",
+  "issue": 29,
+  "issue_date": "2026-12-01",
+  "date": "2026-11-29",
+  "region": "ssa",
+  "countries": [
+   "남수단"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "정치"
+  ],
+  "headline": "첫 총선 유권자 등록 일주일 연장… 인구 1,200만 명 가운데 약 100만 명 등록",
+  "summary": "선거관리위원회는 11월 14일 시작한 유권자 등록을 7일 연장했다. 위원회 집계로 최근 몇 주 동안 약 100만 명이 등록했으며 추정 인구는 1,200만 명이다. 세계은행은 인구의 90%가 공식 신분증이 없다고 본다. 총선은 12월에서 2027년 2월 11일로 미뤄졌다.\n\n말라칼에서는 먼 거리와 지연이 등록을 막고 있고, 야당이 장악한 아코보에는 선거 계획이 없다고 현지 매체가 전했다. 리크 마차르 제1부통령은 2025년 3월부터 가택연금 상태다.",
+  "numbers": [
+   "100만 명",
+   "90%"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Euronews (11.29)",
+    "url": "https://www.euronews.com/2026/11/29/south-sudan-registers-voters-for-its-first-ever-election",
+    "date": "11.29"
+   },
+   {
+    "title": "Radio Tamazuj (11.28)",
+    "url": "https://www.radiotamazuj.org/en/news/article/nec-extends-voter-registration-by-seven-days",
+    "date": "11.28"
+   }
+  ],
+  "country_label": "남수단"
+ },
+ {
+  "id": "s-20261201-10",
+  "issue": 29,
+  "issue_date": "2026-12-01",
+  "date": "2026-11-27",
+  "region": "ssa",
+  "countries": [
+   "니제르"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "자금"
+  ],
+  "headline": "틸라베리주 사남 국가방위대 기지 피습, 병사 13명 사망, 20명 부상",
+  "summary": "니제르 국방부는 26일 새벽 5시쯤 말리 접경 틸라베리주 사남의 국가방위대 기지가 중무장 괴한들의 공격을 받아 병사 최소 13명이 숨지고 20명이 다쳤다고 잠정 발표했다. 이틀 전 디파주에서도 보코하람의 공격으로 병사 11명이 숨졌다. 니제르의 2026년 인도적 대응 계획은 11월 23일 기준 20%만 충족됐다.",
+  "numbers": [
+   "13명",
+   "20명",
+   "20%"
+  ],
+  "note": "공격 주체는 밝혀지지 않았다.",
+  "sources": [
+   {
+    "title": "Al Jazeera (11.27)",
+    "url": "https://www.aljazeera.com/news/2026/11/27/at-least-13-niger-soldiers-killed-in-sanam-armed-attack",
+    "date": "11.27"
+   },
+   {
+    "title": "Afreeque (11.25)",
+    "url": "https://afreeque.com/en/news/boko-haram-kills-11-soldiers-in-niger",
+    "date": "11.25"
+   }
+  ],
+  "country_label": "니제르"
+ },
+ {
+  "id": "s-20261201-11",
+  "issue": 29,
+  "issue_date": "2026-12-01",
+  "date": "2026-12-01",
+  "region": "ssa",
+  "countries": [
+   "세네갈"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "정치"
+  ],
+  "headline": "국회가 2026년 수정 예산안과 2027년 예산안 부결… 대통령, 지방선거 일정 협의 지시",
+  "summary": "파예 대통령은 내무장관에게 정당과 시민사회를 모아 지방선거 날짜를 정하라고 지시했다. 지방의원 임기는 2027년 1월 끝난다. 대통령은 2027년에 계획된 선거는 지방선거뿐이라며 국회 해산설을 부인했다. 여당이 다수인 국회는 2026년 수정 예산안과 2027년 예산안을 모두 부결했다.",
+  "numbers": [],
+  "note": "소말리아는 국제기구 동향의 안보리 결의 참조. 에리트레아, 부룬디, 짐바브웨, 말리, 부르키나파소, 차드, 나이지리아, 카메룬, 중앙아프리카공화국, 모잠비크: 특이사항 없음.",
+  "sources": [
+   {
+    "title": "allAfrica (12.1)",
+    "url": "https://allafrica.com/stories/202612010254.html",
+    "date": "12.1"
+   }
+  ],
+  "country_label": "세네갈"
+ },
+ {
+  "id": "s-20261201-12",
+  "issue": 29,
+  "issue_date": "2026-12-01",
+  "date": "2026-12-01",
+  "region": "myanmar",
+  "countries": [
+   "미얀마"
+  ],
+  "places": [],
+  "orgs": [
+   "OHCHR"
+  ],
+  "topics": [
+   "분쟁",
+   "보호"
+  ],
+  "headline": "28일 하루 공습으로 최소 45명 사망… 결혼식장 21명, 므라우우 19~29명",
+  "summary": "국민통합정부는 28일 다섯 곳에 대한 공습으로 어린이 5명을 포함해 민간인 최소 45명이 숨졌다고 밝혔다. 같은 날 낮 12시 30분쯤 페콘 타운십 라끼롱 마을의 결혼식장에 전투기가 다섯 차례 폭격해 21명 넘게 숨지고 60명 넘게 다쳤다고 카레니 임시행정위원회가 밝혔다. 라카인주 므라우우에서는 두 차례 공습으로 아라칸군 잠정 집계 약 20명, 현지 장례 단체 집계 29명이 숨졌다.\n\n튀르크 유엔 인권최고대표는 30일 성명에서 26일 이후 약 80명의 민간인이 학교와 결혼식장, 주거지 공습으로 숨졌다는 보고에 경악한다고 밝혔다. 그는 라카인에서 아라칸군에 의한 로힝야 강제 이주와 구금, 재산 파괴에도 깊은 우려를 나타냈다.",
+  "numbers": [
+   "45명",
+   "21명",
+   "80명"
+  ],
+  "note": "사망자 수는 출처마다 다르며(결혼식장 17~21명, 므라우우 19~29명) 독립적으로 확인되지 않았다. 결혼식장 위치도 샨주 남부와 카레니주로 엇갈린다.",
+  "sources": [
+   {
+    "title": "Myanmar Now, AFP (12.1)",
+    "url": "https://myanmar-now.org/en/news/un-appalled-by-unabated-myanmar-violence-after-genocide-ruling/",
+    "date": "12.1"
+   },
+   {
+    "title": "m.CDM 국내뉴스 (11.30)",
+    "url": "https://moemaka.net/eng/2026/11/november-30-2026-m-cdm-domestic-news/",
+    "date": "11.30"
+   }
+  ],
+  "country_label": "카레니, 라카인, 카친"
+ },
+ {
+  "id": "s-20261201-13",
+  "issue": 29,
+  "issue_date": "2026-12-01",
+  "date": "2026-11-30",
+  "region": "myanmar",
+  "countries": [
+   "미얀마",
+   "태국"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "정치",
+   "보호"
+  ],
+  "headline": "미야와디 단속으로 태국인 889명 체포… 민아웅흘라잉과 태국 총리, 하노이에서 국경 하천 오염 논의",
+  "summary": "군정은 27~28일 카렌주 미야와디의 호텔과 단지 등을 단속해 태국인 889명(남성 497명, 여성 392명)과 미얀마인 79명을 체포하고 미얀마 법으로 기소를 준비하고 있다. 단속을 피해 모에이강을 건너 돌아온 태국인 101명은 태국 당국에 체포됐다.\n\n민아웅흘라잉과 아누틴 태국 총리는 29일 하노이 메콩 협력 정상회의에서 만났다. 아누틴 총리는 국경 하천 오염 공동 대응을 요구하고 희토류 채굴용 화학물질의 미얀마 수출을 금지하는 국방부 명령을 30일 시행한다고 밝혔다. 민아웅흘라잉은 하천 오염이 없다고 주장했다.",
+  "numbers": [
+   "889명"
+  ],
+  "note": "체포 인원은 현지 매체가 전한 군정과 태국 측 수치로 공식 문서와 대조하지 못했다.",
+  "sources": [
+   {
+    "title": "m.CDM 국내뉴스 (11.30)",
+    "url": "https://moemaka.net/eng/2026/11/november-30-2026-m-cdm-domestic-news/",
+    "date": "11.30"
+   }
+  ],
+  "country_label": "태국 국경"
+ },
+ {
+  "id": "s-20261201-14",
+  "issue": 29,
+  "issue_date": "2026-12-01",
+  "date": "2026-11-30",
+  "region": "png",
+  "countries": [
+   "파푸아뉴기니"
+  ],
+  "places": [
+   "부건빌"
+  ],
+  "orgs": [],
+  "topics": [
+   "정치"
+  ],
+  "headline": "비준 표결 아직 미정… 자치정부 대통령 \"2027년 6월 30일까지 자치 준비, 9월 1일 선언 계획\"",
+  "summary": "토로아마 부건빌 자치정부 대통령은 2027년 9월 1일 자치 선언을 앞두고 준비 시한을 2027년 6월 30일로 정하고 7개 우선 분야와 신속 전환 사업팀을 꾸렸다. 이는 24일 워크숍에서 발표돼 30일 보도됐다.\n\n부건빌 지역구의 치아말릴리 의원은 의회가 2019년 주민투표 결과(독립 17만 6,928표, 자치 확대 3,043표)에 답해야 한다며 투표 결과와 공동 협의 보고서, 멜라네시아 합의 틀을 함께 받아들이자고 촉구했다. 그는 찬성 의원 사퇴론과 자치 20년 연장안에 반대했다. 비준에는 재적 4분의 3인 89표가 필요하다.",
+  "numbers": [
+   "2027년 6월 30일",
+   "17만 6,928표"
+  ],
+  "note": "30일 기준 표결 결과는 보도되지 않았다. 부족 분쟁, 치안, 재난 관련 새 보도는 확인되지 않았다.",
+  "sources": [
+   {
+    "title": "PACNEWS (11.30)",
+    "url": "https://islandsbusiness.com/pacnews/pacnews-one-30-november-2026/",
+    "date": "11.30"
+   },
+   {
+    "title": "PINA, NBC PNG (11.26)",
+    "url": "https://pina.com.fj/2026/11/26/png-parliament-divided-as-bougainville-considers-other-paths-to-independence/",
+    "date": "11.26"
+   }
+  ],
+  "country_label": "부건빌"
+ },
+ {
+  "id": "s-20261201-15",
+  "issue": 29,
+  "issue_date": "2026-12-01",
+  "date": "2026-12-01",
+  "region": "intl",
+  "countries": [
+   "소말리아",
+   "라이베리아"
+  ],
+  "places": [],
+  "orgs": [
+   "UNSC"
+  ],
+  "topics": [
+   "분쟁",
+   "정치"
+  ],
+  "headline": "알샤바브 제재 체제 연장 결의 2839호 만장일치 채택… 무기 관련 조치에 처음으로 2027년 11월 30일 시한",
+  "summary": "안보리는 30일 영국이 낸 결의 2839호를 15개국 만장일치로 채택했다. 전문가 패널 임무는 2027년 12월 31일까지, 무기 금수와 숯 수출 금지, 폭발물 부품 금지를 집행하는 해상 차단 권한은 2027년 11월 30일까지 연장됐다. 그동안 기한이 없던 알샤바브의 무기 접근 차단 조치에도 2027년 11월 30일 시한이 붙었다.\n\n라이베리아는 12월 1일 안보리 의장국을 맡았다. 1961년 이후 65년 만이다.",
+  "numbers": [
+   "2839호"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Xinhua (12.1)",
+    "url": "https://english.news.cn/20261201/21f3f018859842ea9363636341cf241f/c.html",
+    "date": "12.1"
+   },
+   {
+    "title": "Security Council Report (11.29)",
+    "url": "https://www.securitycouncilreport.org/whatsinblue/2026/11/al-shabaab-sanctions-vote-on-a-draft-resolution-renewing-the-sanctions-regime-2.php",
+    "date": "11.29"
+   },
+   {
+    "title": "allAfrica (12.1)",
+    "url": "https://allafrica.com/stories/202612010254.html",
+    "date": "12.1"
+   }
+  ],
+  "country_label": "유엔 안보리"
+ },
+ {
+  "id": "s-20261201-16",
+  "issue": 29,
+  "issue_date": "2026-12-01",
+  "date": "2026-12-01",
+  "region": "intl",
+  "countries": [],
+  "places": [],
+  "orgs": [
+   "OHCHR",
+   "WHO",
+   "UNICEF",
+   "IOM",
+   "UNDP",
+   "UNEP",
+   "UNDRR",
+   "WMO",
+   "FAO"
+  ],
+  "topics": [
+   "실향",
+   "보건",
+   "식량"
+  ],
+  "headline": "인권사무소 레바논 평가단 보고서 발표, 국제이주기구 \"아이티 실향 사상 최대\"… 4개 기구 기후 자료 서비스 통합",
+  "summary": "12월 1일 유엔 제네바 정례 브리핑에서 튀르크 인권최고대표가 레바논 분쟁에 관한 평가단 보고서를 발표했다. 세계보건기구는 시리아 보건 체계와 수단 블루나일, 코르도판의 보건 상황을, 유니세프는 예멘 타이즈의 물 위기를 설명했다. 국제이주기구는 아이티의 실향이 사상 최대라며 복구 투자를 촉구했다.\n\n유엔개발계획, 유엔환경계획, 유엔재난위험경감사무국, 세계기상기구는 전 지구 자료 서비스를 함께 운영한다고 발표했다. 식량농업기구는 건강한 식단에 관한 새 근거를 소개했다.",
+  "numbers": [],
+  "note": "브리핑 요약문에는 수치가 없어 각 발표의 세부 내용은 확인하지 못했다.",
+  "sources": [
+   {
+    "title": "유엔 제네바 사무소 (12.1)",
+    "url": "https://www.unognewsroom.org/story/en/3342/un-geneva-press-briefing-01-december-2026",
+    "date": "12.1"
+   }
+  ],
+  "country_label": "유엔 제네바 브리핑"
+ },
+ {
+  "id": "s-20261201-17",
+  "issue": 29,
+  "issue_date": "2026-12-01",
+  "date": "2026-11-30",
+  "region": "intl",
+  "countries": [],
+  "places": [],
+  "orgs": [
+   "UNAIDS"
+  ],
+  "topics": [
+   "보건"
+  ],
+  "headline": "세계 에이즈의 날, 감염인 4,100만 명 가운데 890만 명 치료 못 받아… 2025년 관련 사망 57만 명",
+  "summary": "유엔에이즈계획 추정으로 2025년 말 에이즈 바이러스 감염인은 4,100만 명이며 이 가운데 3,210만 명이 치료를 받고 약 890만 명은 치료를 받지 못한다. 2025년 관련 사망은 약 57만 명이다. 12월 1일 뉴욕 유엔본부에서 체코 대표부와 함께 기념행사를 열었다. 첫 환자 보고 45년, 유엔에이즈계획 출범 30년이 되는 해다.",
+  "numbers": [
+   "4,100만 명",
+   "890만 명",
+   "57만 명"
+  ],
+  "note": "11월 27일~12월 1일 한국 정부(외교부, 한국국제협력단)의 새 인도적 지원이나 국제기구 기여 발표는 확인되지 않았다. 유엔 대변인실 정오 브리핑과 유엔난민기구 2027년 호소 원문은 열지 못했다.",
+  "sources": [
+   {
+    "title": "유엔에이즈계획 (11.30)",
+    "url": "https://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/november/20261130_PR_WAD_NY",
+    "date": "11.30"
+   }
+  ],
+  "country_label": "유엔에이즈계획, 한국 정부"
+ }
+]

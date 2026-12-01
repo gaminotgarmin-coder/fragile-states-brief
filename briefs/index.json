@@ -148,5 +148,11 @@
   "issue": 25,
   "path": "briefs/2026-11-27.html",
   "stories": 22
+ },
+ {
+  "date": "2026-12-01",
+  "issue": 29,
+  "path": "briefs/2026-12-01.html",
+  "stories": 17
  }
 ]
