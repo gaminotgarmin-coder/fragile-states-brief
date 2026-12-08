@@ -630,5 +630,741 @@
    }
   ],
   "country_label": "유엔에이즈계획, 한국 정부"
+ },
+ {
+  "id": "s-20261209-01",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-08",
+  "region": "mideast",
+  "countries": [
+   "팔레스타인"
+  ],
+  "places": [
+   "가자",
+   "서안"
+  ],
+  "orgs": [
+   "OCHA"
+  ],
+  "topics": [
+   "분쟁",
+   "실향",
+   "자금"
+  ],
+  "headline": "가자시티 공습으로 하마스 지휘관과 16세 소녀 사망… 11월 구호 트럭 반입 35% 줄어",
+  "summary": "12월 7일 새벽 가자시티 아파트 공습으로 하마스 군사조직 관계자와 16세 소녀가 숨졌다고 가자 민방위가 밝혔다. 이스라엘군은 하마스 대원을 공격했으며 소녀 사망 보고를 검토 중이라고 했다. 전날에도 카삼여단 지도부를 겨냥한 공습에서 어린이 2명이 숨졌다는 구조대 발표가 있었다.\n\n유엔 인도주의업무조정국(OCHA)에 따르면 2025년 10월 휴전 이후 사망자는 1,727명이며, 11월 케렘샬롬에서 하역된 트럭은 1,419대로 10월보다 35% 줄었다. 월동 쉼터 지원 요구액 2억 8,300만 달러 중 10%만 확보됐다. 서안에서는 11월 24~30일 110명(어린이 73명)이 철거와 정착민 폭력으로 실향했다.",
+  "numbers": [
+   "16세",
+   "1,727명",
+   "1,419대",
+   "10%"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Arab News, AFP (12.8)",
+    "url": "https://www.arabnews.com/middle-east/israeli-strike-in-gaza-kills-hamas-official-and-teen-girl-palestinians-say-3015589",
+    "date": "12.8"
+   },
+   {
+    "title": "유엔 인도주의업무조정국 팔레스타인 사무소 (12.4)",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+    "date": "12.4"
+   }
+  ],
+  "country_label": "가자, 서안"
+ },
+ {
+  "id": "s-20261209-02",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-08",
+  "region": "mideast",
+  "countries": [
+   "레바논"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "정치"
+  ],
+  "headline": "아운 대통령, 헤즈볼라 폭발물 사건 최고 사법기구 회부 확정… 헤즈볼라 9일 전국 총파업 촉구",
+  "summary": "조제프 아운 대통령은 8일, 10월 동부 다흐르알베이다르 검문소에서 적발된 수천 kg 규모 폭발물 차량 사건을 최고 안보 법원인 사법위원회에 넘기는 법령에 서명했다. 헤즈볼라는 폭발물이 자신들 소유라고 인정하며 반환을 요구해 왔고, 1일 정부의 회부 결정 이후 지지자들을 거리로 불러냈다.\n\n시위 초기 며칠 동안 보안 인력 100명 이상이 다쳤고, 헤즈볼라는 9일 오전 9시부터 전국 총파업과 대규모 시위를 벌이자고 했다. 이스라엘은 레바논 영토 약 700㎢를 점령한 채 철거와 공격을 이어가고 있으며, 6월 미국 중재 틀에 따른 협상은 8월 이후 멈춰 있다.",
+  "numbers": [
+   "100명",
+   "700㎢"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Al Jazeera (12.8)",
+    "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread",
+    "date": "12.8"
+   },
+   {
+    "title": "Arab News, AFP (12.8)",
+    "url": "https://www.arabnews.com/middle-east/hezbollah-calls-for-strike-protests-across-lebanon-on-wednesday-3015700",
+    "date": "12.8"
+   }
+  ],
+  "country_label": "레바논"
+ },
+ {
+  "id": "s-20261209-03",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-08",
+  "region": "mideast",
+  "countries": [
+   "시리아"
+  ],
+  "places": [],
+  "orgs": [
+   "UNHCR",
+   "UNDP"
+  ],
+  "topics": [
+   "실향",
+   "자금"
+  ],
+  "headline": "아사드 정권 붕괴 2주년… 2년간 약 400만 명 귀환했지만 국내 실향민 550만 명 남아",
+  "summary": "8일 다마스쿠스 등 전국에서 정권 붕괴 2주년 기념 집회가 열렸다. 유엔난민기구(UNHCR)는 2년 동안 난민과 국내 실향민 약 400만 명이 돌아왔고, 이 가운데 해외 난민은 약 168만 명이라고 밝혔다. 그러나 국내 실향민은 여전히 550만 명이 넘고 주변국에 약 380만 명이 머물고 있다.\n\n유엔개발계획(UNDP)은 시리아인의 약 90%가 빈곤선 아래에 있다고 추산한다. 약속된 걸프 투자는 대부분 실현되지 않았고, 남부에서는 이스라엘의 진입과 체포가 늘었다. 2027년 인도적 호소에서 시리아 대응계획은 29억 달러로 세 번째로 크다.",
+  "numbers": [
+   "400만 명",
+   "550만 명",
+   "90%"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 제네바 사무소 (12.8)",
+    "url": "https://www.unognewsroom.org/story/en/3356/un-geneva-press-briefing-08-december-2026",
+    "date": "12.8"
+   },
+   {
+    "title": "Al Jazeera (12.8)",
+    "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty",
+    "date": "12.8"
+   }
+  ],
+  "country_label": "시리아"
+ },
+ {
+  "id": "s-20261209-04",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-07",
+  "region": "mideast",
+  "countries": [
+   "요르단"
+  ],
+  "places": [],
+  "orgs": [
+   "UNSG"
+  ],
+  "topics": [
+   "분쟁",
+   "보호"
+  ],
+  "headline": "사해 인근 '전쟁 속 인도주의' 회의, 133개국 국제인도법 준수 공약",
+  "summary": "요르단이 주최한 회의에서 133개국이 국제인도법을 군의 전문성 중심에 두고, 위반에 단호히 대응하며 국제 조사를 지원한다는 공동선언에 참여했다. 교전 당사자에 대한 지원을 국제인도법 준수 여부에 따라 재검토한다는 내용도 담겼다. 압둘라 국왕은 전쟁 규범의 이중 잣대를 끝내야 한다고 말했고, 구테흐스 사무총장은 가자에서 위반이 잇따랐다고 지적했다.",
+  "numbers": [
+   "133개국"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "The National (12.7)",
+    "url": "https://thenationalnews.com/news/mena/2026/12/07/jordans-king-abdullah-calls-for-end-to-double-standards-in-rules-of-war",
+    "date": "12.7"
+   }
+  ],
+  "country_label": "요르단"
+ },
+ {
+  "id": "s-20261209-05",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-05",
+  "region": "mideast",
+  "countries": [
+   "예멘"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "식량",
+   "접근제한"
+  ],
+  "headline": "사우디 연합군 \"결정적 군사 대응\" 선언, 후티는 리야드 위협… 2022년 휴전 사실상 붕괴",
+  "summary": "후티 탄도미사일이 사우디 지잔 앞바다 파라산 제도 항구의 부두를 맞혔고, 사우디 주도 연합군은 결정적 대응을 예고하며 사나 연료저장소 주변 주민에게 대피를 촉구했다. 후티 측 매체는 사나 공습으로 12명이 다쳤다고 주장했고, 타이즈에서는 어린이 2명을 포함한 민간인 8명이 다쳤다.\n\n유엔은 교전 격화 이후 처음으로 아덴에서 타이즈로 식량과 영양식 373톤을 실은 구호 차량을 보냈다. 정부군의 '예멘의 새벽' 공세가 두 달째 이어지는 가운데 후티는 타이즈와 라헤즈에서 진격했다.",
+  "numbers": [
+   "373톤"
+  ],
+  "note": "사상자 수치는 교전 당사자 측 매체 발표로, 독립적으로 확인되지 않았다(미확인). 이라크: 특이사항 없음.",
+  "sources": [
+   {
+    "title": "Al Jazeera (12.5)",
+    "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+    "date": "12.5"
+   }
+  ],
+  "country_label": "예멘"
+ },
+ {
+  "id": "s-20261209-06",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-07",
+  "region": "ssa",
+  "countries": [
+   "수단"
+  ],
+  "places": [],
+  "orgs": [
+   "OCHA",
+   "WHO"
+  ],
+  "topics": [
+   "분쟁",
+   "실향",
+   "보호"
+  ],
+  "headline": "블루나일 전선 확대로 며칠 새 20만 명 피란… 남코르도판 마을 습격으로 민간인 14명 사망",
+  "summary": "수단군(SAF)은 신속지원군(RSF)의 블루나일 공세에 맞서 병력 수백 명과 중화기를 보냈다. 교전은 주도 다마진에서 약 40km 떨어진 곳까지 다가왔고, RSF는 쿠르무크와 카이산을 장악했다. 현지 감시단체 '긴급 변호사들'은 며칠 사이 20만 명 이상이 집을 떠났다고 집계했다.\n\n남코르도판 알무레이브 일대에서는 RSF 습격으로 민간인 최소 14명이 숨지고 수천 명이 피란했으며, 서코르도판에서는 5~6일 드론 공격 두 건으로 수십 명이 죽거나 다쳤다고 OCHA가 밝혔다. 3일에는 니알라의 구호 숙소가 드론 공격을 받아 유엔이 규탄했다. 세계보건기구(WHO)가 올해 확인한 보건시설 공격은 33건, 사망 198명이다.",
+  "numbers": [
+   "40km",
+   "20만 명",
+   "14명"
+  ],
+  "note": "블루나일 피란민 20만 명은 현지 단체 집계로, 유엔 공식 수치로 교차 확인되지 않았다(미확인).",
+  "sources": [
+   {
+    "title": "The National (12.7)",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/07/sudans-military-moves-troops-into-blue-nile-region-to-counter-rsf-offensive/",
+    "date": "12.7"
+   },
+   {
+    "title": "Al Jazeera (12.8)",
+    "url": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee",
+    "date": "12.8"
+   },
+   {
+    "title": "유엔 뉴스 (12.3)",
+    "url": "https://news.un.org/en/story/2026/12/1168923",
+    "date": "12.3"
+   }
+  ],
+  "country_label": "수단"
+ },
+ {
+  "id": "s-20261209-07",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-08",
+  "region": "ssa",
+  "countries": [
+   "에티오피아"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "식량",
+   "재난"
+  ],
+  "headline": "티그라이 가뭄과 교전 겹쳐 390만 명 긴급 식량 필요… 가축 353만 마리 위협",
+  "summary": "지역 평가에 따르면 티그라이에서 390만 명이 긴급 식량 지원을 필요로 하고 가축 약 353만 마리가 위협받고 있다. 기근조기경보체계네트워크(FEWS NET)는 일부 지역이 2027년 1월까지 위기 단계에 머물 수 있다고 전망했다. 기근은 공식 선포되지 않았다.",
+  "numbers": [
+   "390만 명",
+   "353만 마리"
+  ],
+  "note": "390만 명은 지역 당국 평가로, 유엔 공식 수치와 교차 확인하지 못했다(미확인).",
+  "sources": [
+   {
+    "title": "allAfrica (12.8)",
+    "url": "https://allafrica.com/stories/202612080122.html",
+    "date": "12.8"
+   }
+  ],
+  "country_label": "에티오피아"
+ },
+ {
+  "id": "s-20261209-08",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-06",
+  "region": "ssa",
+  "countries": [
+   "DR콩고",
+   "부룬디"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "실향",
+   "정치"
+  ],
+  "headline": "카빌라의 국가재건전선, 우비라 북쪽 루붕기 장악… 부룬디로 1,725명 넘어가",
+  "summary": "조제프 카빌라 전 대통령이 이끄는 국가재건전선(FRN)이 남키부 루붕기를 장악해 우비라에서 약 65km 거리까지 내려왔다. 카빌라는 추가 교전 준비를 지시했고, 정부는 FRN을 AFC/M23의 연장으로 본다. 국제구조위원회(IRC)는 한 주 동안 우비라 일대에서 부룬디로 최소 1,725명이 넘어갔으며 대부분 어린이라고 밝혔다.\n\n한편 킨샤사는 우간다군 사령관의 왈리칼레 진격 발언에 항의해 우간다 외교 대표를 초치했다. 양국은 외교로 풀겠다고 했지만, 민주군사동맹(ADF)을 겨냥한 공동 작전 '슈자'에 영향을 줄 수 있다.",
+  "numbers": [
+   "65km",
+   "1,725명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Al Jazeera (12.6)",
+    "url": "https://aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira",
+    "date": "12.6"
+   },
+   {
+    "title": "allAfrica (12.4)",
+    "url": "https://allafrica.com/stories/202612040128.html",
+    "date": "12.4"
+   }
+  ],
+  "country_label": "DR콩고, 부룬디"
+ },
+ {
+  "id": "s-20261209-09",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-08",
+  "region": "ssa",
+  "countries": [
+   "DR콩고"
+  ],
+  "places": [],
+  "orgs": [
+   "WHO"
+  ],
+  "topics": [
+   "보건",
+   "접근제한",
+   "분쟁"
+  ],
+  "headline": "에볼라 확진 약 1만 3천 명, 사망 6,200명 넘어… 북키부 학살로 민간인 96명 희생",
+  "summary": "세계보건기구는 5월 15일 이후 확진 약 1만 3천 명, 사망 6,200명 이상이며 3,600명 넘게 회복했다고 밝혔다. 8개 발병 주 가운데 5곳에서 전파가 계속되고, 신규 환자의 96%가 북키부와 이투리에서 나온다.\n\n이투리 27번 국도 주변 보건구역 7곳은 대응 인력 접근이 거의 끊겼다. 북키부에서는 학살 두 건으로 민간인 96명이 숨졌고, 지난주 세계보건기구 협력 물류업체 운전기사 2명이 살해됐다.",
+  "numbers": [
+   "1만 3천 명",
+   "6,200명",
+   "96명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 제네바 사무소 (12.8)",
+    "url": "https://www.unognewsroom.org/story/en/3356/un-geneva-press-briefing-08-december-2026",
+    "date": "12.8"
+   }
+  ],
+  "country_label": "DR콩고"
+ },
+ {
+  "id": "s-20261209-10",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-08",
+  "region": "ssa",
+  "countries": [
+   "나이지리아"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "실향",
+   "보호"
+  ],
+  "headline": "플래토주 바르킨라디 연쇄 습격 사망 최소 80명… 주민 단체 \"98명 사망, 3,300명 실향\"",
+  "summary": "국제앰네스티는 12월 3~5일 플래토주 바르킨라디 지역 7개 마을 습격으로 최소 80명이 숨졌다며 당국에 공동체 보호와 책임 규명을 촉구했다. 베롬청년단체는 사망 98명, 실종 11명, 실향 3,300명 이상, 가옥 1,000채 이상 파괴로 집계했다.\n\n셰티마 부통령은 티누부 대통령이 즉각 수사와 배후 검거를 지시했다고 밝혔다. 한 풀라니 공동체 지도자는 같은 폭력 사태로 풀라니 주민도 최소 42명 숨졌다고 주장했다.",
+  "numbers": [
+   "80명",
+   "3,300명"
+  ],
+  "note": "98명, 3,300명은 주민 단체 발표이며 정부나 유엔이 확인한 수치는 아니다(미확인).",
+  "sources": [
+   {
+    "title": "국제앰네스티 (12.8)",
+    "url": "https://www.amnesty.org/en/latest/news/2026/12/nigeria-plateau-killings/",
+    "date": "12.8"
+   },
+   {
+    "title": "P.M. News (12.7)",
+    "url": "https://pmnewsnigeria.com/2026/12/07/plateau-killings-death-toll-hits-98-11-missing-3300-displaced/",
+    "date": "12.7"
+   }
+  ],
+  "country_label": "나이지리아"
+ },
+ {
+  "id": "s-20261209-11",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-04",
+  "region": "ssa",
+  "countries": [
+   "소말리아"
+  ],
+  "places": [],
+  "orgs": [
+   "WHO"
+  ],
+  "topics": [
+   "보건",
+   "실향",
+   "자금"
+  ],
+  "headline": "콜레라 의심 환자 주간 2,514건으로 올해 최다… 홍수 실향 1만 5천 명, 대응계획 36% 충족",
+  "summary": "세계보건기구는 지난주 급성 수인성 설사와 콜레라 의심 환자가 2,514건으로 올해 최다였고, 누적 4만 2천 건을 넘었다고 밝혔다. 홍수로 1만 5천 명 이상이 실향했고, 540만 명이 위기 수준 기아에 처해 있다. 디프테리아 의심 환자는 3주 새 45% 늘었다.\n\n보건시설 1,455곳 가운데 완전히 가동되는 곳은 약 3분의 1이다. 인도적 대응계획의 자금 충족률은 36%다.",
+  "numbers": [
+   "2,514건",
+   "36%"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 제네바 정례 브리핑 (12.4)",
+    "url": "https://www.ungeneva.org/ru/news-media/press-briefing/2026/12/un-geneva-press-briefing-0",
+    "date": "12.4"
+   }
+  ],
+  "country_label": "소말리아"
+ },
+ {
+  "id": "s-20261209-12",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-04",
+  "region": "ssa",
+  "countries": [
+   "에티오피아"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "정치"
+  ],
+  "headline": "의회, 아비 총리의 집행권 대통령 취임 길 여는 개헌안 승인… 분리독립권 삭제",
+  "summary": "에티오피아 의회가 아비 아흐메드 총리가 집행권을 가진 대통령이 될 수 있도록 하는 개헌안을 승인했다. 아비 총리는 내년 4월 6년 임기로 취임할 것으로 예상되며 한 차례 재선이 가능하다. 개헌안은 헌법상 분리독립권도 없앴고, 지방의회 가운데 티그라이만 반대했다.",
+  "numbers": [],
+  "note": "",
+  "sources": [
+   {
+    "title": "allAfrica (12.4)",
+    "url": "https://allafrica.com/stories/202612040128.html",
+    "date": "12.4"
+   }
+  ],
+  "country_label": "에티오피아"
+ },
+ {
+  "id": "s-20261209-13",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-08",
+  "region": "ssa",
+  "countries": [
+   "말리"
+  ],
+  "places": [
+   "사헬"
+  ],
+  "orgs": [],
+  "topics": [
+   "보호",
+   "정치"
+  ],
+  "headline": "휴먼라이츠워치 \"말리군, 다바에서 풀라니 민간인 5명 고문 후 처형\"… 아프리카인권위 규탄 촉구",
+  "summary": "휴먼라이츠워치는 11월 5일 다바에서 구금된 풀라니족 민간인 5명(노인 4명, 16세 소년 1명)이 군인들에게 고문당한 뒤 처형됐다고 밝히며 아프리카인권위원회의 규탄을 요구했다. 니제르에서는 8월 체제 전복 모의 혐의로 전직 장관 2명이 4일 구속됐다.",
+  "numbers": [
+   "5명"
+  ],
+  "note": "남수단(총선 2027년 2월 11일로 연기된 뒤 새 발표 없음), 부르키나파소, 차드, 카메룬, 중앙아프리카공화국, 모잠비크, 짐바브웨, 에리트레아: 특이사항 없음.",
+  "sources": [
+   {
+    "title": "allAfrica (12.8)",
+    "url": "https://allafrica.com/stories/202612080122.html",
+    "date": "12.8"
+   },
+   {
+    "title": "Rio Times 아프리카 브리프 (12.8)",
+    "url": "https://www.riotimesonline.com/africa-intelligence-brief-tuesday-december-8-2026/",
+    "date": "12.8"
+   }
+  ],
+  "country_label": "말리, 사헬"
+ },
+ {
+  "id": "s-20261209-14",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-07",
+  "region": "myanmar",
+  "countries": [
+   "미얀마"
+  ],
+  "places": [],
+  "orgs": [
+   "UNSC",
+   "OHCHR",
+   "ASEAN"
+  ],
+  "topics": [
+   "분쟁",
+   "보호",
+   "정치"
+  ],
+  "headline": "안보리 미얀마 회의 \"11월 20~28일 공습 약 114건, 80명 사망\"… 튀르크 최고대표 국제형사재판소 회부 촉구",
+  "summary": "7일 안보리 회의에서 줄리 비숍 유엔 특사는 11월 20~28일 전국에서 공습 약 114건이 보고됐고 약 80명이 숨졌다고 전하며, 아웅산수치를 포함한 자의적 구금자 석방을 요구했다. 아세안 의장국 특사는 지난 1년 100차례 넘게 당사자들과 접촉했지만 상호 불신으로 대화가 막혀 있다고 보고했다.\n\n폴커 튀르크 유엔 인권최고대표는 제네바 인권이사회 특별회기에서 11월 19일 국제사법재판소(ICJ)의 제노사이드 협약 위반 판결을 들어 안보리가 미얀마 사태를 국제형사재판소(ICC)에 회부해야 한다고 촉구했다. 콕스바자르에는 로힝야 난민 약 130만 명이 머물고 있다.",
+  "numbers": [
+   "114건",
+   "80명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 뉴스 (12.7)",
+    "url": "https://news.un.org/en/story/2026/12/1168947",
+    "date": "12.7"
+   }
+  ],
+  "country_label": "안보리, 인권"
+ },
+ {
+  "id": "s-20261209-15",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-04",
+  "region": "myanmar",
+  "countries": [
+   "태국"
+  ],
+  "places": [],
+  "orgs": [
+   "UNHCR"
+  ],
+  "topics": [
+   "실향",
+   "보건",
+   "자금"
+  ],
+  "headline": "매솟 국경 진료소 설립자 신시아 마웅, 난센 난민상 아시아태평양 수상… 진료소 자금 30~40% 감소",
+  "summary": "유엔난민기구는 1989년 태국 미얀마 국경에 진료소를 세운 신시아 마웅 박사를 난센 난민상 아시아태평양 수상자로 선정했다. 직원 6명으로 시작한 진료소는 600명 이상으로 커졌고 의료인력 4,000명 이상을 길렀지만, 자금은 약 30~40% 줄었다. 시상식은 12월 8일 제네바에서 열렸다.",
+  "numbers": [
+   "4,000명",
+   "30~40%"
+  ],
+  "note": "라카인과 방글라데시 국경: 지난 48시간 안에 확인된 신규 피해 보도 없음.",
+  "sources": [
+   {
+    "title": "유엔 제네바 정례 브리핑 (12.4)",
+    "url": "https://www.ungeneva.org/ru/news-media/press-briefing/2026/12/un-geneva-press-briefing-0",
+    "date": "12.4"
+   }
+  ],
+  "country_label": "태국 국경"
+ },
+ {
+  "id": "s-20261209-16",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-02",
+  "region": "png",
+  "countries": [
+   "파푸아뉴기니"
+  ],
+  "places": [
+   "부건빌"
+  ],
+  "orgs": [],
+  "topics": [
+   "정치"
+  ],
+  "headline": "의회, 부건빌 독립 주민투표 결과 비준 부결(81 대 25)… 마라페 총리 \"15년 자치 기간\" 제안",
+  "summary": "파푸아뉴기니 의회는 2일 2019년 주민투표(독립 찬성 97.7%) 결과 인정안을 반대 81표, 찬성 25표로 부결했다. 통과에는 4분의 3 찬성이 필요했다. 마라페 총리는 15년간 자치, 경제 역량 강화, 제도 정비를 거친 뒤 독립 문제를 다시 다룰 수 있다고 제안했다.\n\n부건빌 지도부는 2027년 9월 자치 선언을 시작으로 10년 안에 독립을 목표로 한다고 밝혀 왔고, 동의 없는 독립 선언 가능성도 내비쳤다. 지역 지도자들은 좌절이 폭력으로 번지지 않도록 자제를 당부했다. 리오틴토는 판구나 광산 피해 기금에 2억 5천만 달러를 내기로 했다.",
+  "numbers": [
+   "97.7%"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Al Jazeera (12.2)",
+    "url": "https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence",
+    "date": "12.2"
+   },
+   {
+    "title": "UCA News (12.3경)",
+    "url": "https://www.ucanews.com/news/papua-new-guinea-rejects-independence-for-bougainville-region/116496",
+    "date": "12.3"
+   }
+  ],
+  "country_label": "부건빌"
+ },
+ {
+  "id": "s-20261209-17",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-01",
+  "region": "png",
+  "countries": [
+   "파푸아뉴기니"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "정치"
+  ],
+  "headline": "포트모르즈비 에리마 충돌로 50명 넘게 체포… 2027년 예산 331억 키나 편성",
+  "summary": "수도 포트모르즈비 에리마 지역에서 경찰과 주민 사이 폭력 충돌이 일어나 50명 이상이 체포됐다. 마라페 총리는 무법 행위를 규탄하고 경찰에 시내 각 공동체 진입을 지시했다. 정부는 지출 331억 2천만 키나, 세입 333억 7천만 키나 규모의 2027년 예산안을 의회에 냈다.",
+  "numbers": [
+   "50명",
+   "331억 2천만 키나"
+  ],
+  "note": "지난 48시간 안에 파푸아뉴기니 부족 분쟁이나 재난 관련 신규 보도는 확인되지 않아 12월 1~7일 자료를 실었다.",
+  "sources": [
+   {
+    "title": "Islands Business (12.1)",
+    "url": "https://islandsbusiness.com/news-break/marape-condemns-lawlessness-after-violent-erima-clash-backs-police-intervention/",
+    "date": "12.1"
+   },
+   {
+    "title": "The National (12.7)",
+    "url": "https://www.thenational.com.pg/2027-budget-a-milestone-in-economic-recovery-says-marape/",
+    "date": "12.7"
+   }
+  ],
+  "country_label": "치안, 예산"
+ },
+ {
+  "id": "s-20261209-18",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-07",
+  "region": "intl",
+  "countries": [],
+  "places": [],
+  "orgs": [
+   "OCHA"
+  ],
+  "topics": [
+   "자금"
+  ],
+  "headline": "2027년 세계인도지원개관 발표, 41개국 1억 4,800만 명에 370억 달러 호소",
+  "summary": "유엔과 협력기관은 7일 제네바에서 2027년 인도적 호소 370억 달러를 발표했다. 대상은 1억 4,800만 명으로 1년 전보다 1,300만 명 늘었고, 29개 대응계획이 41개국을 포괄한다. 최대 호소는 팔레스타인 점령지 46억 달러, 수단 33억 달러, 시리아 29억 달러, 우크라이나 27억 달러다. 올해는 9,500만 명이 지원을 받았지만 심각한 수요가 있는 3,100만 명은 자금과 접근 부족으로 받지 못했다.",
+  "numbers": [
+   "370억 달러",
+   "1억 4,800만 명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "allAfrica, 유엔 뉴스 (12.7)",
+    "url": "https://allafrica.com/stories/202612070188.html",
+    "date": "12.7"
+   },
+   {
+    "title": "유엔 인도주의업무조정국 (12.7)",
+    "url": "https://www.unocha.org/publications/report/world/global-humanitarian-overview-2027-7-december-2026",
+    "date": "12.7"
+   }
+  ],
+  "country_label": "유엔 인도주의업무조정국"
+ },
+ {
+  "id": "s-20261209-19",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-08",
+  "region": "intl",
+  "countries": [],
+  "places": [],
+  "orgs": [
+   "UNSC",
+   "UNSG"
+  ],
+  "topics": [
+   "보건",
+   "보호"
+  ],
+  "headline": "결의 2840호 채택, 분쟁 중 의료시설 공격 규탄… 2025년 보건 공격 1,356건, 사망 1,980명",
+  "summary": "안보리는 7일 덴마크가 낸 결의 2840호를 찬성 13, 기권 2(러시아, 미국)로 채택했다. 결의는 같은 장소를 거듭 때리는 이른바 '더블탭' 공격을 포함한 의료 공격을 규탄하고 의료진의 안전 통행을 요구하며, 제재 등 추가 조치를 검토하겠다고 밝혔다. 사무총장 보고서에 따르면 2025년 18개 분쟁지에서 보건 공격 1,356건으로 1,980명이 숨졌다.",
+  "numbers": [
+   "2840호",
+   "1,356건"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 뉴스 (12.8)",
+    "url": "https://news.un.org/en/story/2026/12/1168955",
+    "date": "12.8"
+   }
+  ],
+  "country_label": "안보리"
+ },
+ {
+  "id": "s-20261209-20",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-08",
+  "region": "intl",
+  "countries": [],
+  "places": [],
+  "orgs": [
+   "UNFPA"
+  ],
+  "topics": [
+   "보호",
+   "보건",
+   "자금"
+  ],
+  "headline": "2027년 인도적 호소 10억 달러 발표… 올해 성폭력 대응 재원 50% 가까이 줄어",
+  "summary": "유엔인구기금(UNFPA)은 32개 국가와 지역의 여성, 소녀, 청년 2,600만 명(임신부 약 800만 명 포함)을 위해 10억 달러를 호소했다. 절반 가까이가 아프가니스탄, DR콩고, 팔레스타인 점령지, 수단, 예멘에 쓰인다. 2026년 호소는 57%가 미충족이었고, 모성보건시설 479곳과 생존자 보호공간 266곳 지원을 중단했다.",
+  "numbers": [
+   "2,600만 명",
+   "57%"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 제네바 사무소 (12.8)",
+    "url": "https://www.unognewsroom.org/story/en/3356/un-geneva-press-briefing-08-december-2026",
+    "date": "12.8"
+   }
+  ],
+  "country_label": "유엔인구기금"
+ },
+ {
+  "id": "s-20261209-21",
+  "issue": 37,
+  "issue_date": "2026-12-09",
+  "date": "2026-12-04",
+  "region": "intl",
+  "countries": [],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "자금"
+  ],
+  "headline": "제15차 국제부채관리회의 개막… 37억 명이 보건, 교육보다 이자 지출이 많은 나라에 살아",
+  "summary": "유엔무역개발회의(UNCTAD)는 7~9일 제네바에서 제15차 국제부채관리회의를 열었다. 개발도상국은 지난해 순이자로 약 1조 달러를 냈고, 37억 명이 보건이나 교육보다 이자 지출이 많은 나라에 산다. 9일에는 튀르크 인권최고대표 기자회견과 세계말라리아보고서 공개가 예정돼 있다.",
+  "numbers": [
+   "1조 달러",
+   "37억 명"
+  ],
+  "note": "지난 48시간 안에 한국 정부(외교부, 한국국제협력단)의 새 인도적 지원이나 국제기구 기여 발표는 확인되지 않았다.",
+  "sources": [
+   {
+    "title": "유엔 제네바 정례 브리핑 (12.4)",
+    "url": "https://www.ungeneva.org/ru/news-media/press-briefing/2026/12/un-geneva-press-briefing-0",
+    "date": "12.4"
+   }
+  ],
+  "country_label": "유엔무역개발회의, 일정"
  }
 ]
