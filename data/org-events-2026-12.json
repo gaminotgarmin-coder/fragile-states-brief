@@ -460,5 +460,223 @@
    "요르단",
    "팔레스타인"
   ]
+ },
+ {
+  "id": "o-20261210-01",
+  "issue": 38,
+  "issue_date": "2026-12-10",
+  "date": "2026-12-09",
+  "org": "UNSC",
+  "also": [
+   "UNGA"
+  ],
+  "type": "일정",
+  "title": "안보리, 차기 사무총장 선출 11차 비공식 투표 이번 주 실시 예정",
+  "summary": "안보리는 7월부터 결론을 내지 못한 차기 사무총장 비공식 투표를 이번 주 다시 열 예정이다. 11월 30일 투표에서 라나 누세이베 아랍에미리트 국무장관은 지지 8표로 기준인 9표에 1표 모자랐고, 반대한 상임이사국은 하나로 줄었다.\n\n구테흐스 사무총장 임기가 연말에 끝나며, 안보리 합의 뒤 총회 승인이 필요하다.",
+  "numbers": [
+   "8표",
+   "9표"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Kaieteur News (12.9)",
+    "url": "https://kaieteurnewsonline.com/2026/12/09/security-council-plans-11th-poll-in-effort-to-agree-on-new-un-chief/",
+    "date": "12.9"
+   }
+  ],
+  "countries": []
+ },
+ {
+  "id": "o-20261210-02",
+  "issue": 38,
+  "issue_date": "2026-12-10",
+  "date": "2026-12-09",
+  "org": "OHCHR",
+  "also": [],
+  "type": "성명",
+  "title": "튀르크 인권최고대표 연말 기자회견, 청년 시위 탄압 우려와 AI 규제 촉구",
+  "summary": "폴커 튀르크 인권최고대표는 세계인권의 날을 하루 앞둔 9일 제네바에서 부패와 생활고에 항의하는 청년 시위에 대한 무력 진압과 인터넷 차단을 우려했다. 인공지능 설계와 감독의 규제와 투명성을 요구했다.\n\n아프가니스탄 탈레반의 아동 결혼 허용 법령과 이란의 여성 복장 규제를 비판했다.",
+  "numbers": [],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 제네바 뉴스룸 (12.9)",
+    "url": "https://www.unognewsroom.org/story/en/3359/end-of-year-press-conference-by-un-high-commissioner-for-human-rights-volker-tuerk",
+    "date": "12.9"
+   }
+  ],
+  "countries": [
+   "수단",
+   "아프가니스탄",
+   "이란"
+  ]
+ },
+ {
+  "id": "o-20261210-03",
+  "issue": 38,
+  "issue_date": "2026-12-10",
+  "date": "2026-12-08",
+  "org": "UNSG",
+  "also": [
+   "WHO"
+  ],
+  "type": "회의",
+  "title": "2026 유엔 물 회의 아부다비 개막(8~10일), 21억 명 안전한 식수 없어",
+  "summary": "아랍에미리트와 세네갈이 공동 주최한 유엔 물 회의가 8일 개막했다. 2024년 기준 21억 명이 안전하게 관리되는 식수를, 34억 명이 안전한 위생시설을 이용하지 못하며 85% 국가가 물 관리 재원이 부족하다고 보고했다.\n\n세계보건기구는 회의장에서 2000~2023년 물과 위생 관련 질병 부담 새 추정치를 공개했다.",
+  "numbers": [
+   "21억 명",
+   "34억 명",
+   "96억 달러"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Smart Water Magazine",
+    "url": "https://smartwatermagazine.com/news/smart-water-magazine/un-water-conference-meets-in-abu-dhabi-with-2-1-billion-people-lacking-safely-managed-drinking-water",
+    "date": "12.8"
+   },
+   {
+    "title": "유엔 제네바 정례 브리핑 (12.8)",
+    "url": "https://www.unognewsroom.org/story/en/3356/un-geneva-press-briefing-08-december-2026",
+    "date": "12.8"
+   }
+  ],
+  "countries": []
+ },
+ {
+  "id": "o-20261210-04",
+  "issue": 38,
+  "issue_date": "2026-12-10",
+  "date": "2026-12-08",
+  "org": "UNHCR",
+  "also": [],
+  "type": "회의",
+  "title": "유엔난민기구 고등판무관 대화 폐막, 차드가 2027 글로벌난민포럼 공동개최국으로",
+  "summary": "유엔난민기구는 7~8일 제네바에서 고등판무관 보호와 해법 대화를 열었고 차드가 2027년 글로벌난민포럼 공동개최국으로 정해졌다.\n\n8일에는 난민 고등교육 접근을 넓히는 '에이밍 하이어' 구상을 출범했다.",
+  "numbers": [],
+  "note": "",
+  "sources": [
+   {
+    "title": "AFREEQUE (12.9)",
+    "url": "https://afreeque.com/en/news/chad-to-co-host-global-refugee-forum-in-2027",
+    "date": "12.9"
+   },
+   {
+    "title": "유엔 제네바 정례 브리핑 (12.8)",
+    "url": "https://www.unognewsroom.org/story/en/3356/un-geneva-press-briefing-08-december-2026",
+    "date": "12.8"
+   }
+  ],
+  "countries": [
+   "차드"
+  ]
+ },
+ {
+  "id": "o-20261210-05",
+  "issue": 38,
+  "issue_date": "2026-12-10",
+  "date": "2026-12-08",
+  "org": "OCHA",
+  "also": [],
+  "type": "보고서",
+  "title": "유엔 인도주의업무조정국, 모잠비크 카보델가도 2주 새 5만 4,880명 실향 긴급 보고",
+  "summary": "11월 28일~12월 7일 무장세력 공격으로 카보델가도에서 최소 5만 4,880명이 실향했고 절반 이상이 어린이다. 발라마에서만 약 3만 7천 명이 등록됐다.\n\n피해 지역이 2026~2027년 대응계획 우선지역에서 빠져 있어 구호기관이 기존 지역 자원을 돌려쓰고 있다.",
+  "numbers": [
+   "5만 4,880명",
+   "3만 7천 명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "The Defense Post (12.9)",
+    "url": "https://thedefensepost.com/2026/12/09/insurgent-attacks-northern-mozambique/",
+    "date": "12.9"
+   }
+  ],
+  "countries": [
+   "모잠비크"
+  ]
+ },
+ {
+  "id": "o-20261210-06",
+  "issue": 38,
+  "issue_date": "2026-12-10",
+  "date": "2026-12-08",
+  "org": "WHO",
+  "also": [],
+  "type": "성명",
+  "title": "세계보건기구, DR콩고 에볼라 대응 물자 운송 기사 2명 피살 발표",
+  "summary": "세계보건기구 에볼라 대응 책임자는 8일 비아카토 인근에서 계약 물류업체 운전기사 2명이 총에 맞아 숨졌다고 밝혔다. 이투리 27번 도로 교전으로 보건구역 7곳이 고립됐고 추적이 끊긴 접촉자는 1,000명을 넘는다.\n\n세계보건기구는 폭력 중단과 인도적 접근 보장을 요구했다.",
+  "numbers": [
+   "2명",
+   "7곳",
+   "1,000명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 제네바 정례 브리핑 녹취 (12.8)",
+    "url": "https://transcripts.un.org/en/briefing/geneva/2026-12-08",
+    "date": "12.8"
+   }
+  ],
+  "countries": [
+   "DR콩고"
+  ]
+ },
+ {
+  "id": "o-20261210-07",
+  "issue": 38,
+  "issue_date": "2026-12-10",
+  "date": "2026-12-09",
+  "org": "IOM",
+  "also": [],
+  "type": "자금",
+  "title": "국제이주기구, 미국 1천만 달러로 파푸아뉴기니 엘니뇨 재난 대비 사업 시행",
+  "summary": "미국 정부가 파푸아뉴기니 재난 대비 사업에 1천만 달러(약 4,600만 키나)를 지원하고 국제이주기구가 국가재난센터와 7개 주 재난센터와 함께 시행한다.\n\n첫 대상은 웨스턴하일랜즈, 엥가, 모로베, 뉴아일랜드, 밀른베이, 부건빌 자치지역이다.",
+  "numbers": [
+   "1천만 달러"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "PACNEWS (12.9)",
+    "url": "https://islandsbusiness.com/pacnews/pacnews-three-09-december-2026/",
+    "date": "12.9"
+   }
+  ],
+  "countries": [
+   "파푸아뉴기니"
+  ]
+ },
+ {
+  "id": "o-20261210-08",
+  "issue": 38,
+  "issue_date": "2026-12-10",
+  "date": "2026-12-08",
+  "org": "OCHA",
+  "also": [
+   "IOM"
+  ],
+  "type": "성명",
+  "title": "유엔 인도주의업무조정국, 서코르도판 드론 공격 민간인 수십 명 사상 경고",
+  "summary": "유엔 인도주의업무조정국은 8일 서코르도판 드론 공격으로 여성과 어린이를 포함한 민간인 수십 명이 죽거나 다쳤다고 밝혔다. 국제이주기구에 따르면 블루나일주 바우에서 한 주 새 8,300가구가 피란했다.\n\n2026년 수단 인도적 대응계획은 29억 달러 중 14억 7천만 달러만 확보됐다.",
+  "numbers": [
+   "8,300가구",
+   "29억 달러",
+   "14억 7천만 달러"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "아나돌루 통신 인용 (12.8)",
+    "url": "https://tafs.uz/en/2026/12/08/un-reports-dozens-of-civilians-killed-and-wounded-by-drone-strikes-in-west-kordofan",
+    "date": "12.8"
+   }
+  ],
+  "countries": [
+   "수단"
+  ]
  }
 ]
