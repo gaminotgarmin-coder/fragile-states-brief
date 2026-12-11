@@ -887,5 +887,193 @@
   "countries": [
    "DR콩고"
   ]
+ },
+ {
+  "id": "o-20261212-01",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-11",
+  "org": "UNSC",
+  "also": [],
+  "type": "결의",
+  "title": "안보리, 수단 제재(결의 1591호 체제) 2개월 기술적 연장, 2027년 2월 12일까지",
+  "summary": "안보리는 11일 수단 제재 체제를 2027년 2월 12일까지, 전문가패널 임무를 3월 12일까지 연장하는 안을 15개국 만장일치로 채택했다.\n\n다르푸르 밖으로의 무기금수 확대와 드론 규제, 전문가패널 권한 확대안은 러시아와 중국의 반대로 빠졌고 미국, 영국, 덴마크, 그리스는 결과가 불충분하다고 비판했다.",
+  "numbers": [
+   "15개국 만장일치",
+   "2027년 2월 12일"
+  ],
+  "note": "새 결의 번호는 확인하지 못했다.",
+  "sources": [
+   {
+    "title": "Radio Tamazuj (12.11)",
+    "url": "https://www.radiotamazuj.org/en/news/article/un-security-council-extends-sudan-sanctions-for-two-months",
+    "date": "12.11"
+   },
+   {
+    "title": "아나돌루 통신 (12.11)",
+    "url": "https://www.aa.com.tr/en/world/un-security-council-extends-sudan-sanctions-regime-for-2-months/4156122",
+    "date": "12.11"
+   }
+  ],
+  "countries": [
+   "수단"
+  ]
+ },
+ {
+  "id": "o-20261212-02",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-09",
+  "org": "WHO",
+  "also": [
+   "UNSC"
+  ],
+  "type": "성명",
+  "title": "세계보건기구 사무총장, 안보리에 DR콩고 에볼라 대응 위한 6개월 인도적 휴전 요청",
+  "summary": "테드로스 사무총장은 안보리에 DR콩고 동부에서 6개월 인도적 휴전을 채택해 달라고 요청하며 치안 부재를 에볼라 대응의 가장 큰 장애로 꼽았다.\n\n5월 이후 확진 1만 2,700건, 사망 6,300명을 넘었고 보건 인력과 시설 공격은 119건이 확인됐다. 폭력이 없는 4개 주에서는 전파가 멈췄으나 분쟁 중인 4개 주에서는 계속되고 있다.",
+  "numbers": [
+   "1만 2,700건",
+   "6,300명",
+   "119건"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Al Jazeera (12.10)",
+    "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak",
+    "date": "12.10"
+   }
+  ],
+  "countries": [
+   "DR콩고"
+  ]
+ },
+ {
+  "id": "o-20261212-03",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-11",
+  "org": "UNHCR",
+  "also": [],
+  "type": "호소",
+  "title": "유엔난민기구, 월동 지원 추가 재원 호소, 아프가니스탄 380만 명과 시리아 230만 명 긴급 지원 필요",
+  "summary": "유엔난민기구는 11일 제네바 브리핑에서 아프가니스탄 380만 명, 시리아 230만 명이 긴급 월동 지원을 필요로 한다며 공여국에 쉼터 지원을 우선해 달라고 요청했다.\n\n우크라이나에서는 전면 침공 이후 주택 300만 채 이상이 파괴됐다.",
+  "numbers": [
+   "380만 명",
+   "230만 명",
+   "300만 채"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 제네바 정례 브리핑 (12.11)",
+    "url": "https://www.unognewsroom.org/story/en/3360/un-geneva-press-briefing-11-december-2026",
+    "date": "12.11"
+   }
+  ],
+  "countries": [
+   "아프가니스탄",
+   "시리아",
+   "우크라이나",
+   "레바논"
+  ]
+ },
+ {
+  "id": "o-20261212-04",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-11",
+  "org": "WHO",
+  "also": [
+   "WB"
+  ],
+  "type": "보고서",
+  "title": "세계보건기구, 보편적 의료보장의 날 앞두고 「세계 보건재정 현황 2026」 주요 내용 공개",
+  "summary": "세계보건기구는 세계 인구 절반 이상이 필수 보건서비스를 받지 못하고 21억 명이 본인부담 의료비로 재정난을 겪는다며 각국에 보건 예산 보호를 촉구했다.\n\n12일 도쿄에서 일본 정부, 세계은행과 함께 보편적 의료보장 지식허브 고위급 포럼을 연다.",
+  "numbers": [
+   "21억 명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 제네바 정례 브리핑 (12.11)",
+    "url": "https://www.unognewsroom.org/story/en/3360/un-geneva-press-briefing-11-december-2026",
+    "date": "12.11"
+   }
+  ],
+  "countries": []
+ },
+ {
+  "id": "o-20261212-05",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-11",
+  "org": "UNICEF",
+  "also": [],
+  "type": "일정",
+  "title": "유니세프 창설 80주년, 뉴욕 유엔총회장에서 기념행사",
+  "summary": "유니세프는 11일 뉴욕 유엔본부 총회장에서 창설 80주년 기념행사를 열고, 지난 80년간 아동 지표 변화를 정리한 자료를 공개했다.",
+  "numbers": [
+   "80주년"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 제네바 정례 브리핑 (12.11)",
+    "url": "https://www.unognewsroom.org/story/en/3360/un-geneva-press-briefing-11-december-2026",
+    "date": "12.11"
+   }
+  ],
+  "countries": []
+ },
+ {
+  "id": "o-20261212-06",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-11",
+  "org": "PKO",
+  "also": [],
+  "type": "일정",
+  "title": "라크루아 유엔 평화활동 사무차장, 총선 앞둔 유엔 남수단 임무단 방문",
+  "summary": "장피에르 라크루아 평화활동 사무차장이 12월 22일 총선을 앞둔 남수단을 찾아 유엔 남수단 임무단(UNMISS)을 방문하고 있다.",
+  "numbers": [],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 제네바 정례 브리핑 (12.11)",
+    "url": "https://www.unognewsroom.org/story/en/3360/un-geneva-press-briefing-11-december-2026",
+    "date": "12.11"
+   }
+  ],
+  "countries": [
+   "남수단"
+  ]
+ },
+ {
+  "id": "o-20261212-07",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-11",
+  "org": "UNOPS",
+  "also": [],
+  "type": "성명",
+  "title": "유엔프로젝트조달기구 사무총장, 우크라이나 방문 뒤 즉각적이고 무조건적인 휴전 촉구",
+  "summary": "모레이라 다 시우바 사무총장은 키이우와 하르키우를 방문한 뒤, 11월 기준 전면 침공 이후 민간인 1만 8,000명이 숨지고 약 5만 8,000명이 다쳤다며 즉각적이고 무조건적인 휴전을 촉구했다.\n\n유엔프로젝트조달기구는 1차 보건시설 내 정신건강 공간 60곳을 개보수했다.",
+  "numbers": [
+   "1만 8,000명",
+   "5만 8,000명",
+   "60곳"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 제네바 정례 브리핑 (12.11)",
+    "url": "https://www.unognewsroom.org/story/en/3360/un-geneva-press-briefing-11-december-2026",
+    "date": "12.11"
+   }
+  ],
+  "countries": [
+   "우크라이나"
+  ]
  }
 ]

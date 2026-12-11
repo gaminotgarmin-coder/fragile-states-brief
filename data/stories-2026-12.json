@@ -2717,5 +2717,612 @@
    }
   ],
   "country_label": "인권최고대표"
+ },
+ {
+  "id": "s-20261212-01",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-11",
+  "region": "mideast",
+  "countries": [
+   "팔레스타인"
+  ],
+  "places": [
+   "가자"
+  ],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "보건",
+   "재난"
+  ],
+  "headline": "하루 새 공습과 포격으로 8명 사망… 생후 11일 영아 저체온증으로 숨져, 한 달간 날씨 관련 사망 13명",
+  "summary": "11일 가자시티 사파타위와 자이툰, 마가지와 누세이라트 난민촌, 칸유니스 일대에서 드론 공격과 포격으로 8명이 숨졌다고 와파 통신이 현지 의료진을 인용해 전했다. 피란민 천막을 겨냥한 공격도 여러 건 포함됐다. 가자 보건당국 집계로 2023년 10월 이후 누적 사망자는 7만 4,826명(12월 10일 기준)이다.\n\n폭풍 피해도 이어졌다. 보건부는 생후 11일 된 영아가 저체온증으로 숨졌고, 지난 한 달 비와 추위, 강풍으로 13명이 사망했다고 밝혔다. 10일에는 가자시티에서 천막 위로 벽이 무너지고 건물 일부가 붕괴해 14세 소년 등 5명이 숨졌다. 파손된 채 사람이 사는 건물이 약 2,000동이어서 추가 붕괴 우려가 크다.",
+  "numbers": [
+   "8명",
+   "7만 4,826명",
+   "13명"
+  ],
+  "note": "사망자 수는 가자 보건당국과 민방위 발표로, 유엔 기구의 별도 집계는 확인하지 못했다.",
+  "sources": [
+   {
+    "title": "와파 통신 (12.11)",
+    "url": "https://english.wafa.ps/Pages/Details/177748",
+    "date": "12.11"
+   },
+   {
+    "title": "Arab News, 로이터 (12.10)",
+    "url": "https://www.arabnews.com/middle-east/four-dead-as-heavy-rain-batters-gaza-civil-defense-3015968",
+    "date": "12.10"
+   }
+  ],
+  "country_label": "가자"
+ },
+ {
+  "id": "s-20261212-02",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-11",
+  "region": "mideast",
+  "countries": [
+   "레바논"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "정치",
+   "분쟁"
+  ],
+  "headline": "시위대 총리 관저 포위로 각의 무산… 헤즈볼라 요구는 \"결정 철회\"에서 \"정부 교체\"로",
+  "summary": "헤즈볼라 지지자들이 정부청사를 에워싸 각료회의가 열리지 못했고, 군은 해산에 나서지 않았다. 헤즈볼라 집행위원회의 알리 다무시 위원장은 요구가 받아들여질 때까지 시위를 계속하겠다고 밝혔다. 애초 군사조직 활동 금지 같은 결정의 철회를 요구하던 헤즈볼라는 이제 나와프 살람 총리 정부의 교체를 원하는 쪽으로 기울었다는 분석이 나온다.\n\n나비 베리 국회의장은 헤즈볼라와의 동맹을 재확인했고, 레바논군단은 국가의 단호한 대응을 촉구했다. 이스라엘군은 13일 북부와 점령 중인 레바논 남부에서 훈련을 예고했다. 미국은 레바논 국적자에 대한 임시보호지위(TPS)를 종료한다고 밝혔다.",
+  "numbers": [],
+  "note": "",
+  "sources": [
+   {
+    "title": "Al Jazeera (12.11)",
+    "url": "https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden",
+    "date": "12.11"
+   },
+   {
+    "title": "Just Security 조간 요약 (12.11)",
+    "url": "https://www.justsecurity.org/178219/early-edition-december-11-2026/",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "레바논"
+ },
+ {
+  "id": "s-20261212-03",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-11",
+  "region": "mideast",
+  "countries": [
+   "시리아"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "정치"
+  ],
+  "headline": "시리아, 이스라엘 아이젠코트 새 정부에 \"남부 침투 중단, 억류 3명 즉시 석방\" 요구",
+  "summary": "시리아 외무부는 11일 쿠네이트라의 무샤이리파와 와디 알라카드, 다라의 아비딘에서 벌어진 이스라엘군 작전을 주권 침해로 규정하고, 억류된 시리아인 3명의 무조건 석방을 요구했다. 안보리에는 1974년 병력분리협정 준수와 2024년 12월 이후 진입 지역에서의 철수를 보장해 달라고 요청했다.\n\n이스라엘에서는 10일 의회 표결(찬성 58, 반대 50)로 가디 아이젠코트가 네타냐후 후임 총리에 올랐다. 시리아인권관측소는 11월 한 달 쿠네이트라와 다라, 다마스쿠스 외곽에서 이스라엘군의 침투와 이동을 145건 기록했다.",
+  "numbers": [
+   "3명",
+   "145건"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Arab News (12.11)",
+    "url": "https://www.arabnews.com/middle-east/syria-urges-israels-new-government-to-end-incursions-after-three-detained-in-south-3016157",
+    "date": "12.11"
+   },
+   {
+    "title": "Just Security 조간 요약 (12.11)",
+    "url": "https://www.justsecurity.org/178219/early-edition-december-11-2026/",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "시리아"
+ },
+ {
+  "id": "s-20261212-04",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-11",
+  "region": "mideast",
+  "countries": [
+   "예멘"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁"
+  ],
+  "headline": "후티 \"사우디 공습으로 사나 연료시설에서 8명 사망\"… 호데이다 항구와 사다 교정시설도 타격 주장",
+  "summary": "후티 측 알마시라 방송은 11일 사우디 전투기가 사나 바니마타르 지구의 예멘석유회사 시설 등 주유소를 공습해 8명이 숨지고 12명이 다쳤다고 주장했다. 호데이다 항구에 5차례 공습이 있었고 사다의 교정시설도 맞았다고 했으나 사상자 수는 밝히지 않았다. 사우디는 논평하지 않았다.",
+  "numbers": [
+   "8명"
+  ],
+  "note": "피해 수치는 후티 측 매체 발표로, 독립적으로 확인되지 않았다. 요르단: 특이사항 없음. 서안: 새로 확인된 주요 보도 없음.",
+  "sources": [
+   {
+    "title": "아나돌루 통신 인용 (12.11)",
+    "url": "https://www.anews.com.tr/world/2026/12/11/houthis-report-saudi-airstrikes-on-yemens-sanaa-al-hudaydah-saada",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "예멘"
+ },
+ {
+  "id": "s-20261212-05",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-11",
+  "region": "ssa",
+  "countries": [
+   "수단"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "실향",
+   "분쟁"
+  ],
+  "headline": "남코르도판 새 전선에 피란민 북코르도판으로… 움라와바 일주일 새 1,100가구, 군은 서코르도판 \"최대 작전\" 예고",
+  "summary": "신속지원군(RSF)과 SPLM-북부 연합이 남코르도판 아바시야 타갈리 서쪽 마을들에서 새 전선을 열면서, 일주일 새 약 1,100가구(약 7,000명)가 북코르도판 움라와바로 피란했다. 공식 캠프가 없어 대부분 친척 집에 머물고 있다. 북코르도판 인도적지원위원회에 따르면 엘오베이드 7개 캠프의 실향민은 2만 9,700가구를 넘는다.\n\n수단군은 11일 서코르도판 알풀라, 알누후드, 알무글라드 일대에서 28차례 작전을 벌여 RSF 지휘관들을 사살했다고 주장하며 이 지역 \"최대 특수작전\"을 준비 중이라고 밝혔다. 13개 지역 주민에게는 야간 외출 자제를 당부했다.",
+  "numbers": [
+   "1,100가구(약 7,000명)"
+  ],
+  "note": "교전 성과는 수단군 발표로 독립적으로 확인되지 않았다.",
+  "sources": [
+   {
+    "title": "Sudan Tribune (12.11)",
+    "url": "https://sudantribune.com/article/322258",
+    "date": "12.11"
+   },
+   {
+    "title": "아나돌루 통신 (12.11)",
+    "url": "https://www.aa.com.tr/en/africa/sudanese-army-says-rsf-commanders-killed-in-west-kordofan-operations/4156112",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "수단"
+ },
+ {
+  "id": "s-20261212-06",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-11",
+  "region": "ssa",
+  "countries": [
+   "에티오피아"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "보호"
+  ],
+  "headline": "휴먼라이츠워치 \"정부군, 남부 티그라이 두 도시 불법 포격\"… 알라마타 시장 포격 등 민간인 최소 62명 사상",
+  "summary": "휴먼라이츠워치(HRW)는 11일 보고서에서 9월 말 에티오피아군과 동맹 세력이 남부 티그라이 알라마타와 마이추의 주거지를 포격해 민간인 최소 62명이 죽거나 다쳤다고 밝혔다. 9월 26일 알라마타 시장 포격으로 최소 8명이 숨졌고, 마이추 병원 의사는 이틀간 민간인 사상자 21명(사망 6명)을 보고했다. TPLF 측의 주거지 포격도 조사 대상이라고 덧붙였다.\n\nHRW는 증인 31명을 인터뷰하고 위성사진을 분석했으며, 유엔 인권이사회에 독립 조사기구 설치를 촉구했다. 8월 재개된 교전은 9월 말 아파르와 암하라로 번졌다.",
+  "numbers": [
+   "62명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "휴먼라이츠워치 (12.11)",
+    "url": "https://www.hrw.org/news/2026/12/11/ethiopia-unlawful-shelling-kills-civilians-in-southern-tigray",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "에티오피아"
+ },
+ {
+  "id": "s-20261212-07",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-11",
+  "region": "ssa",
+  "countries": [
+   "DR콩고",
+   "부룬디"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "보호",
+   "정치"
+  ],
+  "headline": "M23 계열 남키부 새 공세에 휴먼라이츠워치 \"인구 밀집지에 중포와 무장 드론\"… 반군 연합 \"부룬디가 중립 약속\" 주장",
+  "summary": "휴먼라이츠워치는 카빌라 전 대통령이 이끄는 '국가재건전선(FRN)' 깃발 아래 M23이 남키부에서 새 공세를 시작했으며, 인구 밀집지에서 중포와 무장 드론이 쓰이고 있다고 경고했다. 르완다와 DR콩고 정부, 정부군이 지원하는 와잘렌도 민병대 모두에 민간인 보호 책임을 물었다. 유엔 조사위원회도 7일 같은 취지의 성명을 냈다.\n\nBBC에 따르면 FRN은 기테가 회담에서 부룬디로부터 중립 보장을 받았다며 부룬디군 철수를 요구했다. 부룬디 정부는 회담 사실을 확인하지 않았고, 반군이 우비라 진격을 노린다는 관측이 나온다.",
+  "numbers": [],
+  "note": "부룬디의 중립 약속은 반군 측 주장으로, 부룬디 정부의 확인이 없다.",
+  "sources": [
+   {
+    "title": "휴먼라이츠워치, allAfrica (12.11)",
+    "url": "https://allafrica.com/stories/202612110165.html",
+    "date": "12.11"
+   },
+   {
+    "title": "allAfrica 아프리카 오늘 (12.11)",
+    "url": "https://allafrica.com/stories/202612110204.html",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "DR콩고, 부룬디"
+ },
+ {
+  "id": "s-20261212-08",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-10",
+  "region": "ssa",
+  "countries": [
+   "DR콩고"
+  ],
+  "places": [],
+  "orgs": [
+   "WHO"
+  ],
+  "topics": [
+   "분쟁",
+   "보건",
+   "실향"
+  ],
+  "headline": "오트우엘레 이시로 인근 ADF 공격으로 주민 수십 명 납치… 세계보건기구는 에볼라 대응 \"6개월 휴전\" 요청",
+  "summary": "10일 오트우엘레주 이시로에서 33km 떨어진 마을에서 정부군과 민주군사동맹(ADF)이 교전했고, 어린이를 포함한 주민 수십 명이 납치됐다. 국도 25호선 통행이 중단되고 이시로 출입이 통제됐으며 왐바와 룽구 주민들이 이시로로 피란했다. 동부의 인도적 대응계획 자금 충족률은 53%(12월 9일 기준)다.\n\n테드로스 세계보건기구 사무총장은 안보리에 6개월 '인도적 휴전'을 요청했다. 5월 이후 확진 1만 2,700건, 사망 6,300명을 넘었고 보건 인력과 시설 공격은 119건이 확인됐다. 폭력이 없는 4개 주에서는 전파가 멈췄지만 분쟁 중인 4개 주에서는 계속되고 있다.",
+  "numbers": [
+   "53%",
+   "1만 2,700건",
+   "6,300명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Afreeque, Actualité.cd 인용 (12.10)",
+    "url": "https://afreeque.com/en/news/army-adf-clashes-near-isiro-in-dr-congo-leave-dozens-of-civilians-abducted",
+    "date": "12.10"
+   },
+   {
+    "title": "Al Jazeera (12.10)",
+    "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak",
+    "date": "12.10"
+   }
+  ],
+  "country_label": "DR콩고"
+ },
+ {
+  "id": "s-20261212-09",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-10",
+  "region": "ssa",
+  "countries": [
+   "소말리아"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "보호",
+   "보건"
+  ],
+  "headline": "바이도아 교전 엿새째, 국경없는의사회 \"병원에 부상자 60명, 병원도 두 차례 피격\"… 정부, 아프리카연합 임무단에 민간인 보호 요청",
+  "summary": "남서부주 임시수도 바이도아에서 6일 시작된 교전으로 베이 지역 병원에 부상자 60명이 실려 왔고 3명이 숨졌으며, 병원 자체도 총격과 포격을 두 차례 맞았다고 국경없는의사회가 8일 밝혔다. 연방 내각은 10일 아프리카연합 지원안정화임무단(AUSSOM)에 민간인 보호를 최우선으로 해 달라고 요청하며 알샤바브와 \"외국 세력\"을 비난했다.\n\n현지 매체는 전 남서부주 대통령 라프타가렌 측 병력이 도시 대부분을 장악했으며, 튀르키예 전투기가 시장과 모스크 등을 타격했다고 보도했다. 튀르키예는 8일 이를 부인했다.",
+  "numbers": [
+   "60명"
+  ],
+  "note": "튀르키예 공습과 민간인 피해 보도는 교차 확인되지 않았다.",
+  "sources": [
+   {
+    "title": "Dawan Africa (12.10)",
+    "url": "https://www.dawan.africa/news/somalia-urges-au-mission-to-protect-civilians-as-fighting-continues-in-baidoa",
+    "date": "12.10"
+   },
+   {
+    "title": "Somali Guardian (12.10)",
+    "url": "https://www.somaliguardian.com/news/somalia-news/turkey-drawn-deeper-somalia-power-struggle-f16s-hit-baidoa/",
+    "date": "12.10"
+   }
+  ],
+  "country_label": "소말리아"
+ },
+ {
+  "id": "s-20261212-10",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-10",
+  "region": "ssa",
+  "countries": [
+   "나이지리아"
+  ],
+  "places": [],
+  "orgs": [
+   "EU"
+  ],
+  "topics": [
+   "정치",
+   "보호",
+   "자금"
+  ],
+  "headline": "36개 주 자체 경찰 창설 허용하는 개헌안 서명… 플래토주 학살 뒤 대통령 안보특보 파견",
+  "summary": "티누부 대통령이 주정부가 연방 경찰과 별도로 자체 경찰을 둘 수 있게 한 6차 개헌안에 서명했다. 유럽연합 대사는 현역 경찰이 40만 명에 못 미친다며 연방과 주의 권한 구분, 사법과 시민 감독을 주문했고, 쿠카 주교 등은 정치적 악용과 종교, 민족 차별 가능성을 경고했다. 유럽연합은 연내 북서부 치안 사업에 2,500만 유로를 새로 내놓을 예정이다.\n\n티누부 대통령은 바르킨라디 학살 뒤 국내안보 특보를 플래토주에 보냈고, 셰티마 부통령이 11일 조스를 방문했다. 현지 보도는 사망 98명, 주택 2,000채 이상 파괴로 전하고 있다.",
+  "numbers": [
+   "40만 명"
+  ],
+  "note": "플래토 사망자 수는 보도마다 62명과 98명으로 엇갈려 미확인이다.",
+  "sources": [
+   {
+    "title": "Afreeque, Vanguard 인용 (12.10)",
+    "url": "https://afreeque.com/en/news/tinubu-authorises-nigerian-states-to-establish-their-own-police-forces",
+    "date": "12.10"
+   },
+   {
+    "title": "Afreeque, Punch 인용 (12.11)",
+    "url": "https://afreeque.com/en/news/tinubu-sends-security-adviser-to-nigeria-s-plateau-state",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "나이지리아"
+ },
+ {
+  "id": "s-20261212-11",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-11",
+  "region": "ssa",
+  "countries": [
+   "말리"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "정치"
+  ],
+  "headline": "군정, 2027년 4월까지 법령으로 통치… 과도의회 폐회 뒤 입법 공백 메워",
+  "summary": "과도국가위원회(CNT)가 9일 정기회기를 마치면서 정부가 2027년 4월 의회 재개 때까지 법률 대신 법령(ordonnance)으로 공공기관 신설과 개편 등 4개 분야를 규율할 수 있게 하는 법안을 통과시켰다. 같은 날 2027년 예산 1부도 채택됐다. 세입 3조 8,666억 세파프랑, 세출 4조 4,626억 세파프랑으로 적자는 국내총생산의 2.4%다.",
+  "numbers": [
+   "2.4%"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Afreeque, Mali Actu 인용 (12.11)",
+    "url": "https://afreeque.com/en/news/mali-plans-to-legislate-by-ordinance-until-april-2027",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "말리"
+ },
+ {
+  "id": "s-20261212-12",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-11",
+  "region": "ssa",
+  "countries": [
+   "에리트레아"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "실향",
+   "정치"
+  ],
+  "headline": "영국, 에리트레아인 방문비자 발급 중단… 송환 협조 거부 이유",
+  "summary": "영국 내무부는 에리트레아가 난민 신청이 거부된 사람과 범죄자의 송환을 받아들이지 않는다며 10일부터 에리트레아 국적자의 방문비자 발급을 중단했다. 가족 방문과 관광, 출장이 모두 포함되며 송환 협조가 \"지속적으로 개선될\" 때까지 유지된다. 에리트레아인은 영국행 소형 보트 도착자의 약 6분의 1로 국적별 최다다.",
+  "numbers": [
+   "6분의 1"
+  ],
+  "note": "남수단: 라크루아 유엔 평화활동 사무차장이 22일 총선을 앞두고 유엔 남수단 임무단(UNMISS)을 방문 중이다. 부르키나파소, 니제르, 차드, 카메룬, 중앙아프리카공화국, 짐바브웨, 모잠비크: 특이사항 없음.",
+  "sources": [
+   {
+    "title": "도이체벨레, allAfrica (12.11)",
+    "url": "https://allafrica.com/stories/202612110173.html",
+    "date": "12.11"
+   },
+   {
+    "title": "유엔 제네바 사무소 (12.11)",
+    "url": "https://www.unognewsroom.org/story/en/3360/un-geneva-press-briefing-11-december-2026",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "에리트레아"
+ },
+ {
+  "id": "s-20261212-13",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-10",
+  "region": "myanmar",
+  "countries": [
+   "미얀마"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "보호"
+  ],
+  "headline": "카타 공습으로 주민 2명 사망, 쉐보~미치나 도로 놓고 교전 한 달째… 정치범지원협회 \"12월 1~10일 민간인 19명 사망\"",
+  "summary": "8일 사가잉주 카타 타운십 공습으로 주민 2명이 숨졌다. 카친독립군(KIA)과 카친 시민방위군, NUG 산하 시민방위군은 11월 초부터 인다우와 마울루 쪽으로 진격하는 군부 부대를 공격하고 있으며, 쉐보~미치나 간선도로가 핵심 쟁탈 대상이다.\n\n정치범지원협회(AAPP)는 12월 1~10일 공습과 포격, 체포 후 살해로 민간인 19명이 숨졌고, 쿠데타 이후 누적 사망자는 8,830명, 현재 구금자는 1만 5,253명이라고 집계했다.",
+  "numbers": [
+   "19명",
+   "8,830명"
+  ],
+  "note": "카타 공습 사상자는 현지 주민과 저항세력 측 정보로 독립적으로 확인되지 않았다.",
+  "sources": [
+   {
+    "title": "Myanmar Now (12.10)",
+    "url": "https://myanmar-now.org/en/news/myanmar-junta-airstrike-kills-two-as-sagaing-kachin-border-offensive-intensifies/",
+    "date": "12.10"
+   },
+   {
+    "title": "정치범지원협회 (12.10)",
+    "url": "https://aappb.org/daily-10-12-26/",
+    "date": "12.10"
+   }
+  ],
+  "country_label": "사가잉, 카친"
+ },
+ {
+  "id": "s-20261212-14",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-10",
+  "region": "myanmar",
+  "countries": [
+   "미얀마"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "정치"
+  ],
+  "headline": "NUG, 군부 편에 선 인도 메이테이와 나가 무장단체에 \"보복\" 경고… 타무 교전으로 시민방위군 2명 사망",
+  "summary": "NUG 제1군관구는 8일 인도 마니푸르계 메이테이와 나가 분리주의 무장단체들이 군부와 협력해 시민방위군을 공격하고 있다며, 계속하면 보복하겠다고 경고했다. 사가잉주 타무 타운십 국경 지대 교전에서 시민방위군 2명이 메이테이계 무장단체의 공격으로 숨졌다고 NUG는 밝혔다.",
+  "numbers": [],
+  "note": "",
+  "sources": [
+   {
+    "title": "Myanmar Now (12.10)",
+    "url": "https://myanmar-now.org/en/news/nug-warns-indian-separatist-groups-against-fighting-alongside-myanmar-junta/",
+    "date": "12.10"
+   }
+  ],
+  "country_label": "인도 국경"
+ },
+ {
+  "id": "s-20261212-15",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-11",
+  "region": "png",
+  "countries": [
+   "파푸아뉴기니"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "자금",
+   "정치"
+  ],
+  "headline": "호주, 의회 의원 사무실 현대화에 1억 호주달러… 반부패위원회는 총선 앞 공금 유용 경고",
+  "summary": "마라페 총리는 호주가 의원 사무실 재건과 현대화에 1억 호주달러(약 6,590만 미국달러)를 지원한다고 발표했다. 인터넷과 연구센터, 도서관, 기록보관소, 전기와 수도 개선이 포함되며 2027년 4월 착공 예정이다. 나머지 비용은 파푸아뉴기니가 부담하고, 호주가 선정한 시공사와 독립 감리인이 사업을 맡는다.\n\n같은 날 독립반부패위원회(ICAC)는 국제반부패의날 행사에서 다음 총선을 앞두고 공금 유용 가능성을 경고하고, 2027년부터 공공기관을 찾아가 부패 위험 평가를 돕겠다고 밝혔다.",
+  "numbers": [
+   "1억 호주달러"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "PACNEWS (12.11)",
+    "url": "https://islandsbusiness.com/pacnews/pacnews-one-11-december-2026/",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "호주 협력"
+ },
+ {
+  "id": "s-20261212-16",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-11",
+  "region": "intl",
+  "countries": [],
+  "places": [],
+  "orgs": [
+   "UNSC"
+  ],
+  "topics": [
+   "정치",
+   "분쟁"
+  ],
+  "headline": "수단 제재 체제 2개월 기술적 연장, 만장일치… 드론 규제와 금수 확대는 무산",
+  "summary": "안보리는 11일 결의 1591호(2005년)에 따른 수단 제재를 2027년 2월 12일까지, 전문가패널 임무를 3월 12일까지 연장하는 안을 15개국 만장일치로 채택했다. 다르푸르 밖으로의 무기금수 확대, 드론 규제, 전문가패널 권한 확대는 러시아와 중국의 반대로 빠졌다. 미국과 영국, 덴마크, 그리스는 결과가 불충분하다고 비판했고, 수단 대표는 1년 연장을 원했다며 확대에 반대했다.",
+  "numbers": [
+   "2027년 2월 12일"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Radio Tamazuj (12.11)",
+    "url": "https://www.radiotamazuj.org/en/news/article/un-security-council-extends-sudan-sanctions-for-two-months",
+    "date": "12.11"
+   },
+   {
+    "title": "아나돌루 통신 (12.11)",
+    "url": "https://www.aa.com.tr/en/world/un-security-council-extends-sudan-sanctions-regime-for-2-months/4156122",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "안보리"
+ },
+ {
+  "id": "s-20261212-17",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-11",
+  "region": "intl",
+  "countries": [],
+  "places": [],
+  "orgs": [
+   "UNHCR"
+  ],
+  "topics": [
+   "실향",
+   "자금"
+  ],
+  "headline": "월동 지원 추가 재원 호소… 아프가니스탄 380만 명, 시리아 230만 명 긴급 지원 필요",
+  "summary": "유엔난민기구는 11일 제네바 브리핑에서 아프가니스탄 380만 명, 시리아 230만 명이 긴급 월동 지원을 필요로 한다며, 공여국에 쉼터 지원을 우선해 달라고 요청했다. 시리아와 아프가니스탄 귀환민을 포함한 수백만 명이 파손된 집이나 천막에서 겨울을 나야 한다. 우크라이나에서는 전면 침공 이후 주택 300만 채 이상이 파괴됐다.",
+  "numbers": [
+   "380만 명",
+   "230만 명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 제네바 사무소 (12.11)",
+    "url": "https://www.unognewsroom.org/story/en/3360/un-geneva-press-briefing-11-december-2026",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "유엔난민기구"
+ },
+ {
+  "id": "s-20261212-18",
+  "issue": 40,
+  "issue_date": "2026-12-12",
+  "date": "2026-12-11",
+  "region": "intl",
+  "countries": [],
+  "places": [],
+  "orgs": [
+   "WHO",
+   "UNICEF"
+  ],
+  "topics": [
+   "보건",
+   "자금"
+  ],
+  "headline": "12일 보편적 의료보장의 날, \"21억 명이 의료비로 재정난\"… 유니세프는 창설 80주년 기념행사",
+  "summary": "세계보건기구는 보편적 의료보장의 날(12일)을 앞두고 세계 인구 절반 이상이 필수 보건서비스를 받지 못하고 21억 명이 본인부담 의료비로 재정적 어려움을 겪는다며, 원조 삭감과 부채 상환 증가 속에 각국이 보건 예산을 지켜야 한다고 밝혔다. 「세계 보건재정 현황 2026」 보고서 주요 내용을 공개했고, 12일 도쿄에서 일본 정부, 세계은행과 함께 고위급 포럼을 연다.\n\n유니세프는 11일 뉴욕 유엔총회장에서 창설 80주년 행사를 열고, 지난 80년간 아동 지표 변화를 담은 자료를 냈다.",
+  "numbers": [
+   "21억 명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 제네바 사무소 (12.11)",
+    "url": "https://www.unognewsroom.org/story/en/3360/un-geneva-press-briefing-11-december-2026",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "세계보건기구, 유니세프"
  }
 ]
