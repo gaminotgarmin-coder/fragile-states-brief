@@ -533,5 +533,17 @@
    "UNAIDS",
    "유엔에이즈계획"
   ]
+ },
+ {
+  "code": "UNODC",
+  "name_ko": "유엔마약범죄사무소",
+  "name_en": "UN Office on Drugs and Crime",
+  "group": "UN 기구",
+  "koica_partner": false,
+  "aliases": [
+   "유엔마약범죄사무소",
+   "UNODC",
+   "UN Office on Drugs and Crime"
+  ]
  }
 ]

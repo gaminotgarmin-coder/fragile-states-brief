@@ -3324,5 +3324,699 @@
    }
   ],
   "country_label": "세계보건기구, 유니세프"
+ },
+ {
+  "id": "s-20261213-01",
+  "issue": 41,
+  "issue_date": "2026-12-13",
+  "date": "2026-12-12",
+  "region": "mideast",
+  "countries": [
+   "팔레스타인"
+  ],
+  "places": [
+   "가자"
+  ],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "보건",
+   "접근제한"
+  ],
+  "headline": "이틀 새 공습과 총격으로 최소 14명 사망… 마와시 천막의 임신부 부부 숨지고 아기는 응급 제왕절개로 생존",
+  "summary": "알자지라는 의료진을 인용해 11일 새벽부터 가자 전역에서 최소 14명, 12일 새벽에만 최소 5명이 숨졌다고 전했다. 칸유니스 서쪽 마와시의 실향민 천막이 공습을 받아 임신부와 남편이 숨졌고, 의료진이 응급 제왕절개로 꺼낸 아기는 나세르 의료단지 인큐베이터에서 치료 중이다. 가자시티 사메르 교차로, 북부 사프타위, 중부 마가지 난민촌에서도 사망자가 나왔다.\n\n보건부는 국제기구의 연료 반입이 12월 2일이 마지막이었고 재고가 바닥나 병원들이 긴급 수술을 미루고 있다고 밝혔다. 이스라엘군은 12일 새벽 공습에 대해 논평하지 않았다.",
+  "numbers": [
+   "14명",
+   "5명",
+   "12월 2일"
+  ],
+  "note": "매체별 사망자 집계(4~5명)가 엇갈리며, 보건부의 누적 공식 집계는 이번 보도에서 확인하지 못했다.",
+  "sources": [
+   {
+    "title": "Al Jazeera (12.12)",
+    "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza",
+    "date": "12.12"
+   },
+   {
+    "title": "N Globe, 아나돌루 인용 (12.12)",
+    "url": "https://nglobenews.com/en/article/gaza-israeli-strikes-pregnant-woman-killed-baby-survives-2026-12-12",
+    "date": "12.12"
+   }
+  ],
+  "country_label": "가자"
+ },
+ {
+  "id": "s-20261213-02",
+  "issue": 41,
+  "issue_date": "2026-12-13",
+  "date": "2026-12-12",
+  "region": "mideast",
+  "countries": [
+   "레바논"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "정치",
+   "분쟁"
+  ],
+  "headline": "헤즈볼라 지지 시위 12일째, 총리 관저 앞 불꽃과 최루탄… 살람 총리와 아운 대통령 \"결정 철회 없다\"",
+  "summary": "11일 밤 베이루트 정부청사(그랜드 세라이) 인근에서 시위대가 보안군을 향해 폭죽을 쏘고 보안군은 최루탄으로 대응했다. 시위대는 타이어를 태워 링 브리지와 살림 살람 도로를 막아 도심 출입로를 끊었고, 군은 남부 교외와 대통령궁 진입로 경비를 강화했다. 12일 오후에는 서베이루트 함라 거리 행진이 예고됐다.\n\n시위는 정부가 1일 다흐르 알바이다르 폭발물 트럭 사건(폭발물 약 780kg)을 특별 형사법원인 사법최고위원회에 회부하면서 시작됐다. 헤즈볼라 의원단의 무함마드 라아드 대표는 회부와 3월 2일 무장활동 금지 결정의 철회를 요구했지만, 살람 총리와 아운 대통령은 물러서지 않겠다는 입장이다. 10일 각의는 시위로 무산됐고, 이스라엘군은 13일 북부와 점령 중인 레바논 남부에서 훈련을 예고했다.",
+  "numbers": [
+   "780kg"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Al Jazeera (12.12)",
+    "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march",
+    "date": "12.12"
+   },
+   {
+    "title": "Al Jazeera (12.11)",
+    "url": "https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden",
+    "date": "12.11"
+   },
+   {
+    "title": "The National (12.11)",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/11/downtown-beirut-empties-out-as-hezbollah-unrest-locks-down-capital/",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "레바논"
+ },
+ {
+  "id": "s-20261213-03",
+  "issue": 41,
+  "issue_date": "2026-12-13",
+  "date": "2026-12-11",
+  "region": "mideast",
+  "countries": [
+   "시리아"
+  ],
+  "places": [],
+  "orgs": [
+   "UNSC",
+   "UNHCR",
+   "OCHA"
+  ],
+  "topics": [
+   "실향",
+   "정치",
+   "자금"
+  ],
+  "headline": "아사드 정권 붕괴 2년, 안보리 브리핑… 귀환 약 400만 명에도 국내 실향 550만 명, 인구 절반 넘게 원조 필요",
+  "summary": "안보리는 11일 오후 정권 붕괴와 샤라 임시대통령 취임 2주년을 맞아 시리아 상황을 논의했다. 유엔난민기구에 따르면 과도기 2년 동안 난민과 국내 실향민 약 400만 명이 귀환했지만, 국내 실향민 약 550만 명과 주변국 난민 약 380만 명이 여전히 남아 있다.\n\n인도주의업무조정국은 올해 인구의 절반이 넘는 약 1,560만 명이 원조를 필요로 했다고 밝혔고, 유엔난민기구는 약 240만 명이 겨울 거처 지원을 필요로 하는 반면 인도적 재원은 부족하다고 경고했다.",
+  "numbers": [
+   "400만 명",
+   "550만 명",
+   "380만 명",
+   "1,560만 명",
+   "240만 명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "UN News (12.11)",
+    "url": "https://news.un.org/en/story/2026/12/1168990",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "시리아"
+ },
+ {
+  "id": "s-20261213-04",
+  "issue": 41,
+  "issue_date": "2026-12-13",
+  "date": "2026-12-12",
+  "region": "mideast",
+  "countries": [
+   "예멘"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "보호"
+  ],
+  "headline": "후티 측 \"사우디 공습으로 사다 구금시설에서 55명 사망, 27명 부상\"… 로이터, 위성사진으로 피해 확인",
+  "summary": "후티가 운영하는 사바 통신은 11일 사우디아라비아의 공습이 북부 사다의 보안정보기관 구금시설을 타격해 최소 55명이 숨지고 27명이 다쳤다고 주장했다. 로이터는 10일과 12일 위성사진을 비교해 해당 시설의 새 피해를 확인했으나 사망자 수는 독립적으로 검증하지 못했다. 후티 수감자위원회 측은 수감자 수십 명이 있던 곳이라고 밝혔다.\n\n확인될 경우 올여름 후티와 사우디 지원 정부 간 전쟁이 재개된 이후 가장 많은 사망자를 낸 공격 가운데 하나가 된다. 사우디 측은 로이터의 논평 요청을 검토 중이라고만 답했다.",
+  "numbers": [
+   "55명",
+   "27명"
+  ],
+  "note": "사망자 수는 후티 측 발표로 미확인. 요르단: 특이사항 없음. 서안은 정착민 공격 보도가 이어졌으나 교차 확인한 신규 수치가 없어 싣지 않았다.",
+  "sources": [
+   {
+    "title": "Reuters, Internazionale 전재 (12.12)",
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/12/houthi-run-media-says-55-killed-in-saudi-strikes-on-yemen-s-saada",
+    "date": "12.12"
+   }
+  ],
+  "country_label": "예멘"
+ },
+ {
+  "id": "s-20261213-05",
+  "issue": 41,
+  "issue_date": "2026-12-13",
+  "date": "2026-12-12",
+  "region": "ssa",
+  "countries": [
+   "DR콩고"
+  ],
+  "places": [],
+  "orgs": [
+   "OCHA"
+  ],
+  "topics": [
+   "분쟁",
+   "실향",
+   "접근제한"
+  ],
+  "headline": "국가재건전선, 우비라의 마지막 방어선 상게 장악 보도… 유엔 \"루지지 평원에서 15만 6천 명 피란\"",
+  "summary": "르완다 매체 타리파는 12일 카빌라 전 대통령이 이끄는 국가재건전선(M23 포함)이 남키부 우비라 북쪽의 요충지 상게를 장악했다고 현지 소식통을 인용해 보도했다. 전날 킨샤사 일간지 르포탕시엘은 상게 위쪽 키비리지에서 정부군과 와잘렌도 민병대가 반군과 교전 중이라고 전했다.\n\n유엔 인도주의업무조정국은 10일 보고서에서 11월 20일 전투가 격화된 이후 루지지 평원에서 최소 15만 6천 명이 우비라와 부룬디 방향으로 피란했으며, 치안 불안으로 새 실향민에게 아직 지원이 닿지 않았다고 밝혔다.",
+  "numbers": [
+   "15만 6천 명"
+  ],
+  "note": "상게 함락은 정부나 독립 기관의 확인이 없는 미확인 보도다.",
+  "sources": [
+   {
+    "title": "Afreeque, 타리파 인용 (12.12)",
+    "url": "https://afreeque.com/en/news/frn-rebels-reportedly-capture-sange-near-uvira",
+    "date": "12.12"
+   },
+   {
+    "title": "Taarifa (12.12)",
+    "url": "https://taarifa.rw/2026/12/12/frn-rebels-capture-sange-last-line-of-defence-for-uvira",
+    "date": "12.12"
+   },
+   {
+    "title": "Beloud, 유엔 인도주의업무조정국 인용 (12.10)",
+    "url": "https://www.beloud.com/news/152031442",
+    "date": "12.10"
+   }
+  ],
+  "country_label": "DR콩고"
+ },
+ {
+  "id": "s-20261213-06",
+  "issue": 41,
+  "issue_date": "2026-12-13",
+  "date": "2026-12-12",
+  "region": "ssa",
+  "countries": [
+   "소말리아"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "정치"
+  ],
+  "headline": "바이도아 인근 군 헬기 추락으로 우간다 조종사 2명 포함 11명 사망… 우간다, 남은 공군 인력 즉시 철수",
+  "summary": "11일 소말리아 소유 휴이 II 헬기가 군 보급 임무를 위해 바이도아 인근에서 이륙한 직후 추락해 우간다 조종사 2명을 포함한 11명이 숨졌다. 소말리아 국방장관은 엔진 고장을 원인으로 들었다. 바이도아는 추락 일주일 전 축출된 지역 지도자 측 병력이 대부분을 장악한 곳이다.\n\n우간다군은 12일 양자 협정으로 파견한 공군 인력을 즉시 철수한다며 이로써 양자 파견 병력 철수가 마무리된다고 밝혔다. 우간다는 11월 초부터 철군을 시작했으며 2027년 말까지 6,500~8,500명이 소말리아를 떠난다. 아프리카연합 소말리아 지원안정화임무단(약 1만 2천 명)은 계속 활동한다.",
+  "numbers": [
+   "11명",
+   "6,500~8,500명"
+  ],
+  "note": "사망자 수는 보도에 따라 10~13명으로 엇갈린다.",
+  "sources": [
+   {
+    "title": "Arab News, AFP (12.12)",
+    "url": "https://www.arabnews.com/world/uganda-pulls-air-force-personnel-from-somalia-after-fatal-crash-3016212",
+    "date": "12.12"
+   },
+   {
+    "title": "Hiiraan Online (12.12)",
+    "url": "https://www.hiiraan.com/security4/2026/Dec/206984/uganda_to_withdraw_remaining_bilateral_aircrew_from_somalia_after_deadly_helicopter_crash.aspx",
+    "date": "12.12"
+   }
+  ],
+  "country_label": "소말리아"
+ },
+ {
+  "id": "s-20261213-07",
+  "issue": 41,
+  "issue_date": "2026-12-13",
+  "date": "2026-12-10",
+  "region": "ssa",
+  "countries": [
+   "수단"
+  ],
+  "places": [],
+  "orgs": [
+   "IOM"
+  ],
+  "topics": [
+   "실향",
+   "분쟁"
+  ],
+  "headline": "국제이주기구 \"코르도판 3개 주에서 13개월간 43만 9,791명 실향\"… 5주 새 15% 늘어",
+  "summary": "국제이주기구는 2025년 10월 25일부터 2026년 11월 30일까지 북코르도판, 서코르도판, 남코르도판에서 43만 9,791명이 실향했다고 밝혔다. 10월 25일 집계(38만 2,252명)보다 약 15% 늘었으며, 실향을 일으킨 사건은 144건, 실향민은 18개 주 가운데 17개 주에 흩어져 있다. 가장 많이 받은 곳은 하르툼주(17만 4,768명), 북코르도판(7만 2,575명), 백나일(4만 9,977명)이다.\n\n북코르도판 주 인도지원위원회 소식통에 따르면 엘오베이드 7개 캠프의 실향민은 2만 9,700가구를 넘는다.",
+  "numbers": [
+   "43만 9,791명",
+   "15%"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Yeni Şafak, 국제이주기구 인용 (12.10)",
+    "url": "https://en.yenisafak.com/world/nearly-440000-displaced-from-sudans-kordofan-in-13-months-iom-says-3726542",
+    "date": "12.10"
+   },
+   {
+    "title": "Sudan Tribune (12.11)",
+    "url": "https://sudantribune.com/article/322258",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "수단"
+ },
+ {
+  "id": "s-20261213-08",
+  "issue": 41,
+  "issue_date": "2026-12-13",
+  "date": "2026-12-09",
+  "region": "ssa",
+  "countries": [
+   "수단"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "식량",
+   "보건",
+   "분쟁"
+  ],
+  "headline": "국경없는의사회 \"니알라 병원서 5개월 반 동안 영양실조 아동 149명 사망\"… 동다르푸르 부족 충돌로 27명 넘게 숨져",
+  "summary": "국경없는의사회는 남다르푸르 니알라 교육병원에서 5월 18일~10월 31일 영양실조 합병증으로 아동 149명이 숨졌다고 밝혔다. 다르푸르의 지원 영양센터에서 5세 미만 중증 급성영양실조 입원은 전년 같은 기간보다 32~90% 늘었다.\n\n동다르푸르 야신 지역에서는 비르기드와 리제이가트 공동체 간 충돌로 27명 넘게 숨지고 약 76명이 다쳤으며 마을 8곳이 불탔다. 10일에는 북다르푸르 멜리트 병원 옛 소아병동 등에 드론 공격이 있었으나 사상자 규모는 확인되지 않았다.",
+  "numbers": [
+   "149명",
+   "32~90%",
+   "27명"
+  ],
+  "note": "동다르푸르 사상자는 현지 민정 대표단 집계이며, 멜리트 공격 주체와 피해는 미확인이다.",
+  "sources": [
+   {
+    "title": "Radio Dabanga (12.9)",
+    "url": "https://www.dabangasudan.org/en/all-news/article/darfur-families-face-famine-and-displacement-as-drone-strikes-kill-civilians",
+    "date": "12.9"
+   },
+   {
+    "title": "Darfur24 (12.11)",
+    "url": "https://darfur24.com/en/2026/12/11/drone-strikes-target-three-north-darfur-towns/",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "수단"
+ },
+ {
+  "id": "s-20261213-09",
+  "issue": 41,
+  "issue_date": "2026-12-13",
+  "date": "2026-12-11",
+  "region": "ssa",
+  "countries": [
+   "차드"
+  ],
+  "places": [],
+  "orgs": [
+   "UNHCR",
+   "WFP"
+  ],
+  "topics": [
+   "실향",
+   "식량"
+  ],
+  "headline": "서다르푸르 전투로 수단 난민 다시 차드로… 올해 9만 명 도착, 9~11월에만 5만 명 넘어",
+  "summary": "유엔난민기구와 세계식량계획에 따르면 차드는 수단 난민 약 140만 명을 수용하고 있으며 이 가운데 약 99만 4천 명이 2023년 4월 전쟁 이후 왔다. 올해 도착한 약 9만 명 중 5만 명 이상이 9~11월에 넘어왔고, 여성과 아동이 80% 이상이다.\n\n2027년 춘궁기에는 난민 약 37만 3천 명(긴급 단계 약 5만 7천 명)이 위기 이상의 식량불안에 놓일 전망이다. 일부 가구는 하루 1인당 물 6리터 미만으로 버티고 있어 긴급 기준(15리터)에 크게 못 미친다.",
+  "numbers": [
+   "140만 명",
+   "9만 명",
+   "37만 3천 명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Al Jazeera (12.11)",
+    "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "차드"
+ },
+ {
+  "id": "s-20261213-10",
+  "issue": 41,
+  "issue_date": "2026-12-13",
+  "date": "2026-12-10",
+  "region": "ssa",
+  "countries": [
+   "에티오피아"
+  ],
+  "places": [],
+  "orgs": [
+   "UNHCR"
+  ],
+  "topics": [
+   "실향",
+   "식량",
+   "보호"
+  ],
+  "headline": "유엔난민기구 \"암하라 실향민 33만 2천 명 캠프 생활\"… 식량 배급 4개월에 한 번꼴",
+  "summary": "유엔난민기구가 8일 낸 곤다르 실향과 보호 현황 자료에 따르면 암하라 지역 실향민 캠프에 33만 2천 명 이상이 머물고 있으며, 분쟁과 치안 불안으로 식량, 보건, 교육 접근이 막혀 있다. 성폭력과 아동보호, 서류 미비, 생계 단절 문제도 지적됐다.\n\n1만 3천 명 넘게 사는 워인셰트 캠프의 한 주민은 식량 지원이 약 4개월에 한 번 온다고 말했다. 야당 에티오피아인민혁명당은 8일 티그라이와 와그헴라, 북곤다르에 긴급 개입을 촉구했다.",
+  "numbers": [
+   "33만 2천 명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "allAfrica, Addis Standard (12.10)",
+    "url": "https://allafrica.com/stories/202612100047.html",
+    "date": "12.10"
+   }
+  ],
+  "country_label": "에티오피아"
+ },
+ {
+  "id": "s-20261213-11",
+  "issue": 41,
+  "issue_date": "2026-12-13",
+  "date": "2026-12-10",
+  "region": "ssa",
+  "countries": [
+   "나이지리아"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "보호",
+   "분쟁"
+  ],
+  "headline": "코기주 중등학교 무장 습격, 학생 25명 납치되고 교사 1명 피살… 3명 구출, 22명 행방불명",
+  "summary": "8일 정오쯤 코기주 야그바웨스트의 아군벨레워 중등학교에 무장 괴한이 들이닥쳐 전교생 85명 가운데 25명을 납치하고 교사 1명을 살해했다. 경찰은 10일 학생 3명을 구출했으며 22명을 찾고 있다고 밝혔다.\n\n중부 플래토주 바르킨라디 연쇄 습격 사망자는 106명으로 늘었고, 셰티마 부통령이 11일 생존자들을 찾았다.",
+  "numbers": [
+   "25명",
+   "22명",
+   "106명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Daily Trust (12.10)",
+    "url": "https://dailytrust.com/teacher-killed-25-students-abducted-in-kogi-school-attack-police/",
+    "date": "12.10"
+   },
+   {
+    "title": "Blueprint (12.10)",
+    "url": "https://blueprint.ng/kogi-school-abduction-3-out-of-25-kidnapped-students-rescued/",
+    "date": "12.10"
+   },
+   {
+    "title": "ThisDay (12.9)",
+    "url": "https://www.thisdaylive.com/2026/12/09/plateau-coas-leads-security-assessment-as-death-toll-hits-106/",
+    "date": "12.9"
+   }
+  ],
+  "country_label": "나이지리아"
+ },
+ {
+  "id": "s-20261213-12",
+  "issue": 41,
+  "issue_date": "2026-12-13",
+  "date": "2026-12-11",
+  "region": "ssa",
+  "countries": [
+   "케냐",
+   "소말리아"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "정치"
+  ],
+  "headline": "15년 닫혔던 국경 재개 8개월, 원스톱 국경통과소 2곳 신설 합의… 만데라와 도블레이 축",
+  "summary": "케냐와 소말리아는 3~5일 케냐 디아니에서 열린 양자 회담에서 만데라~벨레드하우, 하르하르~도블레이에 원스톱 국경통과소 2곳을 세우기로 했다. 아프리카의 뿔 관문 개발사업의 일환으로 도로 연결, 디지털 기반시설, 세관 협력을 추진하며 이시올로~만데라, 도블레이~리보이를 우선 회랑으로 정했다.\n\n두 나라 국경은 약 15년 폐쇄 끝에 2026년 4월 다시 열렸다.",
+  "numbers": [
+   "2곳"
+  ],
+  "note": "말리, 부르키나파소, 니제르, 남수단, 부룬디, 짐바브웨: 이번 보도 기간 교차 확인한 주요 신규 소식 없음.",
+  "sources": [
+   {
+    "title": "allAfrica (12.11)",
+    "url": "https://allafrica.com/stories/202612110160.html",
+    "date": "12.11"
+   },
+   {
+    "title": "allAfrica, All of Africa Today (12.11)",
+    "url": "https://allafrica.com/stories/202612110204.html",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "케냐, 소말리아"
+ },
+ {
+  "id": "s-20261213-13",
+  "issue": 41,
+  "issue_date": "2026-12-13",
+  "date": "2026-12-11",
+  "region": "myanmar",
+  "countries": [
+   "미얀마"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁"
+  ],
+  "headline": "시트웨~폰나지운 경계 격전, 군 대대장 부상… 짜욱퓨 해군기지 주변에서도 아라칸군 공세",
+  "summary": "라카인주 시트웨와 폰나지운 경계의 쿤타웅 일대에서 군과 아라칸군의 교전이 이어지고 있다. 현지 소식통은 1일 아라칸군 반격으로 제253보병대대장을 포함한 군 병력 약 50명이 다쳤고, 교전은 8일까지 계속됐다고 전했다. 군은 9월 이후 약 1,000명을 증원했으며, 폰나지운의 민간인 마을이 지상전과 공습 피해를 입었다. 통신 차단으로 주민들은 공습 경보를 받지 못하고 있다.\n\n중국이 지원하는 송유관과 심해항이 있는 짜욱퓨에서는 10~12일 해군기지 주변 교전 중 아라칸군이 일부 전초를 점령했다는 현지 매체 보도가 나왔다.",
+  "numbers": [
+   "50명"
+  ],
+  "note": "사상자와 짜욱퓨 전황은 저항세력과 현지 소식통에 의존한 것으로 독립적으로 확인되지 않았다.",
+  "sources": [
+   {
+    "title": "BNI, Network Media Group (12.11)",
+    "url": "https://www.bnionline.net/en/news/heavy-fighting-erupts-along-sittwe-ponnagyun-border-battalion-commander-among-wounded",
+    "date": "12.11"
+   },
+   {
+    "title": "Burma Coup Resistance Notes (12.12)",
+    "url": "https://burmacoupresistancenotes.substack.com/p/burma-coup-resistance-notes-december-737",
+    "date": "12.12"
+   }
+  ],
+  "country_label": "라카인"
+ },
+ {
+  "id": "s-20261213-14",
+  "issue": 41,
+  "issue_date": "2026-12-13",
+  "date": "2026-12-11",
+  "region": "myanmar",
+  "countries": [
+   "미얀마"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "보호",
+   "실향"
+  ],
+  "headline": "쉐보 검문소에서 실향민 24명 등 26명 체포… 만달레이 운드윈에서는 일주일 남짓 사이 30명 가까이 강제징집",
+  "summary": "9일 오후 사가잉 쉐보 북쪽 검문소에서 군이 반군부 조정위원회 만달레이 위원 2명과 국내 실향민 24명을 체포했다. 일행은 길을 잘못 들어 검문소를 지나다 붙잡힌 것으로 전해졌다.\n\n만달레이 운드윈에서는 일주일 남짓 사이 주민 30명 가까이가 징집을 위해 끌려갔다는 현지 보도가 나왔다.",
+  "numbers": [
+   "24명",
+   "30명"
+  ],
+  "note": "태국, 방글라데시 국경과 로힝야: 이번 보도 기간 특이사항 없음.",
+  "sources": [
+   {
+    "title": "Myanmar Now (12.11)",
+    "url": "https://myanmar-now.org/en/news/myanmar-junta-arrests-26-people-including-aid-workers-and-displaced-civilians-near-shwebo/",
+    "date": "12.11"
+   },
+   {
+    "title": "BNI, Mizzima (12.11)",
+    "url": "https://www.bnionline.net/en/news/nearly-30-people-abducted-military-conscription-wundwin-township-just-over-week",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "사가잉, 만달레이"
+ },
+ {
+  "id": "s-20261213-15",
+  "issue": 41,
+  "issue_date": "2026-12-13",
+  "date": "2026-12-10",
+  "region": "myanmar",
+  "countries": [
+   "미얀마"
+  ],
+  "places": [],
+  "orgs": [
+   "UNODC"
+  ],
+  "topics": [
+   "식량",
+   "분쟁"
+  ],
+  "headline": "유엔마약범죄사무소 \"아편 재배 5만 8,100헥타르, 20여 년 만에 최대\"… 농민 \"식량 살 돈 때문\"",
+  "summary": "유엔마약범죄사무소의 2026년 미얀마 아편 조사에 따르면 양귀비 재배 면적은 5만 8,100헥타르로 1년 새 9% 늘어 2021년 이후 증가세를 이어 갔다. 전쟁으로 단위 수확량이 줄어 생산량은 약 1,000톤으로 비슷했다. 재배는 대부분 동부 국경 샨주에 몰려 있다.\n\n농민들은 재배 이유로 식량을 살 소득을 가장 많이 꼽았다. 분석가들은 분쟁 당사자 모두가 불법 경제로 자금을 조달하며 법치가 약해졌다고 지적했다.",
+  "numbers": [
+   "5만 8,100헥타르",
+   "9%"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "The Star, AFP (12.10)",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/myanmar-opium-poppy-farms-expand-to-two-decade-record-un",
+    "date": "12.10"
+   },
+   {
+    "title": "Myanmar Now (12.11)",
+    "url": "https://myanmar-now.org/en/news/myanmar-opium-poppy-farms-expand-to-two-decade-record-un/",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "마약, 경제"
+ },
+ {
+  "id": "s-20261213-16",
+  "issue": 41,
+  "issue_date": "2026-12-13",
+  "date": "2026-12-11",
+  "region": "png",
+  "countries": [
+   "파푸아뉴기니"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "재난"
+  ],
+  "headline": "과학자들 \"피지와 파푸아뉴기니 가뭄은 엘니뇨 탓\"… 뉴기니섬 9~11월 강수량 33% 감소, 멜라네시아 200만 명 원조 필요",
+  "summary": "세계기상특성연구(World Weather Attribution) 연구진은 뉴기니섬의 9~11월 강수량이 33% 줄었으며 피지와 파푸아뉴기니의 가뭄은 엘니뇨가 원인이라고 분석했다. 멜라네시아 전역에서 약 200만 명이 인도적 지원을 필요로 한다.\n\n포트모르즈비 전력을 대는 시리누무 수력발전소 출력이 떨어졌고 일부 지역은 제한 송전을 하고 있다. 적십자, 적신월사는 비상 상황이 2027년까지 수개월 더 이어질 것으로 보고 대비 중이다.",
+  "numbers": [
+   "33%",
+   "200만 명"
+  ],
+  "note": "파푸아뉴기니 단독 피해 인구에 대한 정부나 유엔의 공식 집계는 확인하지 못했다. 부족 분쟁, 부건빌: 특이사항 없음.",
+  "sources": [
+   {
+    "title": "PACNEWS, The Guardian 인용 (12.11)",
+    "url": "https://islandsbusiness.com/pacnews/pacnews-two-11-december-2026/",
+    "date": "12.11"
+   },
+   {
+    "title": "Periskopi (12.10)",
+    "url": "https://periskopi.com/en/2026/12/scientists-record-el-nino-caused-droughts-fiji-papua-guinea-cc961f",
+    "date": "12.10"
+   }
+  ],
+  "country_label": "재난"
+ },
+ {
+  "id": "s-20261213-17",
+  "issue": 41,
+  "issue_date": "2026-12-13",
+  "date": "2026-12-10",
+  "region": "intl",
+  "countries": [],
+  "places": [],
+  "orgs": [
+   "UNICEF"
+  ],
+  "topics": [
+   "자금",
+   "보호"
+  ],
+  "headline": "2027년 인도적 호소 76억 3천만 달러, 아동 7,300만 명 지원 목표… 수단 11억 5천만 달러로 최대",
+  "summary": "유니세프는 10일 2027년 아동 인도주의 행동 호소를 발표했다. 내년 지원이 필요한 아동은 2억 300만 명으로 추산되며, 이 가운데 7,300만 명에게 구호를 제공하는 데 76억 3천만 달러가 든다. 국가별로는 수단(11억 5천만 달러), 아프가니스탄(7억 2,390만 달러), 팔레스타인(6억 9,980만 달러), 우크라이나(4억 4,980만 달러), DR콩고(약 4억 4,800만 달러) 순이다.\n\n올해 호소 77억 2천만 달러는 10월 말까지 44.9%만 확보됐다. 경제협력개발기구 잠정 자료에서 2025년 공여국 원조는 35.8% 줄었다. 러셀 사무총장은 수요가 재원을 크게 앞지르고 있다고 말했다.",
+  "numbers": [
+   "2억 300만 명",
+   "7,300만 명",
+   "76억 3천만 달러",
+   "44.9%"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "UN News (12.10)",
+    "url": "https://news.un.org/en/story/2026/12/1168972",
+    "date": "12.10"
+   },
+   {
+    "title": "유니세프 보도자료 (12.10)",
+    "url": "https://www.unicef.org/press-releases/unicef-appeals-us763-billion-reach-73-million-children-2027",
+    "date": "12.10"
+   }
+  ],
+  "country_label": "유니세프"
+ },
+ {
+  "id": "s-20261213-18",
+  "issue": 41,
+  "issue_date": "2026-12-13",
+  "date": "2026-12-11",
+  "region": "intl",
+  "countries": [],
+  "places": [],
+  "orgs": [
+   "UNHCR",
+   "KOR"
+  ],
+  "topics": [
+   "실향",
+   "정치"
+  ],
+  "headline": "제5차 한국과 유엔난민기구 정책협의회 서울 개최… 코이카 신임 이사와 분쟁취약국 협력 확대 논의",
+  "summary": "외교부는 11일 청사에서 유엔난민기구와 제5차 정책협의회를 열었다. 이규호 외교부 개발협력국장이 수석대표를, 유엔난민기구에서는 안톤 레이스 가르시아 운영담당 최고대표보와 전혜경 아시아태평양 지역국장 등이 참석했으며 법무부와 코이카도 함께했다. 양측은 강제실향 대응을 위한 전략적 파트너십, 우리 정부의 제4차 국제개발협력 기본계획 무상분야와 난민 정책, 유엔난민기구 내 한국 인력 진출 확대를 논의했다.\n\n최고대표보는 코이카 김현주 신임 이사와 따로 만나 분쟁취약국을 포함한 협력 확대 방안을 협의했다. 지원 금액은 발표되지 않았다.",
+  "numbers": [],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔난민기구 한국대표부 (12.11)",
+    "url": "https://www.unhcr.org/kr/korea-unhcr-5th-policy-dialogue",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "외교부, 유엔난민기구"
+ },
+ {
+  "id": "s-20261213-19",
+  "issue": 41,
+  "issue_date": "2026-12-13",
+  "date": "2026-12-10",
+  "region": "intl",
+  "countries": [],
+  "places": [],
+  "orgs": [
+   "G20",
+   "AU"
+  ],
+  "topics": [
+   "정치",
+   "자금"
+  ],
+  "headline": "14~15일 마이애미 정상회의, 아프리카연합은 부채와 개발재원 의제 지키기에 무게",
+  "summary": "미국 의장국의 주요 20개국 정상회의가 14~15일 마이애미에서 열린다. 미국은 에너지 안보, 핵심광물, 기술, 투자로 의제를 좁혔고, 아프리카연합은 순회의장이 대표로 참석해 산업화, 에너지 접근, 부채 지속가능성과 국제금융체계 개혁, 기후 대응, 식량안보와 보건을 우선순위로 내걸었다.\n\nallAfrica 분석은 좁아진 의제 속에서 개발 우선순위가 밀려날 수 있다며 아프리카연합 55개 회원국의 공동 입장이 필요하다고 짚었다.",
+  "numbers": [],
+  "note": "",
+  "sources": [
+   {
+    "title": "아프리카연합 (12.14 일정)",
+    "url": "https://au.int/en/newsevents/20261214/african-union-g20-leaders-summit",
+    "date": "12.14"
+   },
+   {
+    "title": "allAfrica 분석 (12.10)",
+    "url": "https://allafrica.com/stories/202612100318.html",
+    "date": "12.10"
+   }
+  ],
+  "country_label": "주요 20개국, 아프리카연합"
  }
 ]
