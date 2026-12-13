@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13",
- "latest_issue": 41,
- "latest_brief_url": "https://claude.ai/artifact/The7APke5qT6fwtyjyU9SW",
+ "updated": "2026-12-14",
+ "latest_issue": 42,
+ "latest_brief_url": "https://claude.ai/artifact/Sv5hodRswarJkYnPCoZzEs",
  "site_url": "https://fragile-states-brief.vercel.app",
  "months": [
   "2026-10",
@@ -9,7 +9,7 @@
   "2026-12"
  ],
  "counts": {
-  "stories": 722,
-  "org_events": 226
+  "stories": 741,
+  "org_events": 232
  }
 }

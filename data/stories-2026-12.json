@@ -4018,5 +4018,710 @@
    }
   ],
   "country_label": "주요 20개국, 아프리카연합"
+ },
+ {
+  "id": "s-20261214-01",
+  "issue": 42,
+  "issue_date": "2026-12-14",
+  "date": "2026-12-13",
+  "region": "mideast",
+  "countries": [
+   "팔레스타인"
+  ],
+  "places": [
+   "가자"
+  ],
+  "orgs": [
+   "OCHA"
+  ],
+  "topics": [
+   "분쟁",
+   "실향",
+   "자금"
+  ],
+  "headline": "데이르알발라에서 소녀 피격 사망, 천막 공격으로 3명 숨져… 휴전 뒤 누적 사망 1,773명",
+  "summary": "13일 데이르알발라 동쪽에서 팔레스타인 소녀가 이스라엘군 총격으로 숨졌고, 남부 데이르알발라 천막 공격으로 3명이 사망하고 5명이 다쳤다. 팔레스타인 와파통신은 의료진을 인용해 2025년 10월 휴전 이후 사망자가 1,773명, 부상자가 6,412명이라고 전했다.\n\n유엔 인도주의업무조정국은 12월 첫 주 실향민 거주지 567곳에 기상 경보가 내려졌고 510곳에서 천막이 부서지거나 파손됐다고 집계했다. 월동 쉼터 지원 요구액 2억 8,300만 달러 가운데 확보율은 10%에 그친다.",
+  "numbers": [
+   "3명",
+   "1,773명",
+   "10%"
+  ],
+  "note": "13일 개별 사상 수치는 현지 의료진 발표로 미확인. 휴전 뒤 누적 사망은 유엔 인도주의업무조정국 집계(12월 7일 기준 1,745명) 추세와 맞는다.",
+  "sources": [
+   {
+    "title": "Al Jazeera (12.13)",
+    "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza",
+    "date": "12.13"
+   },
+   {
+    "title": "유엔 인도주의업무조정국 상황보고 (12.11)",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "가자"
+ },
+ {
+  "id": "s-20261214-02",
+  "issue": 42,
+  "issue_date": "2026-12-14",
+  "date": "2026-12-11",
+  "region": "mideast",
+  "countries": [
+   "팔레스타인"
+  ],
+  "places": [
+   "서안"
+  ],
+  "orgs": [
+   "OCHA"
+  ],
+  "topics": [
+   "보호"
+  ],
+  "headline": "아이젠코트 새 정부, 폭력 정착민에 행정구금 다시 적용… 9월 이후 수확기 정착민 공격 474건",
+  "summary": "이스라엘 새 정부의 국방 수장이 서안에서 폭력을 저지른 이스라엘 정착민에게 기소 없이 구금할 수 있는 행정구금을 다시 적용하기로 했다. 전임 정부는 이스라엘 시민에 대한 행정구금을 폐지했었다.\n\n유엔 인도주의업무조정국에 따르면 12월 첫 주 서안에서 팔레스타인인 1명이 숨지고 86명이 다쳤으며, 9월 1일 이후 올리브 수확기 정착민 공격은 474건으로 유엔 집계 이래 가장 많다.",
+  "numbers": [
+   "86명",
+   "474건"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Arab News, AFP (12.11)",
+    "url": "https://www.arabnews.com/middle-east/incoming-israeli-defense-chief-reinstates-administrative-detention-for-violent-settlers-3016112",
+    "date": "12.11"
+   },
+   {
+    "title": "유엔 인도주의업무조정국 (12.11)",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "서안"
+ },
+ {
+  "id": "s-20261214-03",
+  "issue": 42,
+  "issue_date": "2026-12-14",
+  "date": "2026-12-13",
+  "region": "mideast",
+  "countries": [
+   "요르단"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "정치",
+   "접근제한"
+  ],
+  "headline": "사파디 외교장관, 라피드 이스라엘 새 외교장관과 첫 통화… \"가자 구호 제한 모두 풀어야\"",
+  "summary": "요르단 외교부에 따르면 사파디 장관은 13일 라피드 장관과 통화하며 가자 인도적 지원에 대한 제한을 모두 해제하고 정착민 폭력과 정착촌 확장을 멈추라고 요구했다. 예루살렘 성지의 현상 유지와 팔레스타인인 강제 이주 반대 입장도 거듭 밝혔다.\n\n라피드 장관은 가자 주민 140만 명이 전기와 난방 없이 천막에서 지내는 상황을 인도적 비극이라고 말하면서도 하마스에 대한 작전은 계속한다고 했다. 유엔 집계로는 실향민 거주지 1,721곳에 약 160만 명이 산다.",
+  "numbers": [
+   "140만 명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Arab News, 로이터 (12.13)",
+    "url": "https://www.arabnews.pk/middle-east/jordans-fm-presses-israels-lapid-on-gaza-aid-in-first-call-3009889",
+    "date": "12.13"
+   },
+   {
+    "title": "Xinhua (12.14)",
+    "url": "https://english.news.cn/20261214/64c3e2093fd7438ebd1656206c77281f/c.html",
+    "date": "12.14"
+   }
+  ],
+  "country_label": "요르단"
+ },
+ {
+  "id": "s-20261214-04",
+  "issue": 42,
+  "issue_date": "2026-12-14",
+  "date": "2026-12-13",
+  "region": "mideast",
+  "countries": [
+   "예멘"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "식량",
+   "접근제한"
+  ],
+  "headline": "후티, 타이즈 유일 통로 봉쇄… 13일 포격과 저격으로 어린이 2명 사망, 아덴 해안경비대 본부 드론 공격 4명 사망",
+  "summary": "후티가 10일 타이즈 시내로 들어가는 유일한 진입로를 막으면서 식량, 의약품, 연료, 조리용 가스 반입이 끊겼다. 타이즈 비상위원회는 민간인 160만 명이 위기에 놓였다고 경고했다. 유엔은 10월 초 이후 시내 반입 트럭이 80% 줄고 식료품 바구니 가격이 75%, 조리용 가스가 180% 가까이 올랐다며 기근 위험을 경고했다.\n\n정부 측 사바통신은 13일 후티 포격과 저격으로 타이즈에서 어린이 2명이 숨지고 민간인 17명이 다쳤다고 전했다. 12일에는 아덴 타와히의 해안경비대 본부가 드론 공격을 받아 최소 4명이 숨졌다. 2026년 예멘 인도적 대응계획의 자금 확보율은 23%다.",
+  "numbers": [
+   "160만 명",
+   "80%",
+   "23%"
+  ],
+  "note": "160만 명과 13일 사상자 수치는 현지 위원회와 교전 당사자 측 발표로 미확인.",
+  "sources": [
+   {
+    "title": "Middle East Eye (12.13)",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-children-killed-17-civilians-injured-houthi-attacks-taiz-says-yemen",
+    "date": "12.13"
+   },
+   {
+    "title": "Al Jazeera (12.12)",
+    "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities",
+    "date": "12.12"
+   },
+   {
+    "title": "UN News (12.10)",
+    "url": "https://news.un.org/en/story/2026/12/1168981",
+    "date": "12.10"
+   }
+  ],
+  "country_label": "예멘"
+ },
+ {
+  "id": "s-20261214-05",
+  "issue": 42,
+  "issue_date": "2026-12-14",
+  "date": "2026-12-13",
+  "region": "mideast",
+  "countries": [
+   "시리아"
+  ],
+  "places": [],
+  "orgs": [
+   "UNHCR"
+  ],
+  "topics": [
+   "실향",
+   "자금"
+  ],
+  "headline": "정부 \"캠프 없는 시리아\" 사업으로 28만 6천 가구 귀환, 캠프 549곳 폐쇄나 통합… 북부에는 8만 7천 가구 남아",
+  "summary": "국영 사나통신은 정부 사업으로 실향민 28만 6,277가구가 귀향했고 캠프 373곳을 닫고 176곳을 통합했다고 보도했다. 북부 캠프에는 이들립 7만 4,448가구, 알레포 1만 2,549가구 등 8만 7,395가구가 남아 있다.\n\n유엔난민기구는 시리아에서 240만 명이 월동 쉼터 지원을 필요로 하지만 쉼터 부문 요구액 4,500만 달러 중 확보율은 10월 기준 4%라고 밝혔다.",
+  "numbers": [
+   "28만 6,277가구",
+   "8만 7,395가구",
+   "4%"
+  ],
+  "note": "귀환과 캠프 폐쇄 수치는 시리아 정부 발표(가구 단위)로 미확인. 레바논: 헤즈볼라 지지 시위가 13일로 13일째 이어졌으나 새 인도적 수치는 없다. 이라크: 특이사항 없음.",
+  "sources": [
+   {
+    "title": "사나통신 (12.13)",
+    "url": "https://sana.sy/en/syria/2368076/",
+    "date": "12.13"
+   },
+   {
+    "title": "유엔난민기구 (12.11)",
+    "url": "https://www.unhcr.org/node/31933",
+    "date": "12.11"
+   },
+   {
+    "title": "Arab News, AFP (12.13)",
+    "url": "https://www.arabnews.com/middle-east/pro-hezbollah-protesters-rally-against-govt-for-13th-day-3016327",
+    "date": "12.13"
+   }
+  ],
+  "country_label": "시리아"
+ },
+ {
+  "id": "s-20261214-06",
+  "issue": 42,
+  "issue_date": "2026-12-14",
+  "date": "2026-12-13",
+  "region": "ssa",
+  "countries": [
+   "수단"
+  ],
+  "places": [],
+  "orgs": [
+   "OHCHR"
+  ],
+  "topics": [
+   "분쟁",
+   "보호",
+   "식량"
+  ],
+  "headline": "남다르푸르에 하루 사이 드론 공격 두 차례, 최소 18명 사망… 상용 차량과 라하드알바르디 시내 피격",
+  "summary": "신속지원군이 장악한 남다르푸르에서 24시간 사이 두 차례 드론 공격이 있었다. 알라둠 지역에서는 카피아에서 부람으로 가던 상용 차량이 맞아 14명이 숨지고 6명이 다쳤고, 이튿날 저녁 라하드알바르디 시내에 미사일 3발이 떨어져 3~4명이 숨지고 8명이 다쳤다. 현지 소식통은 두 공격 모두 수단군 드론으로 보고 있다.\n\n유엔 인권사무소는 올해 1~10월 수단에서 2,230명이 숨졌고 그중 1,630명 넘게가 드론 공격 사망이라고 집계했다. 북다르푸르 타윌라 캠프에는 약 100만 명이 모여 있고 비가 오지 않아 식량 가격이 오르고 있다.",
+  "numbers": [
+   "14명",
+   "1,630명"
+  ],
+  "note": "사망자 수는 매체마다 달라(최소 18명, 신속지원군 측 연합 인용 24명) 미확인. 수단군과 신속지원군 모두 공식 발표 없음.",
+  "sources": [
+   {
+    "title": "Darfur24 (12.13)",
+    "url": "https://darfur24.com/en/2026/12/13/drone-strike-kills-14-wounds-six-in-south-darfur/",
+    "date": "12.13"
+   },
+   {
+    "title": "Assayha (12.13)",
+    "url": "https://assayha.net/en/163517/",
+    "date": "12.13"
+   },
+   {
+    "title": "Al Jazeera, AP (12.13)",
+    "url": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival",
+    "date": "12.13"
+   }
+  ],
+  "country_label": "수단"
+ },
+ {
+  "id": "s-20261214-07",
+  "issue": 42,
+  "issue_date": "2026-12-14",
+  "date": "2026-12-12",
+  "region": "ssa",
+  "countries": [
+   "남수단"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "보호"
+  ],
+  "headline": "존글레이 우로르 카운티 5개 마을 습격, 최소 16명 사망… 어린이 납치와 소 약탈",
+  "summary": "10일 우로르 카운티 파투엣, 드후오니, 쿠에르노르, 풀뎁, 촐림 일대가 공격을 받아 남성 11명과 여성 5명 등 최소 16명이 숨지고 5명이 다쳤다. 어린이들이 납치되고 소가 약탈당했으며 아이들의 행방은 알려지지 않았다.\n\n카운티 임시 행정관은 이웃한 대피보르 행정구역의 무를레 청년 무장대를 지목하며 존글레이 주정부와 유엔 남수단 임무단의 개입을 요청하고 주민들에게 보복 자제를 당부했다. 총선은 2027년 2월 11일로 미뤄졌다.",
+  "numbers": [
+   "16명"
+  ],
+  "note": "행정관 단독 발표로, 유엔 임무단과 유엔 인도주의업무조정국 확인은 없음.",
+  "sources": [
+   {
+    "title": "Radio Tamazuj (12.12)",
+    "url": "https://www.radiotamazuj.org/en/news/article/at-least-16-killed-in-attacks-in-uror",
+    "date": "12.12"
+   },
+   {
+    "title": "Al Jazeera (11.14)",
+    "url": "https://www.aljazeera.com/news/2026/11/14/south-sudan-postponed-first-ever-national-elections-until-february",
+    "date": "11.14"
+   }
+  ],
+  "country_label": "남수단"
+ },
+ {
+  "id": "s-20261214-08",
+  "issue": 42,
+  "issue_date": "2026-12-14",
+  "date": "2026-12-13",
+  "region": "ssa",
+  "countries": [
+   "남수단"
+  ],
+  "places": [],
+  "orgs": [
+   "WFP",
+   "IPC"
+  ],
+  "topics": [
+   "식량"
+  ],
+  "headline": "기근 위험 카운티 니롤, 주민들 야생 열매와 수련으로 끼니… 세계식량계획 지원 목표 9만 명 중 2만 명만 도달",
+  "summary": "존글레이 니롤 카운티 인구 약 16만 명 가운데 세계식량계획은 11월부터 약 9만 명을 지원할 계획이지만 지금까지 2만 명에 도달했다. 리앙 영양시설에서는 3주 동안 어린이 33명이 외래 치료 프로그램에 새로 등록했다.\n\n최신 통합식량안보단계 분석은 2027년 4~7월 남수단 인구 870만 명이 위기 단계 이상에 놓이고, 니롤을 포함한 5개 카운티 8개 지역에 기근 위험이 있다고 전망했다. 니롤 분석 결과는 독립 검토 중이며 결론은 22일께 나온다.",
+  "numbers": [
+   "2만 명",
+   "870만 명"
+  ],
+  "note": "카운티별 세계식량계획 수치는 현지 매체 보도로 미확인.",
+  "sources": [
+   {
+    "title": "Radio Tamazuj (12.13)",
+    "url": "https://www.radiotamazuj.org/en/news/article/nyirol-families-turn-to-wild-fruits-water-lilies-as-hunger-deepens",
+    "date": "12.13"
+   },
+   {
+    "title": "UN News (12.10)",
+    "url": "https://news.un.org/en/story/2026/12/1168980",
+    "date": "12.10"
+   }
+  ],
+  "country_label": "남수단"
+ },
+ {
+  "id": "s-20261214-09",
+  "issue": 42,
+  "issue_date": "2026-12-14",
+  "date": "2026-12-13",
+  "region": "ssa",
+  "countries": [
+   "DR콩고"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "보건",
+   "접근제한"
+  ],
+  "headline": "이투리 플렌사보 실향민 캠프 국경없는의사회 보건소까지 교전… 나흘 새 최소 18명 사망, 드로드로 활동 중단",
+  "summary": "국경없는의사회는 11일 무장단체 간 교전이 실향민 약 7만 6천 명이 사는 플렌사보 캠프의 보건소 부지까지 번져 약국과 예방접종실이 부서지고 직원과 환자가 피신했다고 밝혔다. 나흘간 교전으로 최소 18명이 숨지고 30명이 다쳤으며, 이송이 막힌 환자 2명이 숨졌다. 12일에는 드로드로 인근 충돌로 현지 활동을 멈췄다.\n\n분디부교형 에볼라는 확진 1만 3,037명, 사망 6,495명으로 치명률이 약 50%이며, 이투리와 북키부가 전체의 약 94%를 차지한다. 이 변이에는 허가된 백신이 없다. 안보리는 20일까지 유엔 평화유지임무단(MONUSCO) 임무 연장을 결정해야 한다.",
+  "numbers": [
+   "7만 6천 명",
+   "1만 3,037명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "ABC News, AP (12.13)",
+    "url": "https://abcnews.com/International/wireStory/fighting-armed-groups-reaches-doctors-borders-health-post-138888980",
+    "date": "12.13"
+   },
+   {
+    "title": "UN News (12.11)",
+    "url": "https://news.un.org/en/story/2026/12/1168991",
+    "date": "12.11"
+   },
+   {
+    "title": "Contagion Live (12.13)",
+    "url": "https://www.contagionlive.com/view/ebola-outbreak-passes-13000-cases-as-drc-deaths-near-6500",
+    "date": "12.13"
+   }
+  ],
+  "country_label": "DR콩고"
+ },
+ {
+  "id": "s-20261214-10",
+  "issue": 42,
+  "issue_date": "2026-12-14",
+  "date": "2026-12-13",
+  "region": "ssa",
+  "countries": [
+   "소말리아"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "보호",
+   "자금"
+  ],
+  "headline": "헬기 추락 사망 13명으로 늘어… 우간다 군 총사령관, 튀르키예에 \"바이도아 학살\" 주장하며 철수 요구",
+  "summary": "바이도아를 떠난 소말리아군 헬기 추락 사망자는 우간다 조종사 2명을 포함해 탑승자 13명 전원으로 늘었다. 우간다는 12일 남은 공군 인력을 철수시키고 다음 달 2단계 철수에 들어간다고 밝혔다. 무후지 카이네루가바 우간다 군 총사령관은 튀르키예가 바이도아에서 여성과 어린이를 학살했다며 즉시 떠나라고 했고, 튀르키예 허위정보대응센터는 공습 사실을 부인했다.\n\n유엔에 따르면 2026년 소말리아 인도적 호소는 36%(8억 5,200만 달러)만 확보됐고 영양센터 233곳이 문을 닫았다. 2027년 호소액은 14억 달러다.",
+  "numbers": [
+   "13명",
+   "36%"
+  ],
+  "note": "바이도아 학살 주장은 날짜, 장소, 피해 규모가 제시되지 않아 미확인.",
+  "sources": [
+   {
+    "title": "The Defense Post (12.13)",
+    "url": "https://thedefensepost.com/2026/12/13/uganda-army-chief-demands-turkey-leave-somalia-over-baidoa-claims/",
+    "date": "12.13"
+   },
+   {
+    "title": "Al Jazeera (12.12)",
+    "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13",
+    "date": "12.12"
+   },
+   {
+    "title": "UN News (12.8)",
+    "url": "https://news.un.org/en/story/2026/12/1168963",
+    "date": "12.8"
+   }
+  ],
+  "country_label": "소말리아"
+ },
+ {
+  "id": "s-20261214-11",
+  "issue": 42,
+  "issue_date": "2026-12-14",
+  "date": "2026-12-13",
+  "region": "ssa",
+  "countries": [
+   "나이지리아"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "정치",
+   "접근제한"
+  ],
+  "headline": "아티쿠 대선 후보 차량 행렬 리버스주에서 피습, 야당 \"지지자 2명 사망\"… 경찰은 \"근거 없다\"",
+  "summary": "12일 포트하커트 유세장으로 가던 아티쿠 아부바카르 후보의 이동로를 트럭이 막았고 무장한 남성들이 차량에 총을 쐈다고 소속 정당 아프리카민주회의가 밝혔다. 당은 지지자 2명이 숨졌다며 암살 시도라고 주장했고, 여당 전진보의회는 공격을 규탄하며 조사를 촉구했다.\n\n리버스주 경찰은 신고를 받지 않았고 주장을 뒷받침할 근거를 찾지 못했다며 도로 봉쇄는 시위와 환경미화 활동 때문이라고 밝혔다. 대선은 2027년 1월 16일이다.",
+  "numbers": [
+   "2명"
+  ],
+  "note": "사망자 수는 야당 단독 주장으로 미확인. 말리, 부르키나파소, 니제르, 차드, 카메룬, 중앙아프리카공화국, 에리트레아, 짐바브웨, 부룬디, 모잠비크: 12~13일 새 주요 보도 없음.",
+  "sources": [
+   {
+    "title": "Al Jazeera, AFP (12.13)",
+    "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says",
+    "date": "12.13"
+   },
+   {
+    "title": "Premium Times (12.12)",
+    "url": "https://www.premiumtimesng.com/regional/south-south-regional/932024-two-killed-as-gunmen-attack-atikus-entourage-in-rivers-adc-says.html",
+    "date": "12.12"
+   }
+  ],
+  "country_label": "나이지리아"
+ },
+ {
+  "id": "s-20261214-12",
+  "issue": 42,
+  "issue_date": "2026-12-14",
+  "date": "2026-12-12",
+  "region": "myanmar",
+  "countries": [
+   "미얀마"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "실향",
+   "보호"
+  ],
+  "headline": "11월 군 공격으로 몬주 민간인 최소 13명 사망, 50명 넘게 부상… 공습 피해가 가장 커",
+  "summary": "현지 연구단체 몬 시민참여연구소(RICE)에 따르면 11월 몬주에서 군의 공습, 드론, 포격으로 민간인 최소 13명이 숨지고 50명 넘게 다쳤다. 예 5명, 짜익토 6명, 빌린 2명이며, 신몬주당 통제지역 예차웅퍄에는 공습이 세 차례 있었다.\n\n짜익토 공세에는 병력 1,200명 이상이 동원돼 학교와 진료소를 포함한 재산 수백 곳이 피해를 입고 주민 수만 명이 피란했다. 몬인권재단은 같은 달 몬주 남부, 카렌주, 타닌다리에서 불법 살해 39건을 기록했다.",
+  "numbers": [
+   "13명",
+   "39건"
+  ],
+  "note": "현지 감시단체 집계로 독립적으로 확인되지 않음.",
+  "sources": [
+   {
+    "title": "Independent Mon News Agency (12.12)",
+    "url": "https://monnews.org/2026/12/12/military-attacks-kill-at-least-13-civilians-injure-more-than-50-in-mon-state/",
+    "date": "12.12"
+   }
+  ],
+  "country_label": "몬주"
+ },
+ {
+  "id": "s-20261214-13",
+  "issue": 42,
+  "issue_date": "2026-12-14",
+  "date": "2026-12-12",
+  "region": "myanmar",
+  "countries": [
+   "미얀마"
+  ],
+  "places": [],
+  "orgs": [
+   "UNHCR"
+  ],
+  "topics": [
+   "실향",
+   "보호",
+   "정치"
+  ],
+  "headline": "말레이시아 두 번째 해상 송환, 미얀마인 1,450명 양곤 도착… 12월 송환 예정 인원은 6,803명",
+  "summary": "말레이시아 내무부에 따르면 남성 1,265명, 여성 152명, 13~17세 청소년 33명 등 1,450명이 7일 해군 함정과 병원선으로 출항해 양곤 남부 항구에 도착했다. 9월 첫 해상 송환 때는 1,476명이 돌아갔다. 안와르 총리는 12월에 해상과 항공으로 6,803명을 돌려보낸다고 밝혔다.\n\n유엔난민기구와 인권단체들은 귀환자가 박해와 강제징집에 노출될 수 있다고 경고했다. 로힝야 포함 여부는 확인되지 않았다.",
+  "numbers": [
+   "1,450명",
+   "6,803명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "DVB, AP (12.12)",
+    "url": "https://english.dvb.no/1450-myanmar-nationals-arrive-from-malaysia-in-2nd-sea-based-repatriation-despite-safety-concerns/",
+    "date": "12.12"
+   },
+   {
+    "title": "Al Jazeera (12.12)",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/myanmar-nationals-returned-from-malaysia-despite-risks-of-persecution",
+    "date": "12.12"
+   }
+  ],
+  "country_label": "말레이시아 송환"
+ },
+ {
+  "id": "s-20261214-14",
+  "issue": 42,
+  "issue_date": "2026-12-14",
+  "date": "2026-12-13",
+  "region": "myanmar",
+  "countries": [
+   "미얀마"
+  ],
+  "places": [
+   "로힝야"
+  ],
+  "orgs": [],
+  "topics": [
+   "정치",
+   "보호"
+  ],
+  "headline": "군정, 국제사법재판소 집단학살 판결 검토위원회 구성… \"주권을 해치지 않는 범위에서 조치\"",
+  "summary": "군정은 9일 국제사법재판소의 11월 19일 로힝야 집단학살 책임 판결을 검토하는 15명 규모 위원회를 만들었다. 대통령실 장관이 위원장을 맡고 외교장관과 법무장관이 부위원장이며, 재발 방지 보장과 배상 문제를 다룬다고 관영매체가 12일 전했다.\n\n같은 날 외교부는 판결 이행을 요구하는 유엔의 촉구를 정치적 압력이라며 거부했고, 11월 29일 이후 불교 민족주의 단체가 주도하는 판결 반대 집회가 번지고 있다.",
+  "numbers": [
+   "15명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "DVB (12.13)",
+    "url": "https://english.dvb.no/myanmar-regime-forms-committee-to-review-icj-genocide-ruling-without-prejudicing-sovereignty/",
+    "date": "12.13"
+   }
+  ],
+  "country_label": "정치, 로힝야"
+ },
+ {
+  "id": "s-20261214-15",
+  "issue": 42,
+  "issue_date": "2026-12-14",
+  "date": "2026-12-10",
+  "region": "png",
+  "countries": [
+   "파푸아뉴기니"
+  ],
+  "places": [
+   "부건빌"
+  ],
+  "orgs": [],
+  "topics": [
+   "정치"
+  ],
+  "headline": "비준 부결 뒤 부건빌 독립 지지 측 \"거부가 아니라 실패한 표결\"… 토로아마 대통령은 정치 절차 강조",
+  "summary": "파푸아뉴기니 의회는 2일 2019년 주민투표(독립 찬성 97.7%) 비준안을 찬성 81, 반대 25로 처리하지 못했다. 비준에는 118석 중 89표가 필요했다. 마라페 총리는 부건빌이 먼저 경제적으로 자립해야 한다고 했고, 부건빌 자체 세입은 예산의 5.5%에 그친다.\n\n타니스 전 대통령은 이번 결과를 실패한 표결이라 부르며 포기하지 않겠다고 했고, 토로아마 대통령은 이번 결정이 부건빌의 운명에 대한 답은 아니라며 정치 절차를 지켜보자고 당부했다. 노동조합총연맹은 부건빌 권한 확대를 요구했고, 인권운동가들은 비폭력 유지를 호소했다.",
+  "numbers": [
+   "89표",
+   "5.5%"
+  ],
+  "note": "포트모르즈비의 엘니뇨 물 부족이 다음 건기까지 이어질 수 있다는 보도(RNZ, 12.11)가 있었으나 세부 수치는 확인하지 못했다.",
+  "sources": [
+   {
+    "title": "RFA (12.10)",
+    "url": "https://www.rfa.org/english/pacific/2026/12/10/bougainville-independence-papua-new-guinea/",
+    "date": "12.10"
+   },
+   {
+    "title": "PACNEWS (12.11)",
+    "url": "https://islandsbusiness.com/pacnews/pacnews-three-11-december-2026/",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "부건빌"
+ },
+ {
+  "id": "s-20261214-16",
+  "issue": 42,
+  "issue_date": "2026-12-14",
+  "date": "2026-12-09",
+  "region": "intl",
+  "countries": [],
+  "places": [],
+  "orgs": [
+   "ICRC"
+  ],
+  "topics": [
+   "자금"
+  ],
+  "headline": "2027년 호소 19억 스위스프랑, 현장 예산은 이스라엘과 점령지가 1억 6,240만으로 최대",
+  "summary": "국제적십자위원회는 2027년 활동 예산으로 총 19억 스위스프랑(현장 17억, 본부 2억 970만)을 호소했다. 2026년 예산은 18억 스위스프랑이었다. 현장 예산은 이스라엘과 점령지 1억 6,240만, 우크라이나 1억 6,190만, 예멘 1억 770만, 시리아 1억 400만, 수단 9,170만, 아프가니스탄 9,160만, DR콩고 8,650만 순이다.\n\n상위 15개 사업장이 현장 예산의 74%를 차지한다. 위원회는 90여 개국에서 활동하며 무력충돌을 130건 넘게 집계하고 있다.",
+  "numbers": [
+   "19억 스위스프랑"
+  ],
+  "note": "호소문 게시일은 9일로 보도 기간보다 앞선다.",
+  "sources": [
+   {
+    "title": "국제적십자위원회 (12.9)",
+    "url": "https://www.icrc.org/en/article/icrc-appeals-operations-2027",
+    "date": "12.9"
+   }
+  ],
+  "country_label": "국제적십자위원회"
+ },
+ {
+  "id": "s-20261214-17",
+  "issue": 42,
+  "issue_date": "2026-12-14",
+  "date": "2026-12-13",
+  "region": "intl",
+  "countries": [],
+  "places": [],
+  "orgs": [
+   "G20",
+   "KOR"
+  ],
+  "topics": [
+   "정치"
+  ],
+  "headline": "오늘 마이애미 정상회의 개막, 남아공 빠지고 폴란드 참석… 이재명 대통령 첫 세션 발언",
+  "summary": "14~15일 도랄에서 열리는 정상회의는 성장과 규제 완화, 에너지, 혁신과 인공지능 세 세션으로 진행된다. 남아공은 초청받지 못했고 러시아는 라브로프 외교장관이 대신하며, 사우디 왕세자는 후티 공격을 이유로 막판에 불참했다. 미국의 에너지 제안을 둘러싸고 합의가 없어 공동선언 채택은 불확실하다.\n\n이재명 대통령은 13~19일 순방 중 14일 첫 세션에서 발언하고 한미 정상회담을 조율 중이며, 이어 페루를 공식 방문해 17일 정상회담을 연다. 인도적 지원이나 개발 의제는 보도되지 않았다.",
+  "numbers": [],
+  "note": "",
+  "sources": [
+   {
+    "title": "Il Sole 24 Ore (12.13)",
+    "url": "https://en.ilsole24ore.com/art/a-scaled-down-g20-summit-is-set-to-take-place-tomorrow-at-the-trump-resort-AJkBEskC",
+    "date": "12.13"
+   },
+   {
+    "title": "머니투데이방송 (12.11)",
+    "url": "https://news.mtn.co.kr/article/2026121115324978950",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "주요 20개국"
+ },
+ {
+  "id": "s-20261214-18",
+  "issue": 42,
+  "issue_date": "2026-12-14",
+  "date": "2026-12-11",
+  "region": "intl",
+  "countries": [],
+  "places": [],
+  "orgs": [
+   "UNSC",
+   "UNSG"
+  ],
+  "topics": [
+   "정치"
+  ],
+  "headline": "차기 사무총장 11차 비공식 투표 16일로 연기… 구테흐스 임기 31일 만료 전 선출 불투명",
+  "summary": "11일 예정이던 11차 비공식 투표가 미뤄져 주요 20개국 정상회의 다음 날인 16일께 열릴 전망이다. 10차 투표(11.30)에서는 그린스판 후보가 지지 11표를 얻었으나 상임이사국 두 곳의 거부 가능성이 거론된다. 선출에는 9표 이상과 상임이사국 거부권 없음이 필요하다.",
+  "numbers": [
+   "11표"
+  ],
+  "note": "강대국 간 임시 후보 검토설은 단일 매체 보도로 미확인.",
+  "sources": [
+   {
+    "title": "PassBlue (12.11)",
+    "url": "https://passblue.com/2026/12/11/big-powers-take-the-un-secretary-general-race-to-the-g20-summit/",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "안보리"
+ },
+ {
+  "id": "s-20261214-19",
+  "issue": 42,
+  "issue_date": "2026-12-14",
+  "date": "2026-12-11",
+  "region": "intl",
+  "countries": [],
+  "places": [],
+  "orgs": [
+   "OHCHR"
+  ],
+  "topics": [
+   "정치",
+   "보호"
+  ],
+  "headline": "조약기구와 특별절차 의장단 \"독립 전문가 체포, 제재, 감시 위협\" 공동성명… 인권이사회 자문위 14~18일",
+  "summary": "인권 조약기구 의장들과 특별절차 조정위원회는 공동성명에서 유엔 독립 전문가들이 체포 위협, 금융 제재, 여행 제한, 감시와 괴롭힘을 받고 있다고 경고했다. 제네바에서는 14일 인권이사회 우크라이나 상호대화가 열리고 자문위원회 35차 회기가 14~18일 진행된다. 아동권리위원회 102차 회기는 1월 12일 개회한다.",
+  "numbers": [],
+  "note": "한국 정부의 새 인도적 지원이나 국제기구 기여 발표는 12~13일 확인되지 않았다.",
+  "sources": [
+   {
+    "title": "UN News (12.11)",
+    "url": "https://news.un.org/en/story/2026/12/1168993",
+    "date": "12.11"
+   },
+   {
+    "title": "유엔 제네바 사무소 (12.11)",
+    "url": "https://www.ungeneva.org/en/news-media/press-briefing/2026/12/un-geneva-press-briefing-2",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "유엔 인권"
  }
 ]
