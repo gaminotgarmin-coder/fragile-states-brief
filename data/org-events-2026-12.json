@@ -1463,5 +1463,214 @@
    "아이티",
    "예멘"
   ]
+ },
+ {
+  "id": "o-20261215-01",
+  "issue": 43,
+  "issue_date": "2026-12-15",
+  "date": "2026-12-14",
+  "org": "UNSC",
+  "also": [
+   "OHCHR",
+   "OCHA",
+   "UNICEF"
+  ],
+  "type": "회의",
+  "title": "안보리, 우크라이나 민간인 피해와 에너지 공격 공개 브리핑… 6~11월 민간인 사상 전년보다 76% 늘어",
+  "summary": "안보리는 12월 14일 우크라이나 요청으로 공개 브리핑을 열었다. 디카를로 정무평화구축 사무차장은 흑해 선박 공격이 식량 공급을 위협하고 에너지 시설 공격으로 도시 전체가 정전에 빠지고 있다고 경고했다.\n\n유엔 인권사무소가 검증한 6월 1일~11월 30일 정부 통제지역 민간인 피해는 사망 최소 2,087명, 부상 12,390명이다. 미국은 연말 휴전과 포로 교환(3,400명 이상) 이행을 촉구했다.",
+  "numbers": [
+   "사망 2,087명",
+   "부상 12,390명",
+   "전년 대비 76% 증가",
+   "송환 예정 포로 3,400명 이상"
+  ],
+  "note": "OCHA와 유니세프 측 발언 내용은 확인하지 못했다.",
+  "sources": [
+   {
+    "title": "Ukraine war is spreading as civilian casualties reach four-year high, UN warns",
+    "url": "https://www.thenationalnews.com/news/2026/12/14/ukraine-war-is-spreading-as-civilian-casualties-reach-four-year-high-un-warns/",
+    "date": "12.14"
+   },
+   {
+    "title": "Ukraine: Briefing",
+    "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/ukraine-briefing-39.php",
+    "date": "12.14"
+   }
+  ],
+  "countries": [
+   "우크라이나"
+  ]
+ },
+ {
+  "id": "o-20261215-02",
+  "issue": 43,
+  "issue_date": "2026-12-15",
+  "date": "2026-12-13",
+  "org": "OCHA",
+  "also": [],
+  "type": "성명",
+  "title": "플레처 긴급구호조정관, 이스라엘 새 정부에 가자 겨울 대응계획 실행 허가 촉구",
+  "summary": "톰 플레처 유엔 긴급구호조정관은 이스라엘 새 정부에 미리 준비한 가자 겨울 대응계획의 실행을 허가하고 통행로를 더 열라고 촉구했다. 천막, 건축자재, 엔진오일, 예비부품, 중장비 반입도 요구했다.\n\n그는 식량과 의약품, 천막 공급을 늘릴 수 있다는 초기 신호가 있다고 평가했다.",
+  "numbers": [
+   "가자 주민 약 200만 명"
+  ],
+  "note": "조정관 소셜미디어 게시물과 언론 보도 기준이며 OCHA 공식 보도자료는 확인하지 못했다.",
+  "sources": [
+   {
+    "title": "UN chief calls for new Israeli government to allow Gaza aid in",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-chief-calls-new-israeli-government-allow-gaza-aid",
+    "date": "12.13"
+   },
+   {
+    "title": "UN fordern Ausweitung der Winterhilfe für den Gazastreifen",
+    "url": "https://www.onvista.de/news/2026/12-14-un-fordern-ausweitung-der-winterhilfe-fuer-den-gazastreifen-0-10-26591538",
+    "date": "12.14"
+   }
+  ],
+  "countries": [
+   "팔레스타인",
+   "이스라엘"
+  ]
+ },
+ {
+  "id": "o-20261215-03",
+  "issue": 43,
+  "issue_date": "2026-12-15",
+  "date": "2026-12-14",
+  "org": "G20",
+  "also": [],
+  "type": "회의",
+  "title": "주요 20개국 마이애미 정상회의 첫 전체회의, 푸틴 화상 연설에 유럽 정상들 반박",
+  "summary": "12월 14일 도럴에서 열린 첫 전체회의에서 푸틴 대통령이 화상 연설로 우크라이나 침공을 부인하자 이탈리아, 영국, 캐나다, 프랑스 정상이 반박하며 종전을 요구했다.\n\n의장국 미국은 사회, 기후 의제를 빼고 경제, 무역, 금융안정 중심으로 회의를 운영했으며 회의는 15일까지 열린다.",
+  "numbers": [
+   "회의 2일"
+  ],
+  "note": "정상선언 채택 여부와 이재명 대통령 발언 내용은 확인되지 않았다.",
+  "sources": [
+   {
+    "title": "European leaders challenge Putin on Ukraine during G20 summit",
+    "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/",
+    "date": "12.14"
+   },
+   {
+    "title": "Live: Trump hosts world leaders near Miami for G20 summit",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit",
+    "date": "12.14"
+   }
+  ],
+  "countries": [
+   "우크라이나"
+  ]
+ },
+ {
+  "id": "o-20261215-04",
+  "issue": 43,
+  "issue_date": "2026-12-15",
+  "date": "2026-12-17",
+  "org": "UNSC",
+  "also": [
+   "AU",
+   "PKO"
+  ],
+  "type": "일정",
+  "title": "안보리, 17일 유엔 골란 휴전감시군, 아프리카연합 소말리아 임무단, 유엔 DR콩고 안정화 임무단 갱신 표결 예정",
+  "summary": "이번 주 안보리는 15일 리비아와 아이티 제재, 16일 분쟁 재발 방지 고위급 공개토의를 거쳐 17일 세 임무의 갱신을 표결할 예정이다.\n\n차기 사무총장 선출을 위한 11차 비공식 투표는 16일로 미뤄져 있다.",
+  "numbers": [],
+  "note": "일정은 언론 보도 기준이며 유엔 공식 일정표로는 확인하지 못했다.",
+  "sources": [
+   {
+    "title": "UN Security Council to Hold Week of Meetings",
+    "url": "https://wisevoter.com/world/2026/12/14/un-security-council-week-meetings-december-2026",
+    "date": "12.14"
+   }
+  ],
+  "countries": [
+   "시리아",
+   "소말리아",
+   "DR콩고",
+   "아이티"
+  ]
+ },
+ {
+  "id": "o-20261215-05",
+  "issue": 43,
+  "issue_date": "2026-12-15",
+  "date": "2026-12-14",
+  "org": "UNICEF",
+  "also": [
+   "IOM"
+  ],
+  "type": "호소",
+  "title": "유니세프, 엘니뇨 대비 부룬디 홍수 대응에 755만 달러 호소",
+  "summary": "유니세프는 2027년까지 이어질 엘니뇨로 부룬디 아동 200만 명 이상이 홍수와 산사태 위험에 놓였다며 2026년 12월~2027년 6월 755만 달러를 호소했다.\n\n국제이주기구 집계로 11월 말까지 33개 코뮌에서 6만 1천 명 이상이 피해를 입었다.",
+  "numbers": [
+   "755만 달러",
+   "아동 200만 명 이상",
+   "홍수 노출 480만 명",
+   "피해 6만 1천 명"
+  ],
+  "note": "모금률은 공개되지 않았다.",
+  "sources": [
+   {
+    "title": "UN News via allAfrica, Burundi El Niño",
+    "url": "https://allafrica.com/stories/202612140396.html",
+    "date": "12.14"
+   }
+  ],
+  "countries": [
+   "부룬디"
+  ]
+ },
+ {
+  "id": "o-20261215-06",
+  "issue": 43,
+  "issue_date": "2026-12-15",
+  "date": "2026-12-14",
+  "org": "UNICEF",
+  "also": [],
+  "type": "성명",
+  "title": "유니세프, 수단 블루나일주 올해 실향 25만 7천 명, 정착지 아동 급성영양실조율 26.4% 경고",
+  "summary": "유니세프는 블루나일주 교전 격화로 올해 25만 7천 명 이상이 실향했고 절반가량이 아동이라고 밝혔다. 보건시설 4곳이 파괴되고 8곳이 문을 닫았다.\n\n11월 아동 975명 검진에서 급성영양실조율은 26.4%였고, 주요 정착지 주민 약 90%가 안전한 식수를 구하지 못한다.",
+  "numbers": [
+   "실향 25만 7천 명",
+   "급성영양실조율 26.4%",
+   "아동 사망 최소 10명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "UN News, Sudan Blue Nile",
+    "url": "https://news.un.org/en/story/2026/12/1168997",
+    "date": "12.14"
+   }
+  ],
+  "countries": [
+   "수단"
+  ]
+ },
+ {
+  "id": "o-20261215-07",
+  "issue": 43,
+  "issue_date": "2026-12-15",
+  "date": "2026-12-11",
+  "org": "KOR",
+  "also": [],
+  "type": "회의",
+  "title": "외교부와 코이카, 국내 기업 구호물품 국제기구 조달시장 진출 지원 성장공유회 개최",
+  "summary": "외교부와 코이카는 서울에서 인도적 지원 분야 기업 참여 성과를 공유했다. 맞춤형 상담 50건, 정기 상담 25건을 진행했고 유엔기구와 NGO 현장 연계는 19건이었다.\n\n10월 제네바 구호박람회에서는 국내 3개 기업이 상담 105건을 진행했다.",
+  "numbers": [
+   "상담 75건",
+   "현장 연계 19건",
+   "박람회 상담 105건"
+  ],
+  "note": "실제 조달 계약 여부는 공개되지 않았다.",
+  "sources": [
+   {
+    "title": "외교부·코이카, 국내 기업 구호제품 국제조달 진출 지원",
+    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513424",
+    "date": "12.11"
+   }
+  ],
+  "countries": []
  }
 ]
