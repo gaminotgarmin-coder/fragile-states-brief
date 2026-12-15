@@ -545,5 +545,17 @@
    "UNODC",
    "UN Office on Drugs and Crime"
   ]
+ },
+ {
+  "code": "UNODA",
+  "name_ko": "유엔 군축사무국",
+  "name_en": "UN Office for Disarmament Affairs",
+  "group": "UN 기구",
+  "koica_partner": false,
+  "aliases": [
+   "유엔 군축사무국",
+   "UNODA",
+   "생물무기금지협약"
+  ]
  }
 ]

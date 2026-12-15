@@ -5481,5 +5481,670 @@
    }
   ],
   "country_label": "외교부, 코이카"
+ },
+ {
+  "id": "s-20261216-01",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-15",
+  "region": "mideast",
+  "countries": [
+   "팔레스타인"
+  ],
+  "places": [
+   "가자"
+  ],
+  "orgs": [
+   "OCHA"
+  ],
+  "topics": [
+   "분쟁",
+   "실향",
+   "접근제한"
+  ],
+  "headline": "새 정부 출범 뒤 일주일 새 28명 사망, 휴전 뒤 누적 사망 1,785명… 아부다비서 이스라엘과 가자 행정위원회 첫 회동",
+  "summary": "가자 민방위 대변인은 아이젠코트 정부가 지난주 출범한 뒤 공습 수십 차례로 28명이 숨졌다고 밝혔다. 희생자 상당수는 천막에 머물던 실향민이며, 칸유니스에서는 임신부와 남편이 함께 숨졌다. 이스라엘군은 금요일 이후 하마스 군사조직원 8명 등 무장대원을 겨냥했다고 주장했다.\n\n가자 보건당국 집계로 10월 11일 휴전 뒤 사망은 1,785명, 부상은 6,443명이다. 같은 날 아부다비에서는 이스라엘군 고위 관계자와 가자 행정 국가위원회(NCAG) 대표가 처음 만났다. 유엔 인도지원조정실은 앞서 약 140만 명이 천막과 임시 거처에 살고 있고, 천막 15만 개 이상이 반입 제한으로 가자 밖에 묶여 있다고 밝혔다.",
+  "numbers": [
+   "28명",
+   "1,785명",
+   "140만 명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "The National (12.15)",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/15/gazans-say-nothing-has-stopped-the-killing-under-new-israeli-government/",
+    "date": "12.15"
+   },
+   {
+    "title": "WAFA (12.15)",
+    "url": "https://english.wafa.ps/Pages/Details/177856",
+    "date": "12.15"
+   },
+   {
+    "title": "Anadolu (12.15)",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308",
+    "date": "12.15"
+   },
+   {
+    "title": "WAFA, 인도지원조정실 인용 (12.12)",
+    "url": "https://english.wafa.ps/Pages/Details/177767",
+    "date": "12.12"
+   }
+  ],
+  "country_label": "가자"
+ },
+ {
+  "id": "s-20261216-02",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-15",
+  "region": "mideast",
+  "countries": [
+   "레바논"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "정치"
+  ],
+  "headline": "아이젠코트 정부 첫 레바논 공습, 동부 베카 샴스타르 일대 타격… 베이루트에선 헤즈볼라 지지자와 군 몸싸움",
+  "summary": "이스라엘군은 14일 밤 베카 계곡 샴스타르 외곽의 지하 무기 저장, 생산 시설을 공습했다고 밝혔다. 아이젠코트 총리와 리베르만 국방장관 체제에서 승인된 첫 공습으로, 대피 경고는 없었고 사상자는 확인되지 않았다. 레바논 동부 공습은 11월 말 이후 처음이다.\n\n베이루트에서는 헤즈볼라 지지자들이 라스 알나바아 도로 등 주요 도로를 막아 시위가 2주째 이어졌고, 슈웨이파트에서는 도로를 열려던 군과 충돌했다. 살람 총리는 평화 시위 권리를 인정하면서도 엄정한 법 집행을 주문했다. 이탈리아 외교장관은 레바논과 이스라엘의 새 회담을 로마에서 열 수 있다고 밝혔다.",
+  "numbers": [],
+  "note": "",
+  "sources": [
+   {
+    "title": "Antiwar.com, 로이터와 알자지라 인용 (12.15)",
+    "url": "https://news.antiwar.com/2026/12/15/israels-new-government-launches-airstrikes-deep-into-east-lebanon/",
+    "date": "12.15"
+   },
+   {
+    "title": "Naharnet (12.14)",
+    "url": "https://www.naharnet.com/",
+    "date": "12.14"
+   }
+  ],
+  "country_label": "레바논"
+ },
+ {
+  "id": "s-20261216-03",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-15",
+  "region": "mideast",
+  "countries": [
+   "예멘"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁"
+  ],
+  "headline": "타이즈 새벽 공습으로 어린이 3명 등 4명 사망, 9명 부상… 후티, 리야드 향해 탄도미사일 발사",
+  "summary": "후티 측 보건부는 15일 새벽 타이즈주 공습으로 어린이 3명과 남성 1명이 숨지고 9명이 다쳤다고 밝혔다. 사우디는 후티가 리야드를 향해 쏜 미사일을 요격했다고 발표했다. 인구 약 80만 명의 타이즈에서는 지난주에도 후티 포격으로 민간인 5명이 숨지고 19명이 다쳤다.",
+  "numbers": [
+   "3명"
+  ],
+  "note": "공습 사상자는 후티 측 발표로, 독립적으로 확인되지 않았다.",
+  "sources": [
+   {
+    "title": "Just Security, AP 인용 (12.15)",
+    "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/",
+    "date": "12.15"
+   },
+   {
+    "title": "Asharq Al-Awsat (12.11)",
+    "url": "https://english.aawsat.com/arab-world/5351687-syria-hopes-breakthrough-sweida-crisis-after-netanyahu%E2%80%99s-departure",
+    "date": "12.11"
+   }
+  ],
+  "country_label": "예멘"
+ },
+ {
+  "id": "s-20261216-04",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-14",
+  "region": "mideast",
+  "countries": [
+   "시리아"
+  ],
+  "places": [],
+  "orgs": [
+   "UNHCR"
+  ],
+  "topics": [
+   "실향",
+   "분쟁"
+  ],
+  "headline": "다마스쿠스서 귀환, 재통합 2차 회의… 유엔난민기구 \"아크부르한 캠프 주거와 신분서류 지원\"",
+  "summary": "시리아 안정지원단은 14일 다마스쿠스에서 캠프 거주민과 귀환민이 겪는 장애를 다루는 두 번째 귀환, 재통합 회의를 열었다. 유엔 기구들이 참석했고, 유엔난민기구 시리아 사무소 부대표는 아크부르한 캠프에서 주거와 기본 지원, 보호, 신분서류 발급을 돕고 있다고 설명했다. 알홀, 로즈 캠프 문제도 논의됐다. 보안 당국은 같은 날 알바그다디 측근으로 알려진 이슬람국가(IS) 고위 조직원을 체포했다.",
+  "numbers": [],
+  "note": "회의 자료에 캠프 거주민, 귀환민 수치는 공개되지 않았다. 요르단: 특이사항 없음(사파디, 라피드 통화는 지난 호에 수록).",
+  "sources": [
+   {
+    "title": "SANA (12.14)",
+    "url": "https://sana.sy/en/syria/2368249/",
+    "date": "12.14"
+   },
+   {
+    "title": "Anadolu (12.15)",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308",
+    "date": "12.15"
+   }
+  ],
+  "country_label": "시리아"
+ },
+ {
+  "id": "s-20261216-05",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-15",
+  "region": "ssa",
+  "countries": [
+   "수단"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "실향",
+   "식량"
+  ],
+  "headline": "수단군, 남다르푸르 냘라 신속지원군 본부 폭격… 군 소식통 \"훈련 중이던 전투원 최소 150명 사망\"",
+  "summary": "수단군 고위 소식통은 14일 밤 냘라의 신속지원군 본부와 훈련장을 공격해 코르도판, 블루나일 투입을 앞둔 전투원 최소 150명이 숨졌다고 주장했다. 신속지원군은 즉각 반응하지 않았다. 하르툼에서는 같은 날 신속지원군 드론 공격으로 여성 1명이 숨졌다.\n\n블루나일주 인도지원위원회는 바우, 덴데로, 살리에서 최근 약 10만 명이 실향해 식량과 거처가 급하다고 밝혔다. 카타르, 사우디, 이집트, 튀르키예 등 8개국은 블루나일과 동부 국경의 확전에 깊은 우려를 표했다.",
+  "numbers": [
+   "150명",
+   "10만 명"
+  ],
+  "note": "사망자 수는 수단군 측 주장, 블루나일 실향 규모는 정부기관 발표로 모두 독립적으로 확인되지 않았다.",
+  "sources": [
+   {
+    "title": "Al Jazeera (12.15)",
+    "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala",
+    "date": "12.15"
+   }
+  ],
+  "country_label": "수단"
+ },
+ {
+  "id": "s-20261216-06",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-14",
+  "region": "ssa",
+  "countries": [
+   "수단",
+   "에티오피아"
+  ],
+  "places": [],
+  "orgs": [
+   "AU"
+  ],
+  "topics": [
+   "분쟁",
+   "정치"
+  ],
+  "headline": "수단 정부 \"에티오피아 암하라에 신속지원군 집결, 가다리프 공격 준비\"… 아프리카연합과 유엔에 압박 요청",
+  "summary": "수단 외교부는 14일 에티오피아 동부 국경의 신속지원군 병력 증강을 \"매우 위험한 확전\"이라 부르며, 아디스아바바가 이를 멈추도록 국제, 지역기구가 압박해 달라고 요구했다. 수단은 에티오피아가 곤다르, 바히르다르, 아소사 공항을 통한 보급을 돕고 블루나일 작전과 자폭 드론 공격에 영토를 내주고 있다고 주장했다.\n\n한 공개정보 분석가는 13일 신속지원군 차량이 곤다르 아제조 기지를 떠나 메테마 쪽으로 이동하는 영상을 공개했다. 수단은 이미 아프리카연합 평화안보이사회와 유엔 안보리에 문제를 제기한 상태다.",
+  "numbers": [],
+  "note": "에티오피아 정부의 공식 반응은 확인되지 않았다.",
+  "sources": [
+   {
+    "title": "Sudan Tribune (12.14)",
+    "url": "https://sudantribune.com/article/322370",
+    "date": "12.14"
+   },
+   {
+    "title": "Anadolu (12.15)",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308",
+    "date": "12.15"
+   }
+  ],
+  "country_label": "수단, 에티오피아"
+ },
+ {
+  "id": "s-20261216-07",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-15",
+  "region": "ssa",
+  "countries": [
+   "소말리아"
+  ],
+  "places": [],
+  "orgs": [
+   "AU"
+  ],
+  "topics": [
+   "분쟁",
+   "정치"
+  ],
+  "headline": "아프리카연합 임무단 \"바이도아 무력 충돌 재발 가능\"… 연방군 1,500~2,000명 주둔, 라프타가렌 측은 시내 장악하고 도로 봉쇄",
+  "summary": "아프리카연합 지원안정화임무단(AUSSOM) 제3구역 사령관은 12일자 보고서에서 연방군과 라프타가렌 전 서남주 대통령 측이 대통령궁 장악을 두고 다시 충돌할 수 있다고 경고했다. 연방군 1,500~2,000명이 드론과 무기를 갖추고 정찰 중이며, 라프타가렌 측은 도시 대부분을 장악한 채 출입 도로를 막고 연방 수송기를 위협해 왔다.\n\n보고서는 고위급 대화와 함께 무장세력이 평화유지 시설에 들어오지 못하게 하라고 권고했다. 우간다는 12일 공군 기술인력 철수와 단계적 감축을 발표했다.",
+  "numbers": [
+   "1,500~2,000명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Garowe Online (12.15)",
+    "url": "https://www.garoweonline.com/en/news/somalia/somalia-aussom-warns-of-possible-clashes-in-baidoa",
+    "date": "12.15"
+   },
+   {
+    "title": "Horn Review (12.15)",
+    "url": "https://hornreview.org/2026/12/15/what-does-the-baidoa-standoff-reveal-about-somalias-federal-system/",
+    "date": "12.15"
+   }
+  ],
+  "country_label": "소말리아"
+ },
+ {
+  "id": "s-20261216-08",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-14",
+  "region": "ssa",
+  "countries": [
+   "남수단"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "정치",
+   "식량"
+  ],
+  "headline": "대법원, 총선 2월 연기 위헌 청원 심리 17일로 미뤄… 마차르 재판은 18일 속개",
+  "summary": "남수단 대법원은 14일 정당연합이 낸 청원, 즉 총선을 12월 22일에서 2027년 2월 11일로 미룬 결정에 대한 심리를 열고 17일로 연기했다. 선관위는 선거법상 최대 60일 연기 범위 안이라며 청원에 법적 근거가 없다고 맞섰다. 12월 1일 기준 등록 유권자는 286만 2,400명이다.\n\n같은 날 마차르 제1부통령은 136차 공판에서 2025년 3월 나시르 주둔지 공격 뒤 생존자 201명 대피를 도왔다고 진술했다. 한편 기근 위험 5개 카운티 가운데 니롤에 대한 기근검토위원회 판단은 22일까지 나올 예정이다.",
+  "numbers": [
+   "286만 2,400명"
+  ],
+  "note": "대법원 심리 내용은 단일 매체 보도로 교차 확인하지 못했다(연기 결정 자체는 11월 14일 선관위 발표로 확인).",
+  "sources": [
+   {
+    "title": "Rio Times (12.14)",
+    "url": "https://www.riotimesonline.com/south-sudan-supreme-court-election-date-petition/",
+    "date": "12.14"
+   },
+   {
+    "title": "Radio Tamazuj (12.14)",
+    "url": "https://www.radiotamazuj.org/en/news/article/machar-says-he-helped-evacuate-201-survivors-from-nasir",
+    "date": "12.14"
+   },
+   {
+    "title": "Al Jazeera (11.14)",
+    "url": "https://www.aljazeera.com/news/2026/11/14/south-sudan-postpones-first-ever-national-elections-until-february",
+    "date": "11.14"
+   }
+  ],
+  "country_label": "남수단"
+ },
+ {
+  "id": "s-20261216-09",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-12",
+  "region": "ssa",
+  "countries": [
+   "DR콩고"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "실향",
+   "자금"
+  ],
+  "headline": "우비라 관문 상주 함락 공방, 정부군 \"여전히 통제\" 반박… 11월 분쟁 사망 391명, 인도적 대응계획 자금 53%",
+  "summary": "현지 매체는 12일 국가재건전선(FRN)이 우비라 방어의 마지막 거점인 상주를 점령했다고 보도했으나, 제33군관구 사령관은 전선 영상에서 정부군이 냐카베레 일대를 지키고 있다며 이를 부인했다. 키비리지에서는 정부군과 와잘렌도 민병대가 FRN과 교전 중인 것으로 전해졌다.\n\nACLED 집계로 11월 DR콩고에서 폭력 사건 282건, 사망 391명이 보고됐다. 국내 실향민은 530만 명(국제이주기구, 7월)이며, 2026년 인도적 대응계획 자금 충족률은 53%(12월 9일 기준)다.",
+  "numbers": [
+   "391명",
+   "53%"
+  ],
+  "note": "상주 점령 여부는 양측 주장이 엇갈려 미확인이다.",
+  "sources": [
+   {
+    "title": "Afreeque (12.12)",
+    "url": "https://afreeque.com/en/news/fardc-deny-frn-advance-towards-uvira",
+    "date": "12.12"
+   },
+   {
+    "title": "Taarifa (12.12)",
+    "url": "https://taarifa.rw/2026/12/12/frn-rebels-capture-sange-last-line-of-defence-for-uvira/",
+    "date": "12.12"
+   }
+  ],
+  "country_label": "DR콩고"
+ },
+ {
+  "id": "s-20261216-10",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-15",
+  "region": "ssa",
+  "countries": [
+   "나이지리아"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "실향",
+   "보호"
+  ],
+  "headline": "플라토주 11개 마을 학살 용의자 7명 체포… 12월 초 사망 100명 넘고 1만 명 이상 실향",
+  "summary": "국가안보국과 경찰은 플라토, 바우치주에서 합동 작전을 벌여 12월 2~5일 바르킨라디, 보코스 일대 공격의 주모자와 부주모자 등 7명을 체포했다. 사망자는 106~134명으로 집계되며, 1만 명 이상이 실향하고 건물 2,000여 채가 불탔다. 티누부 대통령은 주택 재건과 긴급 구호를 지시했고 바르킨라디에 병력이 추가 배치됐다.",
+  "numbers": [
+   "7명"
+  ],
+  "note": "사망, 피해 규모는 기독교 인권단체(CSW) 등의 집계로, 정부 공식 수치는 확인되지 않았다.",
+  "sources": [
+   {
+    "title": "Worthy News (12.15)",
+    "url": "https://www.worthynews.com/119779-nigeria-christian-village-massacres-arrests",
+    "date": "12.15"
+   }
+  ],
+  "country_label": "나이지리아"
+ },
+ {
+  "id": "s-20261216-11",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-14",
+  "region": "ssa",
+  "countries": [
+   "부르키나파소",
+   "말리"
+  ],
+  "places": [],
+  "orgs": [
+   "UNHCR"
+  ],
+  "topics": [
+   "실향"
+  ],
+  "headline": "부르키나파소, 말리, 유엔난민기구 3자위원회 와가두구서 개막… 양국 난민 자발 귀환 논의",
+  "summary": "15차 3자위원회가 14~16일 와가두구에서 열려 안전 보장과 보호, 지속 가능한 해법을 다룬다. 유엔난민기구에 따르면 부르키나파소에는 말리 난민 4만 2천 명 이상이, 말리에는 부르키나파소 난민 22만 6천 명 이상이 머물고 있다. 말리 대표는 이송 지원을 넘어 긴급 구호와 장기 개발을 함께 지원해 달라고 요청했다.",
+  "numbers": [
+   "4만 2천 명",
+   "22만 6천 명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Afreeque (12.14)",
+    "url": "https://afreeque.com/en/news/burkina-faso-and-niger-discuss-voluntary-refugee-returns",
+    "date": "12.14"
+   }
+  ],
+  "country_label": "부르키나파소, 말리"
+ },
+ {
+  "id": "s-20261216-12",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-15",
+  "region": "ssa",
+  "countries": [
+   "모잠비크"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "실향",
+   "보호"
+  ],
+  "headline": "나풀라 관구 주교단 \"카보델가두 학살 멈춰야\"… 8일 나무누 학살 조사 촉구, 유엔 \"실향 5만 4천 명 넘어\"",
+  "summary": "가톨릭 나풀라 관구 주교단은 15일 마을 공격과 살해, 납치, 몸값 요구가 이어진다며 즉각적인 분쟁 종식을 촉구하고 12월 8일 나무누 지구 학살의 조사를 요구했다. 유엔은 지난주 남부 몬테푸에스, 발라마, 나무누 일대 공격으로 5만 4천 명 이상이 실향했다고 밝혔다.",
+  "numbers": [
+   "5만 4천 명"
+  ],
+  "note": "에리트레아, 차드, 카메룬, 중앙아프리카공화국, 니제르, 부룬디, 짐바브웨: 특이사항 없음.",
+  "sources": [
+   {
+    "title": "Vatican News (12.15)",
+    "url": "https://www.vaticannews.va/en/church/news/2026-12/mozambique-bishops-appeal-cabo-delgado-violence.html",
+    "date": "12.15"
+   },
+   {
+    "title": "The Defense Post, 유엔 인용 (12.9)",
+    "url": "https://thedefensepost.com/2026/12/09/insurgent-attacks-northern-mozambique/",
+    "date": "12.9"
+   }
+  ],
+  "country_label": "모잠비크"
+ },
+ {
+  "id": "s-20261216-13",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-15",
+  "region": "myanmar",
+  "countries": [
+   "미얀마"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "정치"
+  ],
+  "headline": "민아웅흘라잉 \"아라칸군, 무장투쟁 버리고 협상하라\"… 같은 날 아라칸군 지역에 공습 지속",
+  "summary": "민아웅흘라잉은 15일 라카인주의 날 메시지에서 아라칸군에 정치 협상을 요구했지만, 군은 아라칸군 통제 지역 공습을 멈추지 않았다. 아라칸군은 라카인 17개 타운십 중 14곳과 친주 팔레와를 장악하고 시트웨, 짝퓨를 노리고 있다. 11월 28일 므라욱우 공습으로 민간인 31명이 숨졌고, 아라칸군은 12일 매일 이어지는 공습으로 사상자가 수백 명에 이른다고 주장했다.",
+  "numbers": [
+   "14곳"
+  ],
+  "note": "수백 명 사상 주장은 아라칸군 발표로 독립적으로 확인되지 않았다.",
+  "sources": [
+   {
+    "title": "The Irrawaddy (12.15)",
+    "url": "https://www.irrawaddy.com/news/politics/min-aung-hlaing-urges-aa-to-abandon-armed-struggle-as-airstrikes-continue.html",
+    "date": "12.15"
+   }
+  ],
+  "country_label": "라카인"
+ },
+ {
+  "id": "s-20261216-14",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-15",
+  "region": "myanmar",
+  "countries": [
+   "미얀마"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "분쟁",
+   "실향"
+  ],
+  "headline": "카니 타운십 실향민 지역에 자이로콥터 폭격, 1명 사망… 몬유와 도로 공세로 주민 7,000명 피란",
+  "summary": "14일 사가잉 카니 타운십 남서부 실향민 거주지가 자이로콥터 폭격을 받아 남성 1명이 숨지고 여성 1명이 크게 다쳤다. 군은 몬유와~야지 도로 확보를 위해 병력을 늘렸고, 12일에만 주민 약 7,000명이 피란했다. 카친독립군과 시민방위군은 13일 마베인 타운십 캇카웅 거점을 점령했다고 밝혔다.",
+  "numbers": [
+   "7,000명"
+  ],
+  "note": "사상, 실향 수치는 저항세력 측 매체 보도로 독립적으로 확인되지 않았다.",
+  "sources": [
+   {
+    "title": "m.CDM 국내뉴스 (12.15)",
+    "url": "https://moemaka.net/eng/2026/12/december-15-2026-m-cdm-domestic-news/",
+    "date": "12.15"
+   }
+  ],
+  "country_label": "사가잉, 카친"
+ },
+ {
+  "id": "s-20261216-15",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-15",
+  "region": "myanmar",
+  "countries": [
+   "미얀마"
+  ],
+  "places": [
+   "로힝야"
+  ],
+  "orgs": [],
+  "topics": [
+   "보호",
+   "분쟁"
+  ],
+  "headline": "군 출신 단체, 로힝야 집단학살 명령 장성 10명 실명 공개… ACLED 분쟁지수 미얀마 1위",
+  "summary": "군 이탈자 중심 단체인 미얀마국방안보연구소(MDSI)는 14일 로힝야 집단학살을 명령하거나 지휘했다는 장성 10명을 공개하며 민아웅흘라잉과 소윈을 명령자로 지목했다. 군정은 국제사법재판소 판결 검토위원회를 꾸린 상태다. 같은 날 발표된 ACLED 2026 분쟁지수에서 미얀마는 분쟁 영향이 가장 심각한 국가 1위에 올랐다.",
+  "numbers": [],
+  "note": "",
+  "sources": [
+   {
+    "title": "m.CDM 국내뉴스 (12.15)",
+    "url": "https://moemaka.net/eng/2026/12/december-15-2026-m-cdm-domestic-news/",
+    "date": "12.15"
+   }
+  ],
+  "country_label": "로힝야, 분쟁 지표"
+ },
+ {
+  "id": "s-20261216-16",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-14",
+  "region": "png",
+  "countries": [
+   "파푸아뉴기니"
+  ],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "정치"
+  ],
+  "headline": "파푸아뉴기니, 바누아투와 국방안보 양해각서 체결… 장교 교육, 공병, 재난대응 협력",
+  "summary": "카파보레 파푸아뉴기니 국방장관과 나푸앗 바누아투 내무장관이 지난주 포트모르즈비에서 양해각서에 서명했다. 파푸아뉴기니 국방군과 바누아투 기동대 사이의 장기 협력 틀로, 군사 교육과 교리, 사관생도 훈련, 작전 기획, 공병 지원, 재난 대응을 담았다. 금액이나 병력 규모는 공개되지 않았다.",
+  "numbers": [],
+  "note": "",
+  "sources": [
+   {
+    "title": "PINA, TVWAN 인용 (12.14)",
+    "url": "https://pina.com.fj/2026/12/14/png-vanuatu-formalise-defence-and-security-partnership/",
+    "date": "12.14"
+   }
+  ],
+  "country_label": "역내 안보 협력"
+ },
+ {
+  "id": "s-20261216-17",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-14",
+  "region": "png",
+  "countries": [
+   "파푸아뉴기니"
+  ],
+  "places": [
+   "부건빌"
+  ],
+  "orgs": [],
+  "topics": [
+   "정치"
+  ],
+  "headline": "비준 부결 뒤 \"부정 결과에 대비한 계획이 없었다\"는 분석… 마라페 총리의 15년 구상도 구속력 없어",
+  "summary": "로위연구소 기고는 의회가 부건빌 주민투표 결과 비준을 부결했지만 부건빌 몫 4석 밖에서 찬성 21표가 나와 예상보다 많았다고 짚었다. 멜라네시아 프레임워크가 찬성 시나리오만 다뤄 양 정부 모두 부결 이후 계획이 없었다는 지적이다. 필자는 내년 총선 불참론에 반대하며, 마라페 총리의 15년 계획은 정권이 바뀌면 폐기될 수 있다고 경고했다.",
+  "numbers": [],
+  "note": "분석 기고로 사실 보도가 아니다. 이번 주 파푸아뉴기니 부족 분쟁, 재난 관련 새 보도와 국제기구 발표는 확인되지 않았다.",
+  "sources": [
+   {
+    "title": "PACNEWS, The Interpreter 인용 (12.14)",
+    "url": "https://islandsbusiness.com/pacnews/pacnews-one-14-december-2026/",
+    "date": "12.14"
+   }
+  ],
+  "country_label": "부건빌"
+ },
+ {
+  "id": "s-20261216-18",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-14",
+  "region": "intl",
+  "countries": [],
+  "places": [],
+  "orgs": [
+   "OCHA",
+   "UNHCR"
+  ],
+  "topics": [
+   "자금",
+   "접근제한"
+  ],
+  "headline": "2026년 인도적 대응계획 충족률 46.2%, 351억 달러 중 162억 달러… 유엔난민기구 2027 호소는 22% 약정",
+  "summary": "유엔 재정추적서비스(FTS) 기준 14일 현재 2026년 대응계획은 요구액 350억 7천만 달러 대비 162억 달러(46.2%)가 들어왔다. 약 9,500만 명이 지원을 받았지만 심각한 수요를 가진 3,100만 명은 재원과 접근 제약으로 닿지 못했다. 유엔난민기구 2027년 호소 71억 달러에는 1일 약정회의에서 15억 8,700만 달러(22%)가 약정됐다.",
+  "numbers": [
+   "162억 달러"
+  ],
+  "note": "인도지원 뉴스레터에 인용된 수치로, FTS 원자료는 직접 확인하지 못했다.",
+  "sources": [
+   {
+    "title": "VHA Weekly (12.14)",
+    "url": "https://ibrahimadiane.substack.com/p/vha-weekly-2027-starts-now-can-the",
+    "date": "12.14"
+   }
+  ],
+  "country_label": "인도지원 재원"
+ },
+ {
+  "id": "s-20261216-19",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-04",
+  "region": "intl",
+  "countries": [],
+  "places": [],
+  "orgs": [
+   "UNSG",
+   "UNSC"
+  ],
+  "topics": [
+   "정치"
+  ],
+  "headline": "오늘 안보리 11차 비공식 투표… 구테흐스 임기 만료 보름 앞, 그린스판 선두지만 상임이사국 반대 2표",
+  "summary": "안보리는 16일 차기 사무총장 후보 8명을 대상으로 11차 비공식 투표를 한다. 지난 10차 투표에서 그린스판(코스타리카)은 찬성 11, 반대 4(상임이사국 2)로 선두를 지켰고, 누세이베(아랍에미리트)와 로드리게스버킷(가이아나)이 각각 찬성 8을 얻었다. 31일까지 선출하지 못할 경우의 절차는 정해지지 않았으며, 사무차장 대행 체제가 거론된다.",
+  "numbers": [],
+  "note": "",
+  "sources": [
+   {
+    "title": "AP (12.4)",
+    "url": "https://www.wsbtv.com/news/politics/un-still-hasnt/IYRR3QPXJI5F3IRQVKV4Q7NXIQ/",
+    "date": "12.4"
+   }
+  ],
+  "country_label": "유엔 사무총장 선출"
+ },
+ {
+  "id": "s-20261216-20",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-15",
+  "region": "intl",
+  "countries": [],
+  "places": [],
+  "orgs": [],
+  "topics": [
+   "정치"
+  ],
+  "headline": "생물무기금지협약 당사국, 제네바서 준수와 검증 다룰 새 실무그룹 신설 합의",
+  "summary": "1975년 발효된 생물무기금지협약의 강화 실무그룹이 제네바 마지막 회기에서 준수와 검증 문제를 다룰 새 실무그룹 설치에 합의했다. 미국은 추가 조치를 촉구했다. 같은 날 노르웨이는 우크라이나 원전 안전 지원을 위해 국제원자력기구에 2,000만 달러를 내기로 했다.",
+  "numbers": [],
+  "note": "",
+  "sources": [
+   {
+    "title": "Just Security, 로이터 인용 (12.15)",
+    "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/",
+    "date": "12.15"
+   }
+  ],
+  "country_label": "군축"
  }
 ]

@@ -1672,5 +1672,158 @@
    }
   ],
   "countries": []
+ },
+ {
+  "id": "o-20261216-01",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-16",
+  "org": "UNSC",
+  "also": [
+   "UNSG"
+  ],
+  "type": "일정",
+  "title": "안보리, 차기 사무총장 후보 8명 대상 11차 비공식 투표",
+  "summary": "안보리는 16일 차기 사무총장 선출을 위한 11차 비공식 투표를 연다. 지난 10차 투표에서는 그린스판(코스타리카)이 찬성 11, 반대 4로 선두였지만 상임이사국 2곳이 반대했다.\n\n구테흐스 사무총장 임기는 31일 끝나며, 기한 안에 합의하지 못할 경우의 절차는 정해지지 않았다.",
+  "numbers": [
+   "후보 8명",
+   "10차 투표 그린스판 찬성 11, 반대 4",
+   "임기 만료 12월 31일"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "UN still hasn't agreed on a secretary-general",
+    "url": "https://www.wsbtv.com/news/politics/un-still-hasnt/IYRR3QPXJI5F3IRQVKV4Q7NXIQ/",
+    "date": "12.4"
+   }
+  ],
+  "countries": []
+ },
+ {
+  "id": "o-20261216-02",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-14",
+  "org": "OCHA",
+  "also": [
+   "UNHCR"
+  ],
+  "type": "자금",
+  "title": "2026년 인도적 대응계획 충족률 46.2%, 유엔난민기구 2027년 호소 22% 약정",
+  "summary": "재정추적서비스(FTS) 기준 14일 현재 2026년 대응계획 요구액 350억 7천만 달러 중 162억 달러가 들어왔다. 약 9,500만 명이 지원을 받았지만 심각한 수요를 가진 3,100만 명에게는 닿지 못했다.\n\n유엔난민기구는 2027년 호소 71억 달러 가운데 15억 8,700만 달러를 약정받았다.",
+  "numbers": [
+   "요구액 350억 7천만 달러",
+   "조달 162억 달러",
+   "충족률 46.2%",
+   "유엔난민기구 2027 약정 15억 8,700만 달러(22%)"
+  ],
+  "note": "인도지원 뉴스레터 인용 수치로, FTS 원자료는 직접 확인하지 못했다.",
+  "sources": [
+   {
+    "title": "VHA Weekly: 2027 starts now",
+    "url": "https://ibrahimadiane.substack.com/p/vha-weekly-2027-starts-now-can-the",
+    "date": "12.14"
+   }
+  ],
+  "countries": []
+ },
+ {
+  "id": "o-20261216-03",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-14",
+  "org": "UNHCR",
+  "also": [],
+  "type": "회의",
+  "title": "부르키나파소, 말리, 유엔난민기구 15차 3자위원회 와가두구 개막",
+  "summary": "3자위원회가 14~16일 와가두구에서 열려 양국 난민의 자발적 귀환과 안전 보장, 지속 가능한 해법을 논의한다. 유엔난민기구는 공동의장으로 기술, 운영 지원을 제안했다.\n\n부르키나파소에는 말리 난민 4만 2천 명 이상, 말리에는 부르키나파소 난민 22만 6천 명 이상이 있다.",
+  "numbers": [
+   "부르키나파소 내 말리 난민 4만 2천 명 이상",
+   "말리 내 부르키나파소 난민 22만 6천 명 이상"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Burkina Faso and Mali tripartite commission on refugee returns",
+    "url": "https://afreeque.com/en/news/burkina-faso-and-niger-discuss-voluntary-refugee-returns",
+    "date": "12.14"
+   }
+  ],
+  "countries": [
+   "부르키나파소",
+   "말리"
+  ]
+ },
+ {
+  "id": "o-20261216-04",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-15",
+  "org": "AU",
+  "also": [],
+  "type": "보고서",
+  "title": "아프리카연합 지원안정화임무단, 소말리아 바이도아 무력 충돌 재발 경고",
+  "summary": "AUSSOM 제3구역 사령관은 12일자 보고서에서 연방군과 라프타가렌 측이 서남주 대통령궁을 두고 다시 충돌할 수 있다고 경고했다. 연방군 1,500~2,000명이 도시 주변에 있다.\n\n보고서는 고위급 대화와 평화유지 시설 출입 통제를 권고했다.",
+  "numbers": [
+   "연방군 1,500~2,000명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Somalia: AUSSOM warns of possible clashes in Baidoa",
+    "url": "https://www.garoweonline.com/en/news/somalia/somalia-aussom-warns-of-possible-clashes-in-baidoa",
+    "date": "12.15"
+   }
+  ],
+  "countries": [
+   "소말리아"
+  ]
+ },
+ {
+  "id": "o-20261216-05",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-14",
+  "org": "UNODA",
+  "also": [],
+  "type": "회의",
+  "title": "생물무기금지협약 강화 실무그룹, 준수와 검증 다룰 새 실무그룹 설치 합의",
+  "summary": "생물무기금지협약 강화 실무그룹이 제네바 마지막 회기에서 준수와 검증 문제를 다룰 새 실무그룹을 만들기로 합의했다. 미국은 추가 조치를 촉구했다.",
+  "numbers": [],
+  "note": "합의문 원문은 확인하지 못했다.",
+  "sources": [
+   {
+    "title": "Just Security Early Edition, Reuters 인용",
+    "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/",
+    "date": "12.15"
+   }
+  ],
+  "countries": []
+ },
+ {
+  "id": "o-20261216-06",
+  "issue": 44,
+  "issue_date": "2026-12-16",
+  "date": "2026-12-15",
+  "org": "UNICEF",
+  "also": [
+   "IFRC"
+  ],
+  "type": "일정",
+  "title": "유엔 제네바 브리핑: 유니세프 중남미 아동 살해 보고서 발표, 국제적십자연맹 우크라이나 겨울 대응 설명",
+  "summary": "15일 유엔 제네바 정례 브리핑에서 유니세프는 중남미, 카리브 지역 아동 살해를 다룬 아동 경보(Child Alert)를 발표했다. 국제적십자연맹은 키이우 대표단과 함께 우크라이나 인도적 상황과 겨울 대비 대응을 설명했다.",
+  "numbers": [],
+  "note": "브리핑 녹취록을 확인하지 못해 세부 수치는 싣지 않았다.",
+  "sources": [
+   {
+    "title": "UN Geneva Press Briefing, 15 December 2026",
+    "url": "https://www.unognewsroom.org/story/en/3363/un-geneva-press-briefing-15-december-2026",
+    "date": "12.15"
+   }
+  ],
+  "countries": [
+   "우크라이나"
+  ]
  }
 ]
