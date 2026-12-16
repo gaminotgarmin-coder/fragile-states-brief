@@ -1825,5 +1825,186 @@
   "countries": [
    "우크라이나"
   ]
+ },
+ {
+  "id": "o-20261217-01",
+  "issue": 45,
+  "issue_date": "2026-12-17",
+  "date": "2026-12-16",
+  "org": "PKO",
+  "also": [
+   "UNSG",
+   "UNSC"
+  ],
+  "type": "성명",
+  "title": "골란 유엔 휴전감시군 진지 이스라엘 포탄 피격, 네팔 평화유지군 사망… 사무총장 애도",
+  "summary": "16일 시리아 남부 유엔 휴전감시군(UNDOF) 상설 진지 알파 12가 이스라엘군 포탄에 맞아 네팔 평화유지군 4명이 숨지고 15명이 다쳤다는 보도가 나왔다. 이스라엘군은 오발이라며 조사위원회를 꾸렸다.\n\n구테흐스 사무총장은 깊은 슬픔과 애도를 표했다. 휴전감시군은 11월 10일 기준 950명 규모이며 네팔이 247명으로 최대 파견국이다.",
+  "numbers": [
+   "사망 4명",
+   "부상 15명",
+   "병력 950명"
+  ],
+  "note": "사무총장 첫 발표는 2명 사망, 12명 부상으로 이후 늘었다. 유엔 최종 집계는 확인하지 못했다.",
+  "sources": [
+   {
+    "title": "Al Jazeera (12.16)",
+    "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know",
+    "date": "12.16"
+   },
+   {
+    "title": "Asharq Al-Awsat (12.16)",
+    "url": "https://english.aawsat.com/arab-world/5353491-israeli-strike-syria-killed-two-nepalese-peacekeepers-12-injured-says-un-chief",
+    "date": "12.16"
+   }
+  ],
+  "countries": [
+   "시리아"
+  ]
+ },
+ {
+  "id": "o-20261217-02",
+  "issue": 45,
+  "issue_date": "2026-12-17",
+  "date": "2026-12-16",
+  "org": "UNSC",
+  "also": [
+   "UNSG"
+  ],
+  "type": "회의",
+  "title": "차기 사무총장 11차 비공식 투표, 그린스판 찬성 10표 누세이베 8표로 교착",
+  "summary": "16일 안보리 11차 비공식 투표에서 그린스판은 찬성 10표, 반대 5표(상임이사국 2표), 누세이베는 찬성 8표, 반대 5표, 의견 없음 2표(상임이사국 1표)를 얻었다.\n\n안보리는 18일 다음 절차를 논의한다. 구테흐스 임기가 31일 끝나 대행 지정 가능성이 거론된다.",
+  "numbers": [
+   "그린스판 찬성 10표",
+   "누세이베 찬성 8표"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "The National (12.16)",
+    "url": "https://www.thenationalnews.com/news/2026/12/16/race-to-succeed-antonio-guterres-remains-deadlocked-amid-security-council-divisions/",
+    "date": "12.16"
+   }
+  ],
+  "countries": []
+ },
+ {
+  "id": "o-20261217-03",
+  "issue": 45,
+  "issue_date": "2026-12-17",
+  "date": "2026-12-17",
+  "org": "UNSC",
+  "also": [
+   "PKO",
+   "AU"
+  ],
+  "type": "일정",
+  "title": "17일 안보리, DR콩고 유엔 임무단과 소말리아 아프리카연합 지원임무 연장 결의 채택 예정",
+  "summary": "순회의장국 라이베리아의 잠정 일정상 안보리는 17일 오후 20일 만료되는 MONUSCO와 31일 만료되는 AUSSOM 관련 결의를 채택한다. MONUSCO 휴전 감시 기능 추가에 중국과 러시아가 신중한 입장이다.\n\n사무총장은 골란 휴전감시군 임무를 2027년 6월 30일까지 연장하도록 권고했다.",
+  "numbers": [
+   "UNDOF 연장 권고 6개월"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Daily News Egypt (12.13)",
+    "url": "https://africa.dailynewsegypt.com/africa-week-ahead-dr-congo-vote/",
+    "date": "12.13"
+   },
+   {
+    "title": "Al Jazeera (12.16)",
+    "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know",
+    "date": "12.16"
+   }
+  ],
+  "countries": [
+   "DR콩고",
+   "소말리아",
+   "시리아"
+  ]
+ },
+ {
+  "id": "o-20261217-04",
+  "issue": 45,
+  "issue_date": "2026-12-17",
+  "date": "2026-12-15",
+  "org": "IRC",
+  "also": [],
+  "type": "보고서",
+  "title": "국제구호위원회 2027 위기감시목록, 수단 4년 연속 1위",
+  "summary": "상위 10개국은 수단, 예멘, 에티오피아, 남수단, 팔레스타인 점령지, DR콩고, 아이티, 레바논, 미얀마, 소말리아다. 목록 20개국에 인도적 지원이 필요한 1억 8,900만 명(전 세계 약 80%)이 있다.\n\n상위 10개국 민간인 분쟁 사망의 44%가 드론과 공습 때문이었고, 정부 원조는 2025년 23% 줄었다.",
+  "numbers": [
+   "1억 8,900만 명",
+   "전 세계 수요의 80%",
+   "드론, 공습 사망 비중 44%",
+   "정부 원조 23% 감소"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "국제구호위원회 (12.15)",
+    "url": "https://www.rescue.org/press-release/irc-emergency-watchlist-2027-sudan-tops-list-forever-wars",
+    "date": "12.15"
+   }
+  ],
+  "countries": [
+   "수단",
+   "예멘",
+   "에티오피아",
+   "남수단",
+   "팔레스타인",
+   "DR콩고",
+   "레바논",
+   "미얀마",
+   "소말리아"
+  ]
+ },
+ {
+  "id": "o-20261217-05",
+  "issue": 45,
+  "issue_date": "2026-12-17",
+  "date": "2026-12-15",
+  "org": "WHO",
+  "also": [],
+  "type": "성명",
+  "title": "세계보건기구 \"가자 이중용도 의료물자 승인에 약 10주, 적체 심각\"",
+  "summary": "세계보건기구는 15일 제네바 브리핑에서 가자로 의약품 반입은 비교적 원활하지만 절단 수술 장비, 예비 부품 같은 이중용도 물자는 신청 처리에 약 10주가 걸린다고 밝혔다. 거부되면 다시 신청해야 해 적체가 크다.",
+  "numbers": [
+   "승인 소요 약 10주"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 제네바 사무소 (12.15)",
+    "url": "https://www.unognewsroom.org/story/en/3363/un-geneva-press-briefing-15-december-2026",
+    "date": "12.15"
+   }
+  ],
+  "countries": [
+   "팔레스타인"
+  ]
+ },
+ {
+  "id": "o-20261217-06",
+  "issue": 45,
+  "issue_date": "2026-12-17",
+  "date": "2026-12-15",
+  "org": "PKO",
+  "also": [],
+  "type": "일정",
+  "title": "서사하라 유엔 임무단(MINURSO) 청산 진행, 마지막 군 옵서버 40명 철수",
+  "summary": "유엔 제네바 브리핑에 따르면 11월 1일부터 청산 중인 서사하라 유엔 임무단의 베름 서쪽 마지막 군 옵서버 40명이 철수하고 있다. 지금까지 군 인력 83명이 본국으로 돌아갔다.",
+  "numbers": [
+   "옵서버 40명",
+   "송환 83명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 제네바 사무소 (12.15)",
+    "url": "https://www.unognewsroom.org/story/en/3363/un-geneva-press-briefing-15-december-2026",
+    "date": "12.15"
+   }
+  ],
+  "countries": []
  }
 ]

@@ -557,5 +557,16 @@
    "UNODA",
    "생물무기금지협약"
   ]
+ },
+ {
+  "code": "IRC",
+  "name_ko": "국제구호위원회",
+  "name_en": "International Rescue Committee",
+  "group": "적십자와 기타",
+  "koica_partner": false,
+  "aliases": [
+   "국제구호위원회",
+   "International Rescue Committee"
+  ]
  }
 ]
