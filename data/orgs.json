@@ -568,5 +568,16 @@
    "국제구호위원회",
    "International Rescue Committee"
   ]
+ },
+ {
+  "code": "OPCW",
+  "name_ko": "화학무기금지기구",
+  "name_en": "Organisation for the Prohibition of Chemical Weapons",
+  "group": "적십자와 기타",
+  "koica_partner": false,
+  "aliases": [
+   "화학무기금지기구",
+   "OPCW"
+  ]
  }
 ]
