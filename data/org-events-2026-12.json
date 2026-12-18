@@ -2149,5 +2149,227 @@
    "요르단",
    "팔레스타인"
   ]
+ },
+ {
+  "issue": 47,
+  "issue_date": "2026-12-19",
+  "id": "o-20261219-01",
+  "date": "2026-12-18",
+  "org": "UNSC",
+  "also": [
+   "PKO"
+  ],
+  "type": "결의",
+  "title": "안보리, 유엔 레바논 평화유지군 2027년 단계적 철수 결의 채택",
+  "summary": "안보리는 18일 프랑스가 낸 결의안을 찬성 13표, 러시아와 중국 기권으로 채택했다. 12월 31일 만료되는 임무는 2027년 1월 1일부터 약 1년간 철수 기간에 들어가며 후속 병력은 두지 않는다.\n\n철수 기간에도 리타니강 이남 지뢰와 불발탄 제거 지원, 레바논군과 이스라엘군 간 연락 업무는 유지하며, 후속 다국적 지원 여부는 2027년 3월 말까지 결정한다.",
+  "numbers": [
+   "찬성 13표",
+   "기권 2표"
+  ],
+  "note": "결의 번호는 확인하지 못했다.",
+  "sources": [
+   {
+    "title": "Political.org (12.18)",
+    "url": "https://political.org/2026/12/18/un-security-council-adopts-french-drafted-resolution-setting-phased-unifil-withdrawal-from-lebanon-during-2027/",
+    "date": "12.18"
+   }
+  ],
+  "countries": [
+   "레바논"
+  ]
+ },
+ {
+  "issue": 47,
+  "issue_date": "2026-12-19",
+  "id": "o-20261219-02",
+  "date": "2026-12-16",
+  "org": "UNSC",
+  "also": [
+   "UNSG",
+   "UNGA"
+  ],
+  "type": "회의",
+  "title": "차기 유엔 사무총장 11차 비공식 예비투표도 교착",
+  "summary": "안보리는 16일 11차 비공식 예비투표를 했으나 상임이사국 전원의 지지를 받은 후보는 없었다. 그린스판(코스타리카)은 찬성 10표에 상임이사국 반대 2표, 누세이베(아랍에미리트)는 반대 1표, 그로시(아르헨티나)는 반대 3표였다.\n\n구테흐스 총장 임기가 12월 말 끝나므로 합의가 없으면 1월 1일부터 임시 사무총장을 세우는 방안이 거론된다.",
+  "numbers": [
+   "11차",
+   "찬성 10표"
+  ],
+  "note": "투표는 비공개로, 집계는 익명 외교관 전언이다.",
+  "sources": [
+   {
+    "title": "Euronews (12.17)",
+    "url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-",
+    "date": "12.17"
+   }
+  ],
+  "countries": []
+ },
+ {
+  "issue": 47,
+  "issue_date": "2026-12-19",
+  "id": "o-20261219-03",
+  "date": "2026-12-17",
+  "org": "UNSC",
+  "also": [
+   "UNSG"
+  ],
+  "type": "결의",
+  "title": "안보리 결의 2843호, 구테흐스 사무총장 10년 재임 기려",
+  "summary": "안보리는 17일 제10303차 회의에서 결의 2843호를 만장일치로 채택해 퇴임하는 구테흐스 사무총장의 평화, 안보, 개발 기여를 기렸다.\n\n구테흐스 총장은 고별 발언에서 가자, 우크라이나, 미얀마, 수단을 고통이 계속되는 곳으로 꼽았다.",
+  "numbers": [
+   "결의 2843호"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 안보리 보도자료 SC/16547 (12.17)",
+    "url": "https://press.un.org/en/2026/sc16547.doc.htm",
+    "date": "12.17"
+   }
+  ],
+  "countries": []
+ },
+ {
+  "issue": 47,
+  "issue_date": "2026-12-19",
+  "id": "o-20261219-04",
+  "date": "2026-12-17",
+  "org": "OCHA",
+  "also": [
+   "PKO"
+  ],
+  "type": "호소",
+  "title": "남수단 2027년 인도적 수요 대응계획 19억 달러 호소",
+  "summary": "유엔과 협력기관은 17일 남수단 2027년 인도적 수요 대응계획을 발표하고 19억 달러를 호소했다. 1,170만 명이 지원을 필요로 하며 760만 명 지원이 목표이고, 가장 심각한 630만 명에게 14억 달러를 우선 배정한다.\n\n올해 호소 충족률은 41%였다. 라크루아 유엔 평화활동 사무차장은 2월 11일 선거를 앞두고 안전한 구호 접근을 촉구했다.",
+  "numbers": [
+   "19억 달러",
+   "1,170만 명",
+   "41%"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "UN News, allAfrica (12.17)",
+    "url": "https://allafrica.com/stories/202612180037.html",
+    "date": "12.17"
+   }
+  ],
+  "countries": [
+   "남수단"
+  ]
+ },
+ {
+  "issue": 47,
+  "issue_date": "2026-12-19",
+  "id": "o-20261219-05",
+  "date": "2026-12-17",
+  "org": "PKO",
+  "also": [
+   "OHCHR"
+  ],
+  "type": "보고서",
+  "title": "유엔 남수단 임무단 분기 보고서, 7~9월 민간인 피해 1,162명",
+  "summary": "유엔 남수단 임무단은 17일 7~9월 민간인 피해자가 1,162명(사망 515명, 부상 489명, 납치 105명, 성폭력 53명)으로 직전 분기보다 33% 늘었다고 발표했다.\n\n와랍주가 510명으로 44%를 차지했고, 가해자의 73%는 지역 민병대와 자경단이었다.",
+  "numbers": [
+   "1,162명",
+   "515명",
+   "33%"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Eye Radio (12.17)",
+    "url": "https://eyeradio.org/unmiss-reports-515-civilian-deaths-in-three-months-amid-rising-violence/",
+    "date": "12.17"
+   }
+  ],
+  "countries": [
+   "남수단"
+  ]
+ },
+ {
+  "issue": 47,
+  "issue_date": "2026-12-19",
+  "id": "o-20261219-06",
+  "date": "2026-12-18",
+  "org": "WHO",
+  "also": [],
+  "type": "보고서",
+  "title": "세계보건기구, 가자 절단 환자 상황 분석 발표",
+  "summary": "세계보건기구는 18일 유엔 제네바 브리핑에서 가자 절단 환자 상황 분석을 발표했다. 2023년 10월 이후 약 4만 5천 명이 삶을 바꿀 수 있는 부상을 입었고, 가자 안에서 평가한 절단 환자 2,758명 중 16%가 어린이이며 의지를 맞춘 사람은 21%다.\n\n현 역량으로는 기존 의지 수요를 채우는 데 약 6년이 걸린다며 재활 장비 반입 보장을 촉구했다.",
+  "numbers": [
+   "4만 5천 명",
+   "2,758명",
+   "21%"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "A News (12.18)",
+    "url": "https://www.anews.com.tr/world/2026/12/18/nearly-45000-people-in-gaza-suffer-potentially-life-changing-injuries-who",
+    "date": "12.18"
+   },
+   {
+    "title": "유엔 제네바 사무소 (12.18)",
+    "url": "https://www.unognewsroom.org/story/en/3365/un-geneva-press-briefing-18-december-2026",
+    "date": "12.18"
+   }
+  ],
+  "countries": [
+   "팔레스타인"
+  ]
+ },
+ {
+  "issue": 47,
+  "issue_date": "2026-12-19",
+  "id": "o-20261219-07",
+  "date": "2026-12-18",
+  "org": "UNDP",
+  "also": [
+   "IOM"
+  ],
+  "type": "성명",
+  "title": "유엔개발계획 '제네바 위기 회복력 허브' 출범",
+  "summary": "드크루 유엔개발계획 총재는 18일 유엔 제네바 브리핑에서 제네바 위기 회복력 허브를 출범시키고 취약국 부채 경감, 개발재원 확대, 취약 경제 투자를 촉구했다.\n\n같은 브리핑에서 포프 국제이주기구 사무총장은 국제 이주민의 날을 맞아 우크라이나 실향과 복구 수요를 설명했다.",
+  "numbers": [],
+  "note": "허브의 재원 규모와 운영 방식은 공개 자료에서 확인하지 못했다.",
+  "sources": [
+   {
+    "title": "유엔 제네바 사무소 (12.18)",
+    "url": "https://www.unognewsroom.org/story/en/3365/un-geneva-press-briefing-18-december-2026",
+    "date": "12.18"
+   }
+  ],
+  "countries": []
+ },
+ {
+  "issue": 47,
+  "issue_date": "2026-12-19",
+  "id": "o-20261219-08",
+  "date": "2026-12-18",
+  "org": "WHO",
+  "also": [
+   "IRC"
+  ],
+  "type": "회의",
+  "title": "테드로스 세계보건기구 사무총장 DR콩고 세 번째 방문, 에볼라 휴전 촉구",
+  "summary": "테드로스 사무총장은 18일 킨샤사에서 정부 고위 인사들을 만났고 주말에 동부 부니아와 베니를 방문한다. 5월 발병 이후 세 번째 방문이다.\n\n그는 5월 이후 보건시설 공격이 130건을 넘었다며 발병 지역 전체의 교전 중단을 촉구했다. 국제구호위원회 집계로 감염 1만 3,300명, 사망 6,600명을 넘었다.",
+  "numbers": [
+   "1만 3,300명",
+   "6,600명",
+   "130건"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Al Jazeera (12.18)",
+    "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola",
+    "date": "12.18"
+   }
+  ],
+  "countries": [
+   "DR콩고"
+  ]
  }
 ]
