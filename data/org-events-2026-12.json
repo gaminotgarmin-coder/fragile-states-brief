@@ -2371,5 +2371,243 @@
   "countries": [
    "DR콩고"
   ]
+ },
+ {
+  "id": "o-20261220-01",
+  "issue": 48,
+  "issue_date": "2026-12-20",
+  "date": "2026-12-18",
+  "org": "UNSC",
+  "also": [
+   "PKO"
+  ],
+  "type": "결의",
+  "title": "안보리 결의 2845호, DR콩고 유엔 안정화임무단(MONUSCO) 2027년 12월 20일까지 연장",
+  "summary": "안보리는 18일 만장일치로 MONUSCO 임무를 2027년 12월 20일까지 연장했다. 민간인 보호를 최우선 임무로 두고 민주군사동맹(ADF) 추적 재량을 넓혔으며, 2024년 6월 철수한 남키부에 소규모 기지 재설치를 허용했다.\n\n표결 당일 이투리 라르구에서 민간인 최소 9명이 숨졌고, 콜롬비아 대표는 11월 이후 ADF가 민간인 200명 이상을 살해했다고 밝혔다.",
+  "numbers": [
+   "결의 2845호",
+   "2027년 12월 20일",
+   "200명 이상"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 안보리 보도자료 (12.18)",
+    "url": "https://press.un.org/en/2026/sc16550.doc.htm",
+    "date": "12.18"
+   },
+   {
+    "title": "Radio Okapi (12.18)",
+    "url": "https://www.radiookapi.net/2026/12/18/actualite/securite/attaque-de-largu-les-autorites-annoncent-un-bilan-dau-moins-9-civils",
+    "date": "12.18"
+   }
+  ],
+  "countries": [
+   "DR콩고"
+  ]
+ },
+ {
+  "id": "o-20261220-02",
+  "issue": 48,
+  "issue_date": "2026-12-20",
+  "date": "2026-12-18",
+  "org": "IMF",
+  "also": [],
+  "type": "자금",
+  "title": "국제통화기금, DR콩고 프로그램 검토 완료하고 7억 5,500만 달러 집행… 에볼라 대응 인출 한도 증액",
+  "summary": "국제통화기금 이사회는 확대신용제도 4차, 회복력지속가능성기금 3차 검토를 마치고 약 7억 5,500만 달러(4억 8,930만 달러와 2억 6,570만 달러)를 집행하기로 했다.\n\n에볼라 발병 대응에 약 3억 5,400만 달러, 감염병 대비에 약 1억 7,700만 달러 상당의 인출 한도 증액도 승인했다. 14일까지 에볼라 확진 1만 3,346명, 사망 6,678명이다.",
+  "numbers": [
+   "7억 5,500만 달러",
+   "3억 5,400만 달러",
+   "1억 7,700만 달러"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "국제통화기금 보도자료 (12.18)",
+    "url": "https://www.imf.org/en/news/articles/2026/12/18/pr26420-dr-congo-imf-comp-4th-ecf-rev-3rd-rsf-rev-app-augmentations-acc-address-ebola-outbreak",
+    "date": "12.18"
+   },
+   {
+    "title": "Daily News Egypt (12.19)",
+    "url": "https://africa.dailynewsegypt.com/africa-news-today-dr-congo-somalia/",
+    "date": "12.19"
+   }
+  ],
+  "countries": [
+   "DR콩고"
+  ]
+ },
+ {
+  "id": "o-20261220-03",
+  "issue": 48,
+  "issue_date": "2026-12-20",
+  "date": "2026-12-18",
+  "org": "IOM",
+  "also": [],
+  "type": "성명",
+  "title": "포프 국제이주기구 사무총장 \"엘니뇨로 2027년 말까지 45개국 4,900만 명 급성 식량불안 우려\"",
+  "summary": "국제 이주민의 날을 맞은 유엔 제네바 브리핑에서 포프 사무총장은 엘니뇨가 2027년 말까지 45개국 4,900만 명을 급성 식량불안으로 몰아넣을 수 있다고 경고했다.\n\n동지중해 경로의 이주민 사망과 실종은 2026년 5~8월 68% 늘었고, 브리핑 당일에도 지중해에서 최소 14명이 익사했다.",
+  "numbers": [
+   "4,900만 명",
+   "45개국",
+   "68%"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "유엔 제네바 사무소 (12.18)",
+    "url": "https://www.unognewsroom.org/story/en/3365/un-geneva-press-briefing-18-december-2026",
+    "date": "12.18"
+   }
+  ],
+  "countries": []
+ },
+ {
+  "id": "o-20261220-04",
+  "issue": 48,
+  "issue_date": "2026-12-20",
+  "date": "2026-12-17",
+  "org": "UNHCR",
+  "also": [
+   "WFP"
+  ],
+  "type": "성명",
+  "title": "유엔난민기구 난민 보건정보 시스템 침해로 11개국 66만 명 개인정보 노출… 세계식량계획 가자 등록 앱도 피해",
+  "summary": "유엔난민기구는 통합 난민 보건정보 시스템이 공격받아 11개국 66만 명의 개인정보가 노출됐고 이 중 14만 명은 민감한 건강 정보가 포함됐다고 밝혔다. 플랫폼은 오프라인으로 전환됐다.\n\n세계식량계획의 가자 자가등록 앱도 5월 공격으로 약 60만 가구 정보가 노출됐으며, 11월까지 24만 5천 가구를 재검증했다.",
+  "numbers": [
+   "66만 명",
+   "14만 명",
+   "60만 가구"
+  ],
+  "note": "유엔난민기구 성명은 12월 4일 게시됐고, 17일 The New Humanitarian 보도로 정리됐다.",
+  "sources": [
+   {
+    "title": "The New Humanitarian (12.17)",
+    "url": "https://www.thenewhumanitarian.org/newsletter/2026/12/17/inklings-growing-data-risks-behind-unhcr-wfp-cyber-attacks",
+    "date": "12.17"
+   }
+  ],
+  "countries": [
+   "방글라데시",
+   "부르키나파소",
+   "부룬디",
+   "DR콩고",
+   "에티오피아",
+   "남수단",
+   "팔레스타인"
+  ]
+ },
+ {
+  "id": "o-20261220-05",
+  "issue": 48,
+  "issue_date": "2026-12-20",
+  "date": "2026-12-18",
+  "org": "OCHA",
+  "also": [],
+  "type": "자금",
+  "title": "유엔 중앙긴급대응기금, 파푸아뉴기니 엘니뇨 가뭄 대응에 298만 달러 배정",
+  "summary": "중앙긴급대응기금은 파푸아뉴기니 가뭄 대응에 약 298만 달러(1,350만 키나)를 배정했다. 피해 인구 약 182만 명 가운데 100만 명이 인도적 지원을 필요로 한다.\n\n정부의 6개월 대응계획 요구액 3,340만 달러의 약 9%에 해당한다.",
+  "numbers": [
+   "298만 달러",
+   "182만 명",
+   "3,340만 달러"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "PACNEWS (12.18)",
+    "url": "https://islandsbusiness.com/pacnews/pacnews-one-18-december-2026/",
+    "date": "12.18"
+   }
+  ],
+  "countries": [
+   "파푸아뉴기니"
+  ]
+ },
+ {
+  "id": "o-20261220-06",
+  "issue": 48,
+  "issue_date": "2026-12-20",
+  "date": "2026-12-18",
+  "org": "UNICEF",
+  "also": [],
+  "type": "호소",
+  "title": "유니세프 에티오피아 2026년 호소 69% 미충족, 2027년 3억 6,020만 달러 호소",
+  "summary": "유니세프의 2026년 에티오피아 호소액 4억 150만 달러 중 10월 말 기준 2억 7,760만 달러(69%)가 확보되지 않았다. 교육 84%, 식수와 위생 77%가 비어 있다.\n\n2027년 호소액은 3억 6,020만 달러로 전년보다 10.3% 줄었지만 아동 720만 명을 포함한 1천만 명 지원을 목표로 한다.",
+  "numbers": [
+   "69%",
+   "2억 7,760만 달러",
+   "3억 6,020만 달러"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Ethiopian Business Review (12.18)",
+    "url": "https://ethiopianbusinessreview.net/unicefs-ethiopia-child-emergency-appeal-69-percent-unfunded-as-conflict-and-drought-deepen-needs",
+    "date": "12.18"
+   }
+  ],
+  "countries": [
+   "에티오피아"
+  ]
+ },
+ {
+  "id": "o-20261220-07",
+  "issue": 48,
+  "issue_date": "2026-12-20",
+  "date": "2026-12-16",
+  "org": "AU",
+  "also": [
+   "EU",
+   "UNSG"
+  ],
+  "type": "회의",
+  "title": "아프리카연합 등 5자 협의체 키갈리 수단 협의, 인도적 휴전 우선과 40명 이내 준비위 구성 합의",
+  "summary": "아프리카연합, 정부간개발기구, 아랍연맹, 유럽연합, 유엔의 5자 협의체가 15~16일 키갈리에서 수단 정치세력 협의를 열었다. 참가자들은 인도적 휴전을 포괄적 휴전의 첫 단계로 삼고 40명 이내 준비위원회를 구성하기로 했다.\n\n군을 지지하는 민주블록은 17일 결과를 인정하지 않는다고 밝혔고, RSF 측 타시스 동맹은 불참했다.",
+  "numbers": [
+   "40명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Dabanga (12.17)",
+    "url": "https://www.dabangasudan.org/en/all-news/article/kigali-meeting-agrees-on-humanitarian-truce-before-sudan-political-dialogue",
+    "date": "12.17"
+   },
+   {
+    "title": "Sudan Tribune (12.17)",
+    "url": "https://sudantribune.com/article/322482",
+    "date": "12.17"
+   }
+  ],
+  "countries": [
+   "수단"
+  ]
+ },
+ {
+  "id": "o-20261220-08",
+  "issue": 48,
+  "issue_date": "2026-12-20",
+  "date": "2026-12-18",
+  "org": "WFP",
+  "also": [],
+  "type": "자금",
+  "title": "노르웨이, 남수단 세계식량계획에 820만 달러 지원",
+  "summary": "노르웨이는 식량위기가 악화되는 남수단에서 세계식량계획 활동에 820만 달러를 지원했다.\n\n유엔이 발표한 남수단 2027년 인도적 지원 호소액은 19억 달러다.",
+  "numbers": [
+   "820만 달러"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Radio Tamazuj (12.18)",
+    "url": "https://www.radiotamazuj.org/en/news/article/norway-gives-wfp-us8-2m-as-millions-face-worsening-hunger-in-south-sudan",
+    "date": "12.18"
+   }
+  ],
+  "countries": [
+   "남수단"
+  ]
  }
 ]
