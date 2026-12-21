@@ -2766,5 +2766,206 @@
   "countries": [
    "수단"
   ]
+ },
+ {
+  "id": "o-20261222-01",
+  "issue": 50,
+  "issue_date": "2026-12-22",
+  "date": "2026-12-21",
+  "org": "UNSC",
+  "also": [
+   "UNGA",
+   "UNSG"
+  ],
+  "type": "결의",
+  "title": "안보리, 캐서린 폴라드 사무차장을 임시 사무총장으로 만장일치 권고",
+  "summary": "안보리는 차기 사무총장 선출에 실패하자 가이아나 출신 폴라드 관리전략정책준수 담당 사무차장을 2027년 1월 1일~2월 28일 임시 사무총장으로 권고하는 세 문단 결의를 만장일치로 채택했다. 결의는 그가 정식 사무총장 후보가 될 수 없다고 명시했다.\n\n사무총장 선출 실패는 1961년 이후 처음이며, 총회 승인이 남아 있다. 구테흐스 사무총장은 12월 31일 퇴임한다.",
+  "numbers": [
+   "2개월",
+   "193개 회원국"
+  ],
+  "note": "결의 번호와 정확한 표결일은 확인하지 못했다.",
+  "sources": [
+   {
+    "title": "ABC News (12.22)",
+    "url": "https://abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688",
+    "date": "12.22"
+   }
+  ],
+  "countries": []
+ },
+ {
+  "id": "o-20261222-02",
+  "issue": 50,
+  "issue_date": "2026-12-22",
+  "date": "2026-12-21",
+  "org": "UNSC",
+  "also": [
+   "OHCHR",
+   "UNICEF",
+   "OCHA"
+  ],
+  "type": "회의",
+  "title": "안보리 수단 공개 브리핑, 키마니 사무차장보와 야히아 사무차장보 보고",
+  "summary": "덴마크와 라트비아 요청으로 21일 안보리 수단 공개 브리핑이 열렸다. 드론 공격, 인도적 접근 방해, 수단과 에티오피아 국경 긴장, 정치 과정 교착이 주요 의제다.\n\n유엔 인권사무소는 올해 1~6월 드론 공격으로 민간인 최소 1,120명이 숨졌다고 집계했고, 유니세프는 블루나일주 실향민을 25만 7천 명으로 집계했다. 안보리는 11일 결의 2841호로 대수단 제재를 두 달 연장했다.",
+  "numbers": [
+   "1,120명",
+   "25만 7천 명",
+   "결의 2841호"
+  ],
+  "note": "브리핑 발언 내용은 확인하지 못했다.",
+  "sources": [
+   {
+    "title": "Security Council Report (12.20)",
+    "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/sudan-briefing-9.php",
+    "date": "12.20"
+   },
+   {
+    "title": "유엔 뉴스 (12.21)",
+    "url": "https://news.un.org/en/story/2026/12/1169038",
+    "date": "12.21"
+   }
+  ],
+  "countries": [
+   "수단",
+   "에티오피아"
+  ]
+ },
+ {
+  "id": "o-20261222-03",
+  "issue": 50,
+  "issue_date": "2026-12-22",
+  "date": "2026-12-21",
+  "org": "IPC",
+  "also": [
+   "FAO",
+   "UNICEF",
+   "WFP"
+  ],
+  "type": "보고서",
+  "title": "기근검토위원회, 남수단 존글레이 3개 카운티 3월 말까지 기근 예측",
+  "summary": "기근검토위원회는 존글레이주 니롤, 우로르, 아코보 서부에서 3월 말까지 기근이 발생할 것으로 예측하고 아코보 동부를 기근 위험 지역으로 분류했다. 식량농업기구, 유니세프, 세계식량계획은 21일 공동성명으로 즉각적 자금과 접근 보장을 촉구했다.\n\n전국적으로 870만 명이 2027년 7월까지 위기 이상 단계에 놓일 전망이다.",
+  "numbers": [
+   "3개 카운티",
+   "870만 명",
+   "11만 1천 명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "유니세프 미국위원회 (12.21)",
+    "url": "https://www.unicefusa.org/press/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action",
+    "date": "12.21"
+   },
+   {
+    "title": "Arab News (12.21)",
+    "url": "https://www.arabnews.com/world/parts-of-south-sudan-could-face-famine-as-early-as-this-month-sources-say-3017216",
+    "date": "12.21"
+   }
+  ],
+  "countries": [
+   "남수단"
+  ]
+ },
+ {
+  "id": "o-20261222-04",
+  "issue": 50,
+  "issue_date": "2026-12-22",
+  "date": "2026-12-21",
+  "org": "WFP",
+  "also": [],
+  "type": "성명",
+  "title": "린드버그 세계식량계획 사무총장, 남수단 기근 저지 위해 자원 동원 약속",
+  "summary": "9월 취임한 루크 린드버그 세계식량계획 사무총장은 21일 남수단의 기근을 막기 위해 모든 노력을 다하겠다며, 정부와 인도적 파트너, 민간을 모아 필요를 파악하고 자원을 동원하겠다고 밝혔다.\n\n세계식량계획은 12월 우로르, 니롤, 아코보 서부에서 어린이와 임산부, 수유부 1만 3천 명을 치료했다.",
+  "numbers": [
+   "1만 3천 명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "로이터 (12.21)",
+    "url": "https://whtc.com/2026/12/21/un-food-agency-chief-pledges-action-to-stop-famine-reaching-parts-of-south-sudan/",
+    "date": "12.21"
+   }
+  ],
+  "countries": [
+   "남수단"
+  ]
+ },
+ {
+  "id": "o-20261222-05",
+  "issue": 50,
+  "issue_date": "2026-12-22",
+  "date": "2026-12-21",
+  "org": "UNFPA",
+  "also": [],
+  "type": "보고서",
+  "title": "유엔인구기금, 2026 세계인구현황 보고서 「다음 세대」 파푸아뉴기니 발표",
+  "summary": "유엔인구기금은 포트모르즈비에서 청년을 개발의 동반자로 보아야 한다는 2026 세계인구현황 보고서를 발표했다.\n\n파푸아뉴기니 통계청은 2024년 인구조사 기준 인구 약 1,020만 명 가운데 다섯 명 중 두 명이 12~30세라고 밝혔다.",
+  "numbers": [
+   "1,020만 명"
+  ],
+  "note": "정확한 발표일은 확인하지 못했다.",
+  "sources": [
+   {
+    "title": "Islands Business, Pacnews (12.21)",
+    "url": "https://islandsbusiness.com/pacnews/pacnews-two-21-december-2026/",
+    "date": "12.21"
+   }
+  ],
+  "countries": [
+   "파푸아뉴기니"
+  ]
+ },
+ {
+  "id": "o-20261222-06",
+  "issue": 50,
+  "issue_date": "2026-12-22",
+  "date": "2026-12-21",
+  "org": "IMF",
+  "also": [],
+  "type": "보고서",
+  "title": "국제통화기금, 케냐 연례협의 결과 재정적자 축소와 거버넌스 강화 권고",
+  "summary": "국제통화기금은 11월 30일~12월 11일 나이로비 연례협의 결과, 2025/26 회계연도 세입의 34%가 이자 지급에 쓰였다며 적자 축소와 지출 투명성 강화를 권고했다.\n\n2026년 성장률은 4.8%로 전망했다.",
+  "numbers": [
+   "34%",
+   "4.8%"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "allAfrica (12.21)",
+    "url": "https://allafrica.com/stories/202612210081.html",
+    "date": "12.21"
+   }
+  ],
+  "countries": [
+   "케냐"
+  ]
+ },
+ {
+  "id": "o-20261222-07",
+  "issue": 50,
+  "issue_date": "2026-12-22",
+  "date": "2026-12-21",
+  "org": "UNRWA",
+  "also": [],
+  "type": "성명",
+  "title": "유엔팔레스타인난민기구, 피격된 가자시티 창고는 운영 중단 시설이라고 밝혀",
+  "summary": "21일 실향민이 머물던 가자시티 동부의 유엔팔레스타인난민기구 창고가 포격을 받아 5세 아동 등 3명이 숨졌다.\n\n기구 대변인은 해당 시설이 운영을 멈춘 상태였고 직원은 배치돼 있지 않았으며 직원 피해 보고는 없다고 밝혔다.",
+  "numbers": [
+   "3명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Al Jazeera (12.21)",
+    "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza",
+    "date": "12.21"
+   }
+  ],
+  "countries": [
+   "팔레스타인"
+  ]
  }
 ]
