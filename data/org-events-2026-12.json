@@ -3087,5 +3087,213 @@
   "countries": [
    "수단"
   ]
+ },
+ {
+  "id": "o-20261224-01",
+  "issue": 52,
+  "issue_date": "2026-12-24",
+  "org": "UNSC",
+  "also": [
+   "AU"
+  ],
+  "type": "결의",
+  "date": "2026-12-23",
+  "title": "안보리, 아프리카연합 소말리아 지원안정화임무 승인과 유엔 소말리아 지원사무소 임무 2027년 12월 31일까지 연장",
+  "summary": "안보리는 12월 23일 영국 초안의 결의를 만장일치로 채택했다. 제복 인원 상한은 1만 1,826명으로 유지했고, 운영기지 21곳의 이양 또는 폐쇄 계획을 2027년 말까지 내도록 했다.\n\n아프리카연합은 안보 이양 계획에 약 1억 9천만 달러가 필요하지만 충족되지 않았다고 밝혔고, 영국은 이달 2천만 달러 추가 지원을 발표했다.",
+  "numbers": [
+   "1만 1,826명",
+   "21곳",
+   "1억 9천만 달러",
+   "2천만 달러"
+  ],
+  "note": "결의 번호는 보도에서 확인되지 않았다.",
+  "sources": [
+   {
+    "title": "FTL Somalia (12.23)",
+    "url": "https://ftlsomalia.com/breaking-news-un-security-council-unanimously-extends-aussom-mandate-through-2027-with-unsos-support/",
+    "date": "12.23"
+   },
+   {
+    "title": "GSM Global News, 영국 외교부 (12.23)",
+    "url": "https://gsmglobalnews.com/article/d20261223-mail-aussom1.html",
+    "date": "12.23"
+   }
+  ],
+  "countries": [
+   "소말리아"
+  ]
+ },
+ {
+  "id": "o-20261224-02",
+  "issue": 52,
+  "issue_date": "2026-12-24",
+  "org": "UNSC",
+  "also": [],
+  "type": "보고서",
+  "date": "2026-12-23",
+  "title": "안보리 소말리아 전문가 보고서: 8~9월 바이도아 공격에서 알샤바브와 지역 민병대 협력 정황",
+  "summary": "12월 23일 공개된 안보리 전문가 보고서는 8월과 9월 바이도아에서 연방군을 겨냥한 두 차례 대규모 공격이 지역 무장 민병대와 알샤바브의 일정한 협력을 보여 준다고 밝혔다.\n\n연방정부는 라프타가린 전 남서부주 대통령 지지 병력을 지목하고 있으며, 라프타가린 측은 부인한다.",
+  "numbers": [
+   "2건"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Anadolu Agency (12.23)",
+    "url": "https://www.aa.com.tr/en/africa/un-flags-possible-cooperation-between-al-shabaab-local-militias-in-somalia/4169033",
+    "date": "12.23"
+   }
+  ],
+  "countries": [
+   "소말리아"
+  ]
+ },
+ {
+  "id": "o-20261224-03",
+  "issue": 52,
+  "issue_date": "2026-12-24",
+  "org": "UNHCR",
+  "also": [
+   "OCHA"
+  ],
+  "type": "호소",
+  "date": "2026-12-22",
+  "title": "유엔난민기구, 예멘과 주변국 대응 6,150만 달러 긴급 호소",
+  "summary": "유엔난민기구는 12월 22일 예멘에서 8월 이후 40만 명 이상이 새로 실향했고, 전투가 이어지면 2027년 5월까지 80만 명을 넘을 수 있다고 밝혔다. 9월 이후 약 6,000명이 지부티와 소말리아로 피란했다.\n\n유엔 인도지원조정실에 따르면 2026년 예멘 인도적 대응계획(21억 6천만 달러)의 충족률은 약 25%이며, 유엔 인도지원비행은 20일부터 중단됐다.",
+  "numbers": [
+   "6,150만 달러",
+   "40만 명",
+   "80만 명",
+   "6,000명",
+   "25%"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "The New Arab (12.23)",
+    "url": "https://www.newarab.com/news/un-refugee-agency-issues-urgent-yemen-appeal",
+    "date": "12.23"
+   },
+   {
+    "title": "UN News 재게재, European Express (12.23)",
+    "url": "https://www.european.express/2026/12/23/world-news-in-brief-un-aid-reaches-95-million-people-in-2026yemen-displacement-could-double-dr-congo-ebola-response-disrupted/",
+    "date": "12.23"
+   }
+  ],
+  "countries": [
+   "예멘",
+   "지부티",
+   "소말리아"
+  ]
+ },
+ {
+  "id": "o-20261224-04",
+  "issue": 52,
+  "issue_date": "2026-12-24",
+  "org": "OCHA",
+  "also": [],
+  "type": "보고서",
+  "date": "2026-12-22",
+  "title": "유엔 인도지원조정실: 2026년 인도적 지원 9,500만 명에 닿아, 3,100만 명은 지원 못 받아",
+  "summary": "유엔 인도지원조정실은 올해 9,500만 명에게 지원이 닿아 연초 목표를 넘었지만, 필요 자금의 절반도 확보하지 못해 심각한 필요가 있는 3,100만 명은 지원을 받지 못했다고 밝혔다.\n\n2027년 대응에는 1억 4,800만 명 지원을 위해 370억 달러가 필요하다.",
+  "numbers": [
+   "9,500만 명",
+   "3,100만 명",
+   "370억 달러",
+   "1억 4,800만 명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "UN News 재게재, European Express (12.23)",
+    "url": "https://www.european.express/2026/12/23/world-news-in-brief-un-aid-reaches-95-million-people-in-2026yemen-displacement-could-double-dr-congo-ebola-response-disrupted/",
+    "date": "12.23"
+   }
+  ],
+  "countries": []
+ },
+ {
+  "id": "o-20261224-05",
+  "issue": 52,
+  "issue_date": "2026-12-24",
+  "org": "WFP",
+  "also": [],
+  "type": "성명",
+  "date": "2026-12-21",
+  "title": "세계식량계획, 포위 계속되면 2~5월 예멘 타이즈 기근 가능 경고",
+  "summary": "세계식량계획은 기근조기경보체계(FEWS NET)를 인용해 포위가 이어지면 타이즈에 2월~5월 기근이 올 수 있다고 경고했다.\n\n타이즈의 심각한 식량 결핍 가구 비율은 10월 43%로 9월 36%보다 늘었다.",
+  "numbers": [
+   "43%",
+   "36%"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Al Jazeera (12.22)",
+    "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine",
+    "date": "12.22"
+   }
+  ],
+  "countries": [
+   "예멘"
+  ]
+ },
+ {
+  "id": "o-20261224-06",
+  "issue": 52,
+  "issue_date": "2026-12-24",
+  "org": "UNICEF",
+  "also": [
+   "FAO"
+  ],
+  "type": "호소",
+  "date": "2026-12-22",
+  "title": "유니세프, 2027년 예멘 지원 필요 2,230만 명 추산, 530만 명 지원에 1억 6,990만 달러 호소",
+  "summary": "유니세프는 2027년 예멘에서 어린이 1,220만 명을 포함한 2,230만 명이 지원이 필요하다고 보고, 530만 명 지원을 위해 1억 6,990만 달러를 호소했다.\n\n식량농업기구는 5세 미만 어린이 220만 명이 급성 영양실조 상태라고 밝혔다.",
+  "numbers": [
+   "2,230만 명",
+   "1,220만 명",
+   "1억 6,990만 달러",
+   "530만 명",
+   "220만 명"
+  ],
+  "note": "호소 발표일은 보도에서 확인되지 않았다.",
+  "sources": [
+   {
+    "title": "Al Jazeera (12.22)",
+    "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine",
+    "date": "12.22"
+   }
+  ],
+  "countries": [
+   "예멘"
+  ]
+ },
+ {
+  "id": "o-20261224-07",
+  "issue": 52,
+  "issue_date": "2026-12-24",
+  "org": "AU",
+  "also": [
+   "PKO"
+  ],
+  "type": "성명",
+  "date": "2026-12-22",
+  "title": "아프리카연합, 정부간개발기구, 유엔 합동 태스크포스, 남수단 2월 선거 앞두고 포용적 대화 촉구",
+  "summary": "키크웨테 전 탄자니아 대통령이 이끈 합동 태스크포스는 12월 16~19일 남수단 방문을 마치고 22일 주바에서 공동성명을 냈다. 무장 반대세력과 불참 세력을 포함한 정치 대화, 공세 중단, 2018년 평화협정 준수를 촉구했다.\n\n성명은 700만 명 이상이 심각한 식량불안에 처해 있다고 밝혔다. 유엔 측에서는 아니타 키키 그베호 유엔 사무총장 특별대표가 참여했다.",
+  "numbers": [
+   "700만 명"
+  ],
+  "note": "",
+  "sources": [
+   {
+    "title": "Radio Tamazuj (12.23)",
+    "url": "https://www.radiotamazuj.org/en/news/article/au-igad-and-un-urge-inclusive-dialogue-ahead-of-south-sudan-elections",
+    "date": "12.23"
+   }
+  ],
+  "countries": [
+   "남수단"
+  ]
  }
 ]
